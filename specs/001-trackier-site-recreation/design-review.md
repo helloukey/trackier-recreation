@@ -346,7 +346,30 @@ Lighthouse 12, run against production (https://trackier-site-recreation.netlify.
 
 Checked by eye at 2×/3× DPR (leader photo, dashboard 10, integrations diagram): no visible compression artefacts. The other hero images already had `fetchpriority="high"` and eager loading; the Figtree font is preloaded in `index.html`; images below the fold are lazy. The hero images are not `<link rel=preload>`ed: this is a client-rendered SPA and the hashed URL is only known to the route chunk. With LCP ≤ 2.2 s on mobile, a build-time preload plugin is not a clear win.
 
-Local Lighthouse mobile LCP reads 2.6 s because `vite preview` serves uncompressed JS. Netlify serves it compressed, so production is the figure of record. **Re-run on production after the next deploy** to confirm home desktop CLS ≈ 0.
+Local Lighthouse mobile LCP reads 2.6 s because `vite preview` serves uncompressed JS. Netlify serves it compressed, so production is the figure of record.
+
+### Re-run on production after the redeploy (2026-12-20, commit b0a24b8)
+
+Redeployed at the developer's request (`netlify deploy --prod`). Production checks V2/V3/V16: 24/24 pass. Same Lighthouse settings as above.
+
+| Route | Profile | Perf | A11y | BP | LCP (s) | CLS | TBT (ms) | Page weight KB (before → after) |
+|---|---|---|---|---|---|---|---|---|
+| `/` | desktop | 99 | 97 | 100 | 0.78 | 0.000 | 0 | 430 → 390 |
+| `/` | mobile | 97 | 96 | 100 | 2.23 | 0.000 | 64 | 300 → 300 |
+| `/performance-marketing-software/` | desktop | 98 | 100 | 100 | 0.64 | 0.000 | 0 | 944 → 948 |
+| `/performance-marketing-software/` | mobile | 99 | 100 | 100 | 1.82 | 0.000 | 27 | 923 → 782 |
+| `/affiliate-marketing-platform/` | desktop | 99 | 96 | 100 | 0.62 | 0.000 | 0 | 301 → 301 |
+| `/affiliate-marketing-platform/` | mobile | 97 | 96 | 100 | 2.18 | 0.000 | 0 | 254 → 254 |
+| `/affiliate-tracking-software/` | desktop | 99 | 93 | 100 | 0.66 | 0.000 | 0 | 367 → 367 |
+| `/affiliate-tracking-software/` | mobile | 97 | 93 | 100 | 2.17 | 0.000 | 0 | 279 → 279 |
+| `/pricing/` | desktop | 100 | 97 | 100 | 0.46 | 0.000 | 0 | 263 → 263 |
+| `/pricing/` | mobile | 98 | 97 | 100 | 1.95 | 0.000 | 0 | 263 → 263 |
+| `/about-us/` | desktop | 98 | 93 | 100 | 0.69 | 0.000 | 0 | 480 → 270 |
+| `/about-us/` | mobile | 99 | 93 | 100 | 1.89 | 0.000 | 17 | 476 → 266 |
+| `/request-demo/` | desktop | 99 | 100 | 100 | 0.70 | 0.000 | 0 | 326 → 326 |
+| `/request-demo/` | mobile | 97 | 100 | 100 | 2.07 | 0.000 | 10 | 300 → 300 |
+
+**Gate G8: PASS** on the deployed fixes. **CLS is 0.000 on every route and profile** (home desktop was 0.093); LCP ≤ 2.23 s; TBT ≤ 64 ms; desktop Performance/A11y/BP ≥ 93. About is 44% lighter and Performance mobile 15% lighter. Home's mobile LCP moved from 1.97 to 2.23 s, within normal run-to-run network variation (the same build, no change on the mobile hero path). Pricing's LCP is unchanged (1.95 s): the eager hero removes the lazy-load step, but on this SPA, LCP is bounded by the JS route chunk.
 
 ---
 
@@ -408,19 +431,19 @@ Anything ✗ goes into the Findings table above as a Defect (correctness) or a f
 
 ## Sign-off (for the developer to approve)
 
-Evidence as of 2026-12-20: build at the commit that adds this section. **Sections** = sections within ±5% of the reference height across 375/768/1280/1440 (`tests/visual/visual.spec.js`, last full comparison in the spacing addendum). **Matrix** = T075 above. **Lighthouse** = T078 above (production, before the T078 fixes were deployed).
+Evidence as of 2026-12-20: build at the commit that adds this section. **Sections** = sections within ±5% of the reference height across 375/768/1280/1440 (`tests/visual/visual.spec.js`, last full comparison in the spacing addendum). **Matrix** = T075 above. **Lighthouse** = T078 re-run on production after the redeploy (b0a24b8).
 
 To approve a row, put your name and the date in it and set Decision to **Approved**. Otherwise set it to **Changes** and list them in Notes.
 
 | Scope | Sections ±5% | Gate reviews | Matrix (5 projects) | Lighthouse desktop Perf / A11y / BP · mobile LCP | Open items | Decision | Reviewer | Date |
 |---|---|---|---|---|---|---|---|---|
 | Shell (header, footer, menus, chat, video dialog) | 16/16 header and footer regions exact | G2 PASS (Phase 2) | Green | n/a (part of every route) | F11, F13: device checks D3/D4 | | | |
-| `/` Home | 32/32 | Final audit: PASS | Green | 97 / 97 / 100 · 1.97 s | Desktop CLS 0.093 fixed in source (→ 0 locally); re-check after deploy | | | |
-| `/performance-marketing-software/` | 32/32 | Final audit: PASS | Green | 100 / 100 / 100 · 1.81 s | Animated feature icons kept at 400 px (fidelity) | | | |
-| `/affiliate-marketing-platform/` | 16/16 | Final audit: PASS | Green | 100 / 96 / 100 · 2.18 s | none | | | |
-| `/affiliate-tracking-software/` | 24/24 | Addendum gate: PASS | Green | 100 / 93 / 100 · 2.17 s | Pink inline-link contrast (recorded conflict) | | | |
-| `/pricing/` | 20/20 | Final audit: PASS | Green | 100 / 97 / 100 · 1.95 s | Hero art made eager in source (T078) | | | |
-| `/about-us/` | 32/32 | Final audit: PASS | Green | 99 / 93 / 100 · 1.98 s | Carousel dot target size (reference look, recorded) | | | |
-| `/request-demo/` | 11/12 | Final audit: PASS | Green | 99 / 100 / 100 · 1.80 s | Testimonials @375 +6% (justified: reference capture artefact) | | | |
+| `/` Home | 32/32 | Final audit: PASS | Green | 99 / 97 / 100 · 2.23 s | none (CLS 0.093 → 0 deployed) | | | |
+| `/performance-marketing-software/` | 32/32 | Final audit: PASS | Green | 98 / 100 / 100 · 1.82 s | Animated feature icons kept at 400 px (fidelity) | | | |
+| `/affiliate-marketing-platform/` | 16/16 | Final audit: PASS | Green | 99 / 96 / 100 · 2.18 s | none | | | |
+| `/affiliate-tracking-software/` | 24/24 | Addendum gate: PASS | Green | 99 / 93 / 100 · 2.17 s | Pink inline-link contrast (recorded conflict) | | | |
+| `/pricing/` | 20/20 | Final audit: PASS | Green | 100 / 97 / 100 · 1.95 s | none | | | |
+| `/about-us/` | 32/32 | Final audit: PASS | Green | 98 / 93 / 100 · 1.89 s | Carousel dot target size (reference look, recorded) | | | |
+| `/request-demo/` | 11/12 | Final audit: PASS | Green | 99 / 100 / 100 · 2.07 s | Testimonials @375 +6% (justified: reference capture artefact) | | | |
 
-Decisions only you can make before signing: (1) keep the reference's low-contrast colours (design-research §6), or change them for WCAG AA; (2) redeploy to Netlify so production picks up the T078 fixes, then re-run Lighthouse; (3) the real-device results (D1–D14).
+Decisions only you can make before signing: (1) keep the reference's low-contrast colours (design-research §6), or change them for WCAG AA; (2) the real-device results (D1–D14).
