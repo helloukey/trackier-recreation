@@ -1,0 +1,734 @@
+{
+ "page": "request-demo",
+ "width": 1280,
+ "generatedAt": "2026-12-20T14:33:03.317Z",
+ "mismatchPct": 5.54,
+ "pixels": {
+  "mismatchPct": 5.54,
+  "comparedHeight": 2308,
+  "refHeight": 2308,
+  "recHeight": 2334
+ },
+ "docH": {
+  "ref": 2308,
+  "rec": 2334,
+  "deltaPct": 1.1
+ },
+ "sections": [
+  {
+   "id": "request-demo.hero",
+   "ref": [
+    0
+   ],
+   "refH": 948,
+   "recH": 948,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "request-demo.logos",
+   "ref": [
+    1
+   ],
+   "refH": 220,
+   "recH": 220,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "request-demo.testimonials",
+   "ref": [
+    2
+   ],
+   "refH": 520,
+   "recH": 520,
+   "deltaPct": 0,
+   "pass": true
+  }
+ ],
+ "order": {
+  "expected": [
+   "request-demo.hero",
+   "request-demo.logos",
+   "request-demo.testimonials"
+  ],
+  "actual": [
+   "request-demo.hero",
+   "request-demo.logos",
+   "request-demo.testimonials"
+  ],
+  "pass": true
+ },
+ "headings": {
+  "total": 30,
+  "ok": 30,
+  "pass": true,
+  "items": [
+   {
+    "text": "Embrace new opportunities and scale easily with the Best Per",
+    "tag": "h1",
+    "recTag": "h1",
+    "status": "ok",
+    "ref": {
+     "size": "42px",
+     "weight": "700",
+     "lh": "42px"
+    },
+    "rec": {
+     "size": "42px",
+     "weight": "700",
+     "lh": "42px"
+    }
+   },
+   {
+    "text": "Testimonials",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "600",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "600",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "What Our Clients Have to Say",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "Sravya Rasamsetty",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rohit Jain",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Mohd Shafer Khan",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Sahil Singhani",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Pradeep Sadu",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Yana Ivanova",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Siddharth Sehra",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Ajay Choudhary",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Himanshi Arora",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Ankit Agnihotri",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Ashok Nain",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Anurag Srivastava",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Sravya Rasamsetty",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rohit Jain",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Mohd Shafer Khan",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   }
+  ]
+ },
+ "type": {
+  "compared": 32,
+  "pass": true,
+  "items": [
+   {
+    "text": "Embrace new opportunities and scale easily with the Best Per",
+    "tag": "h1",
+    "pass": true
+   },
+   {
+    "text": "Testimonials",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "What Our Clients Have to Say",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Sravya Rasamsetty",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rohit Jain",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Mohd Shafer Khan",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Sahil Singhani",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Pradeep Sadu",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Yana Ivanova",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Siddharth Sehra",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Ajay Choudhary",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Himanshi Arora",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Ankit Agnihotri",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Ashok Nain",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Anurag Srivastava",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Sravya Rasamsetty",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rohit Jain",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Mohd Shafer Khan",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Streamline partnership operations, leverage data-driven insi",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Take the first step toward smarter affiliate management—\nReq",
+    "tag": "p",
+    "pass": true
+   }
+  ]
+ },
+ "hover": {
+  "pass": true,
+  "items": []
+ },
+ "overflow": {
+  "320": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "pass": true
+  },
+  "1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "pass": true
+  }
+ },
+ "vhSections": [],
+ "errors": [],
+ "pass": true
+}

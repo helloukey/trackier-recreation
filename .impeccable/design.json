@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T18:50:44Z",
+  "title": "Design System: Trackier Website Recreation",
+  "extensions": {
+    "colorMeta": {
+      "midnight-navy": {
+        "role": "primary",
+        "displayName": "Midnight Navy",
+        "canonical": "#050A2C"
+      },
+      "signal-green": {
+        "role": "primary",
+        "displayName": "Signal Green",
+        "canonical": "#27DB94"
+      },
+      "brand-pink": {
+        "role": "secondary",
+        "displayName": "Brand Pink",
+        "canonical": "#FF507E"
+      },
+      "electric-blue": {
+        "role": "secondary",
+        "displayName": "Electric Blue",
+        "canonical": "#356AFF"
+      },
+      "forest-green": {
+        "role": "tertiary",
+        "displayName": "Forest Green",
+        "canonical": "#1B755B"
+      },
+      "ice-blue": {
+        "role": "neutral",
+        "displayName": "Ice Blue",
+        "canonical": "#E5F2FF"
+      }
+    },
+    "typographyMeta": {
+      "hero-display": {
+        "displayName": "Hero Display",
+        "purpose": "Homepage H1; 38px at <=767px."
+      },
+      "section-headline": {
+        "displayName": "Section Headline",
+        "purpose": "Most H2s; 30px at <=767px."
+      },
+      "split-headline": {
+        "displayName": "Split Headline",
+        "purpose": "Two-weight H2s (400 lead + 700 emphasis)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "image-box-hover",
+        "value": "0 0 23px 7px rgba(0,0,0,0.1)",
+        "purpose": "Performance Marketing image-box hover only (measured, states.json)."
+      },
+      {
+        "name": "menu-panel",
+        "value": "0 3px 32px -22px rgba(0,0,0,0.5)",
+        "purpose": "Platform mega-panel and Resources dropdown card (shell.json)."
+      },
+      {
+        "name": "menu-dropdown-soft",
+        "value": "0 0 10px 0 rgba(0,0,0,0.2)",
+        "purpose": "Why Trackier dropdown card."
+      },
+      {
+        "name": "dialog",
+        "value": "2px 8px 23px 3px rgba(0,0,0,0.2)",
+        "purpose": "Chat popup card; overlay rgba(0,0,0,0.8)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-transition",
+        "value": "all 0.3s",
+        "purpose": "Buttons and links (header CTAs 0.4s)."
+      },
+      {
+        "name": "mcp-pill-hover",
+        "value": "border-color 0.3s ease-out",
+        "purpose": "Discover Trackier MCP pill."
+      },
+      {
+        "name": "menu-open",
+        "value": "fadeIn on hover",
+        "purpose": "Desktop dropdowns and mega-menu."
+      },
+      {
+        "name": "entrance",
+        "value": "fadeInUp, stagger 150ms (0/150/300/450); zoomIn for single hero elements",
+        "purpose": "Scroll-triggered reveals; disabled under prefers-reduced-motion."
+      },
+      {
+        "name": "hero-word-rotate",
+        "value": "interval 3000ms; opacity+translateY(+-20px) 500ms ease-in-out",
+        "purpose": "Homepage H1 accent word."
+      },
+      {
+        "name": "logo-carousel",
+        "value": "autoplay 3000ms, speed 500ms, 5 per view (2 mobile)",
+        "purpose": "Customer logo strip."
+      },
+      {
+        "name": "testimonial-vertical",
+        "value": "autoplay 5000ms, speed 300ms, 3 visible, vertical, infinite",
+        "purpose": "Accolades testimonials."
+      },
+      {
+        "name": "affiliate-slides",
+        "value": "autoplay 5000ms, transition 500ms",
+        "purpose": "Affiliate Tracking partner-management slides."
+      },
+      {
+        "name": "focus-visible",
+        "value": "outline 2px solid #000; outline-offset 2px; box-shadow 0 0 0 4px #fff",
+        "purpose": "Reference focus style, used everywhere."
+      },
+      {
+        "name": "menu-open",
+        "value": "fadeIn 500ms",
+        "purpose": "Desktop menus open on hover (title turns brand pink on hover/open)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "max-width: 767px"
+      },
+      {
+        "name": "tablet",
+        "value": "max-width: 1024px (mobile navigation switch)"
+      },
+      {
+        "name": "desktop",
+        "value": "min-width: 1025px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Green CTA Button",
+      "kind": "button",
+      "refersTo": "button-cta-green",
+      "description": "Primary conversion CTA (Book a Demo).",
+      "html": "<a class=\"ds-btn-green\" href=\"#\">Book a Demo <span aria-hidden=\"true\">&rarr;</span></a>",
+      "css": ".ds-btn-green{display:inline-flex;align-items:center;gap:8px;background:#27DB94;color:#050A2C;font:600 18px/1 Figtree,system-ui,sans-serif;padding:10px 15px 10px 12px;border-radius:3px;text-decoration:none;transition:all .3s}.ds-btn-green:hover{filter:brightness(.95)}.ds-btn-green:focus-visible{outline:2px solid #356AFF;outline-offset:2px}.ds-btn-green:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Dark Button",
+      "kind": "button",
+      "refersTo": "button-primary-dark",
+      "description": "Filled navy button on light surfaces.",
+      "html": "<a class=\"ds-btn-dark\" href=\"#\">Request Demo</a>",
+      "css": ".ds-btn-dark{display:inline-block;background:#050A2C;color:#fff;font:600 18px/1 Figtree,system-ui,sans-serif;padding:10px 20px;border:2px solid #050A2C;border-radius:5px;text-decoration:none;transition:all .3s}.ds-btn-dark:hover{background:#232345}.ds-btn-dark:focus-visible{outline:2px solid #27DB94;outline-offset:2px}.ds-btn-dark:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Outline Light Button",
+      "kind": "button",
+      "refersTo": "button-outline-light",
+      "description": "Outline button on navy heroes.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Explore the Platform</a>",
+      "css": ".ds-btn-outline{display:inline-block;background:transparent;color:#fff;font:600 18px/1 Figtree,system-ui,sans-serif;padding:10px;border:2px solid #fff;border-radius:5px;text-decoration:none;transition:all .3s}.ds-btn-outline:hover{background:#fff;color:#050A2C}.ds-btn-outline:focus-visible{outline:2px solid #27DB94;outline-offset:2px}.ds-btn-outline:active{transform:translateY(1px)}"
+    },
+    {
+      "name": "Eyebrow Tag",
+      "kind": "chip",
+      "refersTo": "eyebrow-tag",
+      "description": "Label above hero H1.",
+      "html": "<span class=\"ds-eyebrow\">Partner Marketing Platform</span>",
+      "css": ".ds-eyebrow{display:inline-block;color:#fff;background:#040828;font:600 18px/1 Figtree,system-ui,sans-serif;padding:10px;border:1px solid #27DB94;border-radius:5px}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form text input.",
+      "html": "<input class=\"ds-input\" placeholder=\"Work Email*\">",
+      "css": ".ds-input{height:52px;padding:13px;border:1px solid #E5E6EB;border-radius:5px;font:500 16px Figtree,system-ui,sans-serif;color:#000;background:#fff}.ds-input:hover{border-color:#D6D6D6}.ds-input:focus-visible{outline:2px solid #356AFF;outline-offset:1px}.ds-input:active{border-color:#356AFF}"
+    },
+    {
+      "name": "Learn More Link",
+      "kind": "button",
+      "refersTo": "link-learn-more",
+      "description": "Small outlined card link.",
+      "html": "<a class=\"ds-learn\" href=\"#\">Learn More <span aria-hidden=\"true\">&rarr;</span></a>",
+      "css": ".ds-learn{display:inline-flex;gap:6px;align-items:center;color:#1B755B;font:600 18px/1 Figtree,system-ui,sans-serif;padding:6px 5px 6px 9px;border:1px solid #000;border-radius:3px;text-decoration:none;transition:all .3s}.ds-learn:hover{background:#1B755B;color:#fff}.ds-learn:focus-visible{outline:2px solid #356AFF;outline-offset:2px}.ds-learn:active{transform:translateY(1px)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Night-Shift Control Room",
+    "overview": "Trackier presents itself as a dependable, data-literate operations partner with a friendly side. Each page opens on a deep midnight-navy hero lit by one bright accent: signal green, brand pink or electric blue. The pages below are clean white, broken up by soft tinted panels: mint for industries, ice blue for features, and pale yellow or pink for closing CTAs. Illustrated mascots (a fox, a rhino, a hedgehog and a penguin) and lush foliage keep the tone warm. Real product dashboards carry the substance.",
+    "keyCharacteristics": [
+      "A navy hero with one coloured accent word. On the homepage that word rotates between Brands (pink), Ad Networks (blue) and Ad Agencies (green).",
+      "A white body with tinted panels: mint, ice blue, pale yellow or pink.",
+      "Mascot illustrations sitting on foliage and grass edges at section transitions.",
+      "Small-radius, mostly rectangular buttons (3\u20135 px). The only round element is the chat button.",
+      "One geometric sans throughout, in weights 400 to 700."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent per Hero Rule",
+        "body": "A navy hero carries exactly one accent colour at a time. Never stack the green, pink and blue together.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tint, Don't Shade Rule",
+        "body": "Separate sections with pastel tints of the brand accents, never with grey bands or drop shadows.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do take every colour, size, radius and timing from the frontmatter or `computed.json`. If a value is missing, measure it from the reference.",
+      "Do keep the hero's rotating accent word: Brands #FF507E, Ad Networks #356AFF, Ad Agencies #27DB94. It changes every 3000ms with a 500ms fade-and-slide (\u00b120px).",
+      "Do use fadeInUp entrance animations with 150ms stagger steps where the reference does, and turn them off under reduced motion.",
+      "Do reproduce mascot and foliage illustrations from the reference's own image files."
+    ],
+    "donts": [
+      "Don't add gradients, glassmorphism, glows or decorative blobs that the reference doesn't have. The only soft glow is the existing pink-to-blue haze behind \"Now Inside Your AI Assistant\".",
+      "Don't make the header sticky. The reference header is static.",
+      "Don't round buttons beyond 5px (8px for the MCP pill).",
+      "Don't use Gilroy font files from trackier.com, and don't use generic placeholder illustrations."
+    ]
+  }
+}

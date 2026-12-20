@@ -1,0 +1,1734 @@
+{
+ "generatedBy": "scripts/build-section-map.mjs",
+ "reviewed": "2026-12-20 (by hand against reference/screenshots @1440 and @375)",
+ "semantics": "Each entry compares the SUM of recreation [data-section] heights for `ids` with the SUM of reference sections[] heights for `ref`. `inventory` is the canonical, ordered list of data-section ids per page. Header and footer are outside sections[] and are checked separately (gate G2).",
+ "pages": {
+  "home": {
+   "route": "/",
+   "inventory": [
+    "home.hero",
+    "home.logos",
+    "home.industries",
+    "home.features",
+    "home.ai",
+    "home.accolades",
+    "home.cta",
+    "home.faq"
+   ],
+   "entries": [
+    {
+     "ids": [
+      "home.hero"
+     ],
+     "ref": [
+      0
+     ],
+     "widths": {
+      "375": {
+       "refH": 910,
+       "refY": 64,
+       "headings": [
+        "One Platform-Multiple Solutions for Brands"
+       ]
+      },
+      "768": {
+       "refH": 1059,
+       "refY": 64,
+       "headings": [
+        "One Platform-Multiple Solutions for Brands"
+       ]
+      },
+      "1280": {
+       "refH": 606,
+       "refY": 83,
+       "headings": [
+        "One Platform-Multiple Solutions for Brands"
+       ]
+      },
+      "1440": {
+       "refH": 606,
+       "refY": 83,
+       "headings": [
+        "One Platform-Multiple Solutions for Brands"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "home.logos"
+     ],
+     "ref": [
+      1
+     ],
+     "widths": {
+      "375": {
+       "refH": 240,
+       "refY": 974,
+       "headings": [
+        null
+       ]
+      },
+      "768": {
+       "refH": 180,
+       "refY": 1123,
+       "headings": [
+        null
+       ]
+      },
+      "1280": {
+       "refH": 180,
+       "refY": 689,
+       "headings": [
+        null
+       ]
+      },
+      "1440": {
+       "refH": 180,
+       "refY": 689,
+       "headings": [
+        null
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "home.industries"
+     ],
+     "ref": [
+      2
+     ],
+     "widths": {
+      "375": {
+       "refH": 2369,
+       "refY": 1214,
+       "headings": [
+        "Endless Opportunities to Scale, Manage & Optimize Your Perfo"
+       ]
+      },
+      "768": {
+       "refH": 1390,
+       "refY": 1303,
+       "headings": [
+        "Endless Opportunities to Scale, Manage & Optimize Your Perfo"
+       ]
+      },
+      "1280": {
+       "refH": 1091,
+       "refY": 869,
+       "headings": [
+        "Endless Opportunities to Scale, Manage & Optimize Your Perfo"
+       ]
+      },
+      "1440": {
+       "refH": 1066,
+       "refY": 869,
+       "headings": [
+        "Endless Opportunities to Scale, Manage & Optimize Your Perfo"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "home.features"
+     ],
+     "ref": [
+      3,
+      4
+     ],
+     "note": "Heading section + tabs section",
+     "widths": {
+      "375": {
+       "refH": 1014,
+       "refY": 3582,
+       "headings": [
+        "Elevate Partnerships, Amplify Performance",
+        "Campaign Management"
+       ]
+      },
+      "768": {
+       "refH": 781,
+       "refY": 2693,
+       "headings": [
+        "Elevate Partnerships, Amplify Performance",
+        "Campaign Management"
+       ]
+      },
+      "1280": {
+       "refH": 786,
+       "refY": 1961,
+       "headings": [
+        "Elevate Partnerships, Amplify Performance",
+        "Campaign Management"
+       ]
+      },
+      "1440": {
+       "refH": 786,
+       "refY": 1936,
+       "headings": [
+        "Elevate Partnerships, Amplify Performance",
+        "Campaign Management"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "home.ai"
+     ],
+     "ref": [
+      5
+     ],
+     "widths": {
+      "375": {
+       "refH": 427,
+       "refY": 4596,
+       "headings": [
+        "Now Inside Your AI Assistant"
+       ]
+      },
+      "768": {
+       "refH": 390,
+       "refY": 3474,
+       "headings": [
+        "Now Inside Your AI Assistant"
+       ]
+      },
+      "1280": {
+       "refH": 417,
+       "refY": 2747,
+       "headings": [
+        "Now Inside Your AI Assistant"
+       ]
+      },
+      "1440": {
+       "refH": 417,
+       "refY": 2721,
+       "headings": [
+        "Now Inside Your AI Assistant"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "home.accolades"
+     ],
+     "ref": [
+      6
+     ],
+     "widths": {
+      "375": {
+       "refH": 690,
+       "refY": 5023,
+       "headings": [
+        "Accolades & Appreciations"
+       ]
+      },
+      "768": {
+       "refH": 651,
+       "refY": 3864,
+       "headings": [
+        "Accolades & Appreciations"
+       ]
+      },
+      "1280": {
+       "refH": 615,
+       "refY": 3164,
+       "headings": [
+        "Accolades & Appreciations"
+       ]
+      },
+      "1440": {
+       "refH": 615,
+       "refY": 3138,
+       "headings": [
+        "Accolades & Appreciations"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "home.cta"
+     ],
+     "ref": [
+      7
+     ],
+     "widths": {
+      "375": {
+       "refH": 524,
+       "refY": 5713,
+       "headings": [
+        "Curious to See"
+       ]
+      },
+      "768": {
+       "refH": 469,
+       "refY": 4515,
+       "headings": [
+        "Curious to See"
+       ]
+      },
+      "1280": {
+       "refH": 469,
+       "refY": 3779,
+       "headings": [
+        "Curious to See"
+       ]
+      },
+      "1440": {
+       "refH": 469,
+       "refY": 3753,
+       "headings": [
+        "Curious to See"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "home.faq"
+     ],
+     "ref": [
+      8
+     ],
+     "widths": {
+      "375": {
+       "refH": 907,
+       "refY": 6237,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "768": {
+       "refH": 698,
+       "refY": 4985,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "1280": {
+       "refH": 648,
+       "refY": 4248,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "1440": {
+       "refH": 648,
+       "refY": 4223,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      }
+     }
+    }
+   ],
+   "ignored": []
+  },
+  "performance-marketing-software": {
+   "route": "/performance-marketing-software/",
+   "inventory": [
+    "performance.hero",
+    "performance.logos",
+    "performance.value",
+    "performance.tabs",
+    "performance.testimonials",
+    "performance.features",
+    "performance.solutions",
+    "performance.integrations",
+    "performance.cta"
+   ],
+   "entries": [
+    {
+     "ids": [
+      "performance.hero"
+     ],
+     "ref": [
+      0
+     ],
+     "widths": {
+      "375": {
+       "refH": 1175,
+       "refY": 64,
+       "headings": [
+        "From Ideas to Outcomes,\nPerformance Marketing That Scales"
+       ]
+      },
+      "768": {
+       "refH": 1337,
+       "refY": 64,
+       "headings": [
+        "From Ideas to Outcomes,\nPerformance Marketing That Scales"
+       ]
+      },
+      "1280": {
+       "refH": 780,
+       "refY": 83,
+       "headings": [
+        "From Ideas to Outcomes,\nPerformance Marketing That Scales"
+       ]
+      },
+      "1440": {
+       "refH": 780,
+       "refY": 83,
+       "headings": [
+        "From Ideas to Outcomes,\nPerformance Marketing That Scales"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "performance.logos",
+      "performance.value"
+     ],
+     "ref": [
+      1
+     ],
+     "note": "One reference container holds the logo strip and the value-strip heading",
+     "widths": {
+      "375": {
+       "refH": 440,
+       "refY": 1259,
+       "headings": [
+        "Faster Time-to-Launch | Full-Funnel Visibility | Built-In Au"
+       ]
+      },
+      "768": {
+       "refH": 372,
+       "refY": 1421,
+       "headings": [
+        "Faster Time-to-Launch | Full-Funnel Visibility | Built-In Au"
+       ]
+      },
+      "1280": {
+       "refH": 335,
+       "refY": 883,
+       "headings": [
+        "Faster Time-to-Launch | Full-Funnel Visibility | Built-In Au"
+       ]
+      },
+      "1440": {
+       "refH": 335,
+       "refY": 883,
+       "headings": [
+        "Faster Time-to-Launch | Full-Funnel Visibility | Built-In Au"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "performance.tabs"
+     ],
+     "ref": [
+      2
+     ],
+     "note": "Nested tabs; its intro line is a paragraph, not a heading",
+     "widths": {
+      "375": {
+       "refH": 1277,
+       "refY": 1719,
+       "headings": [
+        null
+       ]
+      },
+      "768": {
+       "refH": 972,
+       "refY": 1813,
+       "headings": [
+        null
+       ]
+      },
+      "1280": {
+       "refH": 708,
+       "refY": 1237,
+       "headings": [
+        null
+       ]
+      },
+      "1440": {
+       "refH": 733,
+       "refY": 1237,
+       "headings": [
+        null
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "performance.testimonials"
+     ],
+     "ref": [
+      3
+     ],
+     "widths": {
+      "375": {
+       "refH": 440,
+       "refY": 2996,
+       "headings": [
+        "See How Leading Brands Drive Growth"
+       ]
+      },
+      "768": {
+       "refH": 441,
+       "refY": 2785,
+       "headings": [
+        "See How Leading Brands Drive Growth"
+       ]
+      },
+      "1280": {
+       "refH": 498,
+       "refY": 1946,
+       "headings": [
+        "See How Leading Brands Drive Growth"
+       ]
+      },
+      "1440": {
+       "refH": 498,
+       "refY": 1971,
+       "headings": [
+        "See How Leading Brands Drive Growth"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "performance.features"
+     ],
+     "ref": [
+      4
+     ],
+     "widths": {
+      "375": {
+       "refH": 1733,
+       "refY": 3456,
+       "headings": [
+        "All-in-One Performance Marketing Platform"
+       ]
+      },
+      "768": {
+       "refH": 785,
+       "refY": 3285,
+       "headings": [
+        "All-in-One Performance Marketing Platform"
+       ]
+      },
+      "1280": {
+       "refH": 710,
+       "refY": 2504,
+       "headings": [
+        "All-in-One Performance Marketing Platform"
+       ]
+      },
+      "1440": {
+       "refH": 715,
+       "refY": 2529,
+       "headings": [
+        "All-in-One Performance Marketing Platform"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "performance.solutions"
+     ],
+     "ref": [
+      5
+     ],
+     "note": "The 4 solution rows are a blue slide carousel on the reference (heading = active slide, varies by capture)",
+     "widths": {
+      "375": {
+       "refH": 468,
+       "refY": 5208,
+       "headings": [
+        "Pay for marketing that works"
+       ]
+      },
+      "768": {
+       "refH": 665,
+       "refY": 4130,
+       "headings": [
+        "Pay for marketing that works"
+       ]
+      },
+      "1280": {
+       "refH": 665,
+       "refY": 3273,
+       "headings": [
+        "Pay for marketing that works"
+       ]
+      },
+      "1440": {
+       "refH": 665,
+       "refY": 3304,
+       "headings": [
+        "Pay for marketing that works"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "performance.integrations"
+     ],
+     "ref": [
+      6
+     ],
+     "widths": {
+      "375": {
+       "refH": 557,
+       "refY": 5716,
+       "headings": [
+        "Work With Tools You Know and Trust for Smarter Performance M"
+       ]
+      },
+      "768": {
+       "refH": 737,
+       "refY": 4835,
+       "headings": [
+        "Work With Tools You Know and Trust for Smarter Performance M"
+       ]
+      },
+      "1280": {
+       "refH": 1006,
+       "refY": 3978,
+       "headings": [
+        "Work With Tools You Know and Trust for Smarter Performance M"
+       ]
+      },
+      "1440": {
+       "refH": 1033,
+       "refY": 4008,
+       "headings": [
+        "Work With Tools You Know and Trust for Smarter Performance M"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "performance.cta"
+     ],
+     "ref": [
+      7
+     ],
+     "widths": {
+      "375": {
+       "refH": 390,
+       "refY": 6314,
+       "headings": [
+        "Tap Every User Attribution in\nReal Time with Trackier"
+       ]
+      },
+      "768": {
+       "refH": 410,
+       "refY": 5612,
+       "headings": [
+        "Tap Every User Attribution in\nReal Time with Trackier"
+       ]
+      },
+      "1280": {
+       "refH": 410,
+       "refY": 5024,
+       "headings": [
+        "Tap Every User Attribution in\nReal Time with Trackier"
+       ]
+      },
+      "1440": {
+       "refH": 410,
+       "refY": 5081,
+       "headings": [
+        "Tap Every User Attribution in\nReal Time with Trackier"
+       ]
+      }
+     }
+    }
+   ],
+   "ignored": []
+  },
+  "affiliate-tracking-software": {
+   "route": "/affiliate-tracking-software/",
+   "inventory": [
+    "affiliate-tracking.hero",
+    "affiliate-tracking.tracking",
+    "affiliate-tracking.partners",
+    "affiliate-tracking.customers",
+    "affiliate-tracking.cta",
+    "affiliate-tracking.faq"
+   ],
+   "entries": [
+    {
+     "ids": [
+      "affiliate-tracking.hero"
+     ],
+     "ref": [
+      0
+     ],
+     "widths": {
+      "375": {
+       "refH": 828,
+       "refY": 64,
+       "headings": [
+        "Affiliate Tracking Software for Full-Funnel Attribution"
+       ]
+      },
+      "768": {
+       "refH": 1087,
+       "refY": 64,
+       "headings": [
+        "Affiliate Tracking Software for Full-Funnel Attribution"
+       ]
+      },
+      "1280": {
+       "refH": 557,
+       "refY": 83,
+       "headings": [
+        "Affiliate Tracking Software for Full-Funnel Attribution"
+       ]
+      },
+      "1440": {
+       "refH": 557,
+       "refY": 83,
+       "headings": [
+        "Affiliate Tracking Software for Full-Funnel Attribution"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-tracking.tracking"
+     ],
+     "ref": [
+      1,
+      2
+     ],
+     "note": "H2 section + the 5 H3 blocks section",
+     "widths": {
+      "375": {
+       "refH": 3641,
+       "refY": 942,
+       "headings": [
+        "Your Affiliate Tracking Tool\nfor Smarter, Click-Level Attrib",
+        "Flexible Affiliate Link Software & Tracking Methods to Match"
+       ]
+      },
+      "768": {
+       "refH": 3621,
+       "refY": 1201,
+       "headings": [
+        "Your Affiliate Tracking Tool\nfor Smarter, Click-Level Attrib",
+        "Flexible Affiliate Link Software & Tracking Methods to Match"
+       ]
+      },
+      "1280": {
+       "refH": 2563,
+       "refY": 690,
+       "headings": [
+        "Your Affiliate Tracking Tool\nfor Smarter, Click-Level Attrib",
+        "Flexible Affiliate Link Software & Tracking Methods to Match"
+       ]
+      },
+      "1440": {
+       "refH": 2453,
+       "refY": 690,
+       "headings": [
+        "Your Affiliate Tracking Tool\nfor Smarter, Click-Level Attrib",
+        "Flexible Affiliate Link Software & Tracking Methods to Match"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-tracking.partners"
+     ],
+     "ref": [
+      3
+     ],
+     "widths": {
+      "375": {
+       "refH": 1346,
+       "refY": 4592,
+       "headings": [
+        "Smarter Partner Management for Scalable Growth"
+       ]
+      },
+      "768": {
+       "refH": 956,
+       "refY": 4872,
+       "headings": [
+        "Smarter Partner Management for Scalable Growth"
+       ]
+      },
+      "1280": {
+       "refH": 864,
+       "refY": 3302,
+       "headings": [
+        "Smarter Partner Management for Scalable Growth"
+       ]
+      },
+      "1440": {
+       "refH": 864,
+       "refY": 3193,
+       "headings": [
+        "Smarter Partner Management for Scalable Growth"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-tracking.customers"
+     ],
+     "ref": [
+      4
+     ],
+     "widths": {
+      "375": {
+       "refH": 446,
+       "refY": 5938,
+       "headings": [
+        "Fast growing companies using Trackier"
+       ]
+      },
+      "768": {
+       "refH": 525,
+       "refY": 5898,
+       "headings": [
+        "Fast growing companies using Trackier"
+       ]
+      },
+      "1280": {
+       "refH": 402,
+       "refY": 4236,
+       "headings": [
+        "Fast growing companies using Trackier"
+       ]
+      },
+      "1440": {
+       "refH": 431,
+       "refY": 4126,
+       "headings": [
+        "Fast growing companies using Trackier"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-tracking.cta"
+     ],
+     "ref": [
+      5
+     ],
+     "widths": {
+      "375": {
+       "refH": 556,
+       "refY": 6414,
+       "headings": [
+        "Combine your mobile and web attribution in one Dashboard."
+       ]
+      },
+      "768": {
+       "refH": 635,
+       "refY": 6503,
+       "headings": [
+        "Combine your mobile and web attribution in one Dashboard."
+       ]
+      },
+      "1280": {
+       "refH": 498,
+       "refY": 4638,
+       "headings": [
+        "Combine your mobile and web attribution in one Dashboard."
+       ]
+      },
+      "1440": {
+       "refH": 498,
+       "refY": 4557,
+       "headings": [
+        "Combine your mobile and web attribution in one Dashboard."
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-tracking.faq"
+     ],
+     "ref": [
+      6
+     ],
+     "widths": {
+      "375": {
+       "refH": 971,
+       "refY": 6970,
+       "headings": [
+        "Frequently Asked Questions"
+       ]
+      },
+      "768": {
+       "refH": 748,
+       "refY": 7137,
+       "headings": [
+        "Frequently Asked Questions"
+       ]
+      },
+      "1280": {
+       "refH": 697,
+       "refY": 5135,
+       "headings": [
+        "Frequently Asked Questions"
+       ]
+      },
+      "1440": {
+       "refH": 697,
+       "refY": 5055,
+       "headings": [
+        "Frequently Asked Questions"
+       ]
+      }
+     }
+    }
+   ],
+   "ignored": []
+  },
+  "affiliate-marketing-platform": {
+   "route": "/affiliate-marketing-platform/",
+   "inventory": [
+    "affiliate-platform.hero",
+    "affiliate-platform.intro",
+    "affiliate-platform.use-cases",
+    "affiliate-platform.key-features",
+    "affiliate-platform.whitepaper",
+    "affiliate-platform.audience",
+    "affiliate-platform.faq"
+   ],
+   "entries": [
+    {
+     "ids": [
+      "affiliate-platform.hero"
+     ],
+     "ref": [
+      0
+     ],
+     "widths": {
+      "375": {
+       "refH": 754,
+       "refY": 64,
+       "headings": [
+        "All‑in‑one Affiliate Marketing Platform for Partnerships"
+       ]
+      },
+      "768": {
+       "refH": 1076,
+       "refY": 64,
+       "headings": [
+        "All‑in‑one Affiliate Marketing Platform for Partnerships"
+       ]
+      },
+      "1280": {
+       "refH": 540,
+       "refY": 83,
+       "headings": [
+        "All‑in‑one Affiliate Marketing Platform for Partnerships"
+       ]
+      },
+      "1440": {
+       "refH": 540,
+       "refY": 83,
+       "headings": [
+        "All‑in‑one Affiliate Marketing Platform for Partnerships"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-platform.intro",
+      "affiliate-platform.use-cases",
+      "affiliate-platform.key-features"
+     ],
+     "ref": [
+      1
+     ],
+     "note": "One reference container: intro, 6 use cases + CTA card, 5 key-feature blocks",
+     "widths": {
+      "375": {
+       "refH": 8522,
+       "refY": 818,
+       "headings": [
+        "Affiliate Marketing Platform Software for Tracking and\nManag"
+       ]
+      },
+      "768": {
+       "refH": 8286,
+       "refY": 1140,
+       "headings": [
+        "Affiliate Marketing Platform Software for Tracking and\nManag"
+       ]
+      },
+      "1280": {
+       "refH": 5053,
+       "refY": 623,
+       "headings": [
+        "Affiliate Marketing Platform Software for Tracking and\nManag"
+       ]
+      },
+      "1440": {
+       "refH": 5070,
+       "refY": 623,
+       "headings": [
+        "Affiliate Marketing Platform Software for Tracking and\nManag"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-platform.whitepaper",
+      "affiliate-platform.audience"
+     ],
+     "ref": [
+      2
+     ],
+     "note": "Whitepaper promo and the navy \"Built for Marketing and Partnership Teams\" band share a container",
+     "widths": {
+      "375": {
+       "refH": 1185,
+       "refY": 9339,
+       "headings": [
+        "Explore Affiliate\nMarketing Whitepapers"
+       ]
+      },
+      "768": {
+       "refH": 1289,
+       "refY": 9426,
+       "headings": [
+        "Explore Affiliate\nMarketing Whitepapers"
+       ]
+      },
+      "1280": {
+       "refH": 941,
+       "refY": 5676,
+       "headings": [
+        "Explore Affiliate\nMarketing Whitepapers"
+       ]
+      },
+      "1440": {
+       "refH": 908,
+       "refY": 5693,
+       "headings": [
+        "Explore Affiliate\nMarketing Whitepapers"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "affiliate-platform.faq"
+     ],
+     "ref": [
+      3
+     ],
+     "widths": {
+      "375": {
+       "refH": 905,
+       "refY": 10524,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "768": {
+       "refH": 668,
+       "refY": 10715,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "1280": {
+       "refH": 562,
+       "refY": 6617,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "1440": {
+       "refH": 562,
+       "refY": 6601,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      }
+     }
+    }
+   ],
+   "ignored": []
+  },
+  "pricing": {
+   "route": "/pricing/",
+   "inventory": [
+    "pricing.hero",
+    "pricing.trial",
+    "pricing.features",
+    "pricing.faq",
+    "pricing.cta"
+   ],
+   "entries": [
+    {
+     "ids": [
+      "pricing.hero"
+     ],
+     "ref": [
+      0
+     ],
+     "note": "Centred hero with the two-step quote card inside",
+     "widths": {
+      "375": {
+       "refH": 1001,
+       "refY": 64,
+       "headings": [
+        "Your Goals. Your Growth. Your Prices."
+       ]
+      },
+      "768": {
+       "refH": 950,
+       "refY": 64,
+       "headings": [
+        "Your Goals. Your Growth. Your Prices."
+       ]
+      },
+      "1280": {
+       "refH": 808,
+       "refY": 83,
+       "headings": [
+        "Your Goals. Your Growth. Your Prices."
+       ]
+      },
+      "1440": {
+       "refH": 808,
+       "refY": 83,
+       "headings": [
+        "Your Goals. Your Growth. Your Prices."
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "pricing.trial"
+     ],
+     "ref": [
+      1
+     ],
+     "widths": {
+      "375": {
+       "refH": 250,
+       "refY": 1065,
+       "headings": [
+        "Track the First 10,000 Conversions for Free"
+       ]
+      },
+      "768": {
+       "refH": 318,
+       "refY": 1014,
+       "headings": [
+        "Track the First 10,000 Conversions for Free"
+       ]
+      },
+      "1280": {
+       "refH": 288,
+       "refY": 891,
+       "headings": [
+        "Track the First 10,000 Conversions for Free"
+       ]
+      },
+      "1440": {
+       "refH": 288,
+       "refY": 891,
+       "headings": [
+        "Track the First 10,000 Conversions for Free"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "pricing.features"
+     ],
+     "ref": [
+      2,
+      3
+     ],
+     "note": "Heading section + 12 icon boxes",
+     "widths": {
+      "375": {
+       "refH": 3432,
+       "refY": 1345,
+       "headings": [
+        "Turn Clicks Into Conversions\nWith These Powerful Features",
+        "Improved Conversions & Smarter Tracking"
+       ]
+      },
+      "768": {
+       "refH": 2312,
+       "refY": 1362,
+       "headings": [
+        "Turn Clicks Into Conversions\nWith These Powerful Features",
+        "Improved Conversions & Smarter Tracking"
+       ]
+      },
+      "1280": {
+       "refH": 2482,
+       "refY": 1209,
+       "headings": [
+        "Turn Clicks Into Conversions\nWith These Powerful Features",
+        "Improved Conversions & Smarter Tracking"
+       ]
+      },
+      "1440": {
+       "refH": 2482,
+       "refY": 1209,
+       "headings": [
+        "Turn Clicks Into Conversions\nWith These Powerful Features",
+        "Improved Conversions & Smarter Tracking"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "pricing.faq"
+     ],
+     "ref": [
+      4
+     ],
+     "widths": {
+      "375": {
+       "refH": 679,
+       "refY": 4817,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "768": {
+       "refH": 598,
+       "refY": 3714,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "1280": {
+       "refH": 573,
+       "refY": 3721,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      },
+      "1440": {
+       "refH": 573,
+       "refY": 3721,
+       "headings": [
+        "Frequently Asked, Clearly Answered"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "pricing.cta"
+     ],
+     "ref": [
+      5
+     ],
+     "widths": {
+      "375": {
+       "refH": 434,
+       "refY": 5506,
+       "headings": [
+        "Still Comparing? We’ll Help You Decide"
+       ]
+      },
+      "768": {
+       "refH": 375,
+       "refY": 4322,
+       "headings": [
+        "Still Comparing? We’ll Help You Decide"
+       ]
+      },
+      "1280": {
+       "refH": 375,
+       "refY": 4294,
+       "headings": [
+        "Still Comparing? We’ll Help You Decide"
+       ]
+      },
+      "1440": {
+       "refH": 375,
+       "refY": 4294,
+       "headings": [
+        "Still Comparing? We’ll Help You Decide"
+       ]
+      }
+     }
+    }
+   ],
+   "ignored": []
+  },
+  "about-us": {
+   "route": "/about-us/",
+   "inventory": [
+    "about.hero",
+    "about.story",
+    "about.numbers",
+    "about.culture",
+    "about.innovation",
+    "about.timeline",
+    "about.why",
+    "about.join"
+   ],
+   "entries": [
+    {
+     "ids": [
+      "about.hero"
+     ],
+     "ref": [
+      0
+     ],
+     "widths": {
+      "375": {
+       "refH": 404,
+       "refY": 64,
+       "headings": [
+        "Shaping the Future of\nPartner Marketing"
+       ]
+      },
+      "768": {
+       "refH": 494,
+       "refY": 64,
+       "headings": [
+        "Shaping the Future of\nPartner Marketing"
+       ]
+      },
+      "1280": {
+       "refH": 434,
+       "refY": 83,
+       "headings": [
+        "Shaping the Future of\nPartner Marketing"
+       ]
+      },
+      "1440": {
+       "refH": 434,
+       "refY": 83,
+       "headings": [
+        "Shaping the Future of\nPartner Marketing"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "about.story"
+     ],
+     "ref": [
+      1
+     ],
+     "widths": {
+      "375": {
+       "refH": 1842,
+       "refY": 468,
+       "headings": [
+        "Our Story"
+       ]
+      },
+      "768": {
+       "refH": 1396,
+       "refY": 558,
+       "headings": [
+        "Our Story"
+       ]
+      },
+      "1280": {
+       "refH": 1098,
+       "refY": 517,
+       "headings": [
+        "Our Story"
+       ]
+      },
+      "1440": {
+       "refH": 1098,
+       "refY": 517,
+       "headings": [
+        "Our Story"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "about.numbers"
+     ],
+     "ref": [
+      2
+     ],
+     "widths": {
+      "375": {
+       "refH": 860,
+       "refY": 2310,
+       "headings": [
+        "Trackier By the Numbers"
+       ]
+      },
+      "768": {
+       "refH": 614,
+       "refY": 1954,
+       "headings": [
+        "Trackier By the Numbers"
+       ]
+      },
+      "1280": {
+       "refH": 498,
+       "refY": 1615,
+       "headings": [
+        "Trackier By the Numbers"
+       ]
+      },
+      "1440": {
+       "refH": 498,
+       "refY": 1615,
+       "headings": [
+        "Trackier By the Numbers"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "about.culture"
+     ],
+     "ref": [
+      3
+     ],
+     "widths": {
+      "375": {
+       "refH": 702,
+       "refY": 3170,
+       "headings": [
+        "Growing Better Together"
+       ]
+      },
+      "768": {
+       "refH": 1189,
+       "refY": 2568,
+       "headings": [
+        "Growing Better Together"
+       ]
+      },
+      "1280": {
+       "refH": 571,
+       "refY": 2113,
+       "headings": [
+        "Growing Better Together"
+       ]
+      },
+      "1440": {
+       "refH": 571,
+       "refY": 2113,
+       "headings": [
+        "Growing Better Together"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "about.innovation"
+     ],
+     "ref": [
+      4
+     ],
+     "widths": {
+      "375": {
+       "refH": 661,
+       "refY": 3872,
+       "headings": [
+        "Our Commitment to Innovation"
+       ]
+      },
+      "768": {
+       "refH": 573,
+       "refY": 3757,
+       "headings": [
+        "Our Commitment to Innovation"
+       ]
+      },
+      "1280": {
+       "refH": 405,
+       "refY": 2684,
+       "headings": [
+        "Our Commitment to Innovation"
+       ]
+      },
+      "1440": {
+       "refH": 405,
+       "refY": 2684,
+       "headings": [
+        "Our Commitment to Innovation"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "about.timeline"
+     ],
+     "ref": [
+      5
+     ],
+     "widths": {
+      "375": {
+       "refH": 2616,
+       "refY": 4533,
+       "headings": [
+        "Our Journey: Key Milestones"
+       ]
+      },
+      "768": {
+       "refH": 2591,
+       "refY": 4330,
+       "headings": [
+        "Our Journey: Key Milestones"
+       ]
+      },
+      "1280": {
+       "refH": 2559,
+       "refY": 3089,
+       "headings": [
+        "Our Journey: Key Milestones"
+       ]
+      },
+      "1440": {
+       "refH": 2559,
+       "refY": 3089,
+       "headings": [
+        "Our Journey: Key Milestones"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "about.why"
+     ],
+     "ref": [
+      6
+     ],
+     "widths": {
+      "375": {
+       "refH": 1034,
+       "refY": 7149,
+       "headings": [
+        "Why Choose Trackier?"
+       ]
+      },
+      "768": {
+       "refH": 672,
+       "refY": 6921,
+       "headings": [
+        "Why Choose Trackier?"
+       ]
+      },
+      "1280": {
+       "refH": 540,
+       "refY": 5648,
+       "headings": [
+        "Why Choose Trackier?"
+       ]
+      },
+      "1440": {
+       "refH": 540,
+       "refY": 5648,
+       "headings": [
+        "Why Choose Trackier?"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "about.join"
+     ],
+     "ref": [
+      7
+     ],
+     "widths": {
+      "375": {
+       "refH": 608,
+       "refY": 8183,
+       "headings": [
+        "Join Us"
+       ]
+      },
+      "768": {
+       "refH": 521,
+       "refY": 7593,
+       "headings": [
+        "Join Us"
+       ]
+      },
+      "1280": {
+       "refH": 455,
+       "refY": 6188,
+       "headings": [
+        "Join Us"
+       ]
+      },
+      "1440": {
+       "refH": 441,
+       "refY": 6188,
+       "headings": [
+        "Join Us"
+       ]
+      }
+     }
+    }
+   ],
+   "ignored": []
+  },
+  "request-demo": {
+   "route": "/request-demo/",
+   "inventory": [
+    "request-demo.hero",
+    "request-demo.logos",
+    "request-demo.testimonials"
+   ],
+   "entries": [
+    {
+     "ids": [
+      "request-demo.hero"
+     ],
+     "ref": [
+      0
+     ],
+     "note": "Intro, G2 block and the demo form",
+     "widths": {
+      "375": {
+       "refH": 1600,
+       "refY": 64,
+       "headings": [
+        "Embrace new opportunities and scale easily with the Best Per"
+       ]
+      },
+      "768": {
+       "refH": 2046,
+       "refY": 64,
+       "headings": [
+        "Embrace new opportunities and scale easily with the Best Per"
+       ]
+      },
+      "1280": {
+       "refH": 948,
+       "refY": 83,
+       "headings": [
+        "Embrace new opportunities and scale easily with the Best Per"
+       ]
+      },
+      "1440": {
+       "refH": 948,
+       "refY": 83,
+       "headings": [
+        "Embrace new opportunities and scale easily with the Best Per"
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "request-demo.logos"
+     ],
+     "ref": [
+      1
+     ],
+     "widths": {
+      "375": {
+       "refH": 200,
+       "refY": 1664,
+       "headings": [
+        null
+       ]
+      },
+      "768": {
+       "refH": 220,
+       "refY": 2110,
+       "headings": [
+        null
+       ]
+      },
+      "1280": {
+       "refH": 220,
+       "refY": 1031,
+       "headings": [
+        null
+       ]
+      },
+      "1440": {
+       "refH": 220,
+       "refY": 1031,
+       "headings": [
+        null
+       ]
+      }
+     }
+    },
+    {
+     "ids": [
+      "request-demo.testimonials"
+     ],
+     "ref": [
+      2
+     ],
+     "widths": {
+      "375": {
+       "refH": 416,
+       "refY": 1864,
+       "headings": [
+        "Testimonials"
+       ]
+      },
+      "768": {
+       "refH": 445,
+       "refY": 2330,
+       "headings": [
+        "Testimonials"
+       ]
+      },
+      "1280": {
+       "refH": 520,
+       "refY": 1251,
+       "headings": [
+        "Testimonials"
+       ]
+      },
+      "1440": {
+       "refH": 520,
+       "refY": 1251,
+       "headings": [
+        "Testimonials"
+       ]
+      }
+     }
+    }
+   ],
+   "ignored": []
+  }
+ }
+}

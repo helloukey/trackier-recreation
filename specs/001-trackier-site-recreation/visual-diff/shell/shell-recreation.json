@@ -1,0 +1,967 @@
+{
+ "header": {
+  "onDark@1440": {
+   "h": 83,
+   "bg": "rgb(4, 8, 40)",
+   "logo": {
+    "x": 70,
+    "y": 31,
+    "w": 189,
+    "h": 22
+   },
+   "titles": [
+    {
+     "text": "Platform",
+     "x": 309,
+     "y": 20,
+     "w": 125,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Pricing",
+     "x": 434,
+     "y": 20,
+     "w": 94,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Resources",
+     "x": 529,
+     "y": 20,
+     "w": 142,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Why Trackier",
+     "x": 670,
+     "y": 20,
+     "w": 165,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Request Demo",
+     "x": 1107,
+     "y": 21,
+     "w": 144,
+     "h": 42
+    },
+    {
+     "text": "Free Trial (on trackier.com)",
+     "x": 1271,
+     "y": 21,
+     "w": 99,
+     "h": 42
+    }
+   ]
+  },
+  "onDark@1280": {
+   "h": 83,
+   "bg": "rgb(4, 8, 40)",
+   "logo": {
+    "x": 10,
+    "y": 31,
+    "w": 189,
+    "h": 22
+   },
+   "titles": [
+    {
+     "text": "Platform",
+     "x": 249,
+     "y": 20,
+     "w": 125,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Pricing",
+     "x": 374,
+     "y": 20,
+     "w": 94,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Resources",
+     "x": 469,
+     "y": 20,
+     "w": 142,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Why Trackier",
+     "x": 610,
+     "y": 20,
+     "w": 165,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Request Demo",
+     "x": 1007,
+     "y": 21,
+     "w": 144,
+     "h": 42
+    },
+    {
+     "text": "Free Trial (on trackier.com)",
+     "x": 1171,
+     "y": 21,
+     "w": 99,
+     "h": 42
+    }
+   ]
+  },
+  "onDark@1025": {
+   "h": 106,
+   "bg": "rgb(4, 8, 40)",
+   "logo": {
+    "x": 10,
+    "y": 42,
+    "w": 189,
+    "h": 22
+   },
+   "titles": [
+    {
+     "text": "Platform",
+     "x": 249,
+     "y": 10,
+     "w": 125,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Pricing",
+     "x": 374,
+     "y": 10,
+     "w": 94,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Resources",
+     "x": 469,
+     "y": 10,
+     "w": 142,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    },
+    {
+     "text": "Why Trackier",
+     "x": 249,
+     "y": 53,
+     "w": 165,
+     "h": 43,
+     "color": "rgb(255, 255, 255)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Request Demo",
+     "x": 752,
+     "y": 32,
+     "w": 144,
+     "h": 42
+    },
+    {
+     "text": "Free Trial (on trackier.com)",
+     "x": 916,
+     "y": 32,
+     "w": 99,
+     "h": 42
+    }
+   ]
+  },
+  "onLight@1440": {
+   "h": 83,
+   "bg": "rgb(255, 255, 255)",
+   "logo": {
+    "x": 70,
+    "y": 31,
+    "w": 189,
+    "h": 22
+   },
+   "titles": [
+    {
+     "text": "Platform",
+     "x": 309,
+     "y": 20,
+     "w": 125,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Pricing",
+     "x": 434,
+     "y": 20,
+     "w": 94,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Resources",
+     "x": 529,
+     "y": 20,
+     "w": 142,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Why Trackier",
+     "x": 670,
+     "y": 20,
+     "w": 165,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Request Demo",
+     "x": 1107,
+     "y": 21,
+     "w": 144,
+     "h": 42
+    },
+    {
+     "text": "Free Trial (on trackier.com)",
+     "x": 1271,
+     "y": 21,
+     "w": 99,
+     "h": 42
+    }
+   ]
+  },
+  "onLight@1280": {
+   "h": 83,
+   "bg": "rgb(255, 255, 255)",
+   "logo": {
+    "x": 10,
+    "y": 31,
+    "w": 189,
+    "h": 22
+   },
+   "titles": [
+    {
+     "text": "Platform",
+     "x": 249,
+     "y": 20,
+     "w": 125,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Pricing",
+     "x": 374,
+     "y": 20,
+     "w": 94,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Resources",
+     "x": 469,
+     "y": 20,
+     "w": 142,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Why Trackier",
+     "x": 610,
+     "y": 20,
+     "w": 165,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Request Demo",
+     "x": 1007,
+     "y": 21,
+     "w": 144,
+     "h": 42
+    },
+    {
+     "text": "Free Trial (on trackier.com)",
+     "x": 1171,
+     "y": 21,
+     "w": 99,
+     "h": 42
+    }
+   ]
+  },
+  "onLight@1025": {
+   "h": 106,
+   "bg": "rgb(255, 255, 255)",
+   "logo": {
+    "x": 10,
+    "y": 42,
+    "w": 189,
+    "h": 22
+   },
+   "titles": [
+    {
+     "text": "Platform",
+     "x": 249,
+     "y": 10,
+     "w": 125,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Pricing",
+     "x": 374,
+     "y": 10,
+     "w": 94,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Resources",
+     "x": 469,
+     "y": 10,
+     "w": 142,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    },
+    {
+     "text": "Why Trackier",
+     "x": 249,
+     "y": 53,
+     "w": 165,
+     "h": 43,
+     "color": "rgb(0, 0, 0)"
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Request Demo",
+     "x": 752,
+     "y": 32,
+     "w": 144,
+     "h": 42
+    },
+    {
+     "text": "Free Trial (on trackier.com)",
+     "x": 916,
+     "y": 32,
+     "w": 99,
+     "h": 42
+    }
+   ]
+  }
+ },
+ "menus": {
+  "Platform": {
+   "expanded": "true",
+   "triggerColor": "rgb(255, 80, 126)",
+   "panel": {
+    "x": 60,
+    "y": 63,
+    "w": 1320,
+    "h": 545
+   },
+   "card": {
+    "x": 70,
+    "y": 73,
+    "w": 1300,
+    "h": 535,
+    "radius": "22px",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.5) 0px 3px 32px -22px"
+   },
+   "links": [
+    {
+     "text": "Marketing Analytics (on trackier.com)",
+     "x": 110,
+     "y": 163,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Automated Invoicing (on trackier.com)",
+     "x": 110,
+     "y": 234,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Campaign Management (on trackier.com)",
+     "x": 110,
+     "y": 305,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Marketing Automation (on trackier.com)",
+     "x": 110,
+     "y": 376,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Fraud Prevention (on trackier.com)",
+     "x": 110,
+     "y": 447,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "E-Commerce (on trackier.com)",
+     "x": 507,
+     "y": 163,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Banking (on trackier.com)",
+     "x": 507,
+     "y": 234,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Fintech (on trackier.com)",
+     "x": 507,
+     "y": 305,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Travel (on trackier.com)",
+     "x": 507,
+     "y": 376,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Media & Networks (on trackier.com)",
+     "x": 507,
+     "y": 447,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "SaaS (on trackier.com)",
+     "x": 507,
+     "y": 518,
+     "w": 310,
+     "h": 50
+    },
+    {
+     "text": "Performance MarketingSoftware",
+     "x": 933,
+     "y": 159,
+     "w": 367,
+     "h": 70
+    },
+    {
+     "text": "Affiliate TrackingSoftware",
+     "x": 933,
+     "y": 259,
+     "w": 367,
+     "h": 70
+    },
+    {
+     "text": "PartnerEcosystem (on trackier.com)",
+     "x": 933,
+     "y": 359,
+     "w": 367,
+     "h": 70
+    }
+   ]
+  },
+  "Resources": {
+   "expanded": "true",
+   "triggerColor": "rgb(255, 80, 126)",
+   "panel": {
+    "x": 517,
+    "y": 63,
+    "w": 365,
+    "h": 708
+   },
+   "card": {
+    "x": 527,
+    "y": 73,
+    "w": 345,
+    "h": 698,
+    "radius": "22px",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.5) 0px 3px 32px -22px"
+   },
+   "links": [
+    {
+     "text": "Glossary (on trackier.com)",
+     "x": 567,
+     "y": 113,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Blogs (on trackier.com)",
+     "x": 567,
+     "y": 184,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Case Studies (on trackier.com)",
+     "x": 567,
+     "y": 255,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "E-Books and Guides (on trackier.com)",
+     "x": 567,
+     "y": 326,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Industry Reports (on trackier.com)",
+     "x": 567,
+     "y": 397,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Checklist (on trackier.com)",
+     "x": 567,
+     "y": 468,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Product Updates (on trackier.com)",
+     "x": 567,
+     "y": 539,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Whitepaper (on trackier.com)",
+     "x": 567,
+     "y": 610,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Watchroom (on trackier.com)",
+     "x": 567,
+     "y": 681,
+     "w": 265,
+     "h": 50
+    }
+   ]
+  },
+  "Why Trackier": {
+   "expanded": "true",
+   "triggerColor": "rgb(255, 80, 126)",
+   "panel": {
+    "x": 658,
+    "y": 63,
+    "w": 365,
+    "h": 566
+   },
+   "card": {
+    "x": 668,
+    "y": 73,
+    "w": 345,
+    "h": 556,
+    "radius": "22px",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.2) 0px 0px 10px 0px"
+   },
+   "links": [
+    {
+     "text": "Who We Are",
+     "x": 708,
+     "y": 113,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Careers (on trackier.com)",
+     "x": 708,
+     "y": 184,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Newsroom (on trackier.com)",
+     "x": 708,
+     "y": 255,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Contact Us (on trackier.com)",
+     "x": 708,
+     "y": 326,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Compare Us (on trackier.com)",
+     "x": 708,
+     "y": 397,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Security and Compliance (on trackier.com)",
+     "x": 708,
+     "y": 468,
+     "w": 265,
+     "h": 50
+    },
+    {
+     "text": "Social Impact (on trackier.com)",
+     "x": 708,
+     "y": 539,
+     "w": 265,
+     "h": 50
+    }
+   ]
+  }
+ },
+ "mobile": {
+  "375": {
+   "toggle": [
+    321,
+    20,
+    44,
+    24
+   ],
+   "open": {
+    "nav": [
+     10,
+     66,
+     355,
+     172
+    ],
+    "rows": [
+     {
+      "text": "Platform",
+      "y": 66,
+      "h": 43
+     },
+     {
+      "text": "Pricing",
+      "y": 109,
+      "h": 43
+     },
+     {
+      "text": "Resources",
+      "y": 152,
+      "h": 43
+     },
+     {
+      "text": "Why Trackier",
+      "y": 195,
+      "h": 43
+     }
+    ],
+    "bodyOverflow": "visible"
+   }
+  },
+  "768": {
+   "toggle": [
+    714,
+    20,
+    44,
+    24
+   ],
+   "open": {
+    "nav": [
+     249,
+     66,
+     509,
+     172
+    ],
+    "rows": [
+     {
+      "text": "Platform",
+      "y": 66,
+      "h": 43
+     },
+     {
+      "text": "Pricing",
+      "y": 109,
+      "h": 43
+     },
+     {
+      "text": "Resources",
+      "y": 152,
+      "h": 43
+     },
+     {
+      "text": "Why Trackier",
+      "y": 195,
+      "h": 43
+     }
+    ],
+    "bodyOverflow": "visible"
+   }
+  }
+ },
+ "footer": {
+  "375": {
+   "h": 1894,
+   "logo": {
+    "x": 88,
+    "y": 22,
+    "w": 200,
+    "h": 25
+   },
+   "headings": [
+    {
+     "text": "Platform",
+     "x": 30,
+     "y": 146,
+     "w": 315,
+     "h": 20
+    },
+    {
+     "text": "Solutions",
+     "x": 30,
+     "y": 376,
+     "w": 315,
+     "h": 20
+    },
+    {
+     "text": "Why Trackier",
+     "x": 30,
+     "y": 635,
+     "w": 315,
+     "h": 20
+    },
+    {
+     "text": "Resources",
+     "x": 30,
+     "y": 952,
+     "w": 315,
+     "h": 20
+    },
+    {
+     "text": "Quick Links",
+     "x": 30,
+     "y": 1269,
+     "w": 315,
+     "h": 20
+    }
+   ],
+   "badges": [
+    {
+     "alt": "CCPA Compliance",
+     "x": 31,
+     "y": 1637,
+     "w": 90,
+     "h": 50
+    },
+    {
+     "alt": "CCPA READY",
+     "x": 143,
+     "y": 1637,
+     "w": 90,
+     "h": 50
+    },
+    {
+     "alt": "IAS",
+     "x": 254,
+     "y": 1637,
+     "w": 90,
+     "h": 50
+    },
+    {
+     "alt": "ISO",
+     "x": 68,
+     "y": 1707,
+     "w": 90,
+     "h": 50
+    },
+    {
+     "alt": "General Data Protection Regulation",
+     "x": 217,
+     "y": 1707,
+     "w": 90,
+     "h": 50
+    }
+   ]
+  },
+  "768": {
+   "h": 955,
+   "logo": {
+    "x": 20,
+    "y": 23,
+    "w": 200,
+    "h": 25
+   },
+   "headings": [
+    {
+     "text": "Platform",
+     "x": 10,
+     "y": 101,
+     "w": 249,
+     "h": 20
+    },
+    {
+     "text": "Solutions",
+     "x": 259,
+     "y": 101,
+     "w": 249,
+     "h": 20
+    },
+    {
+     "text": "Why Trackier",
+     "x": 509,
+     "y": 101,
+     "w": 249,
+     "h": 20
+    },
+    {
+     "text": "Resources",
+     "x": 10,
+     "y": 428,
+     "w": 374,
+     "h": 20
+    },
+    {
+     "text": "Quick Links",
+     "x": 384,
+     "y": 428,
+     "w": 374,
+     "h": 20
+    }
+   ],
+   "badges": [
+    {
+     "alt": "CCPA Compliance",
+     "x": 197,
+     "y": 800,
+     "w": 69,
+     "h": 30
+    },
+    {
+     "alt": "CCPA READY",
+     "x": 286,
+     "y": 800,
+     "w": 82,
+     "h": 30
+    },
+    {
+     "alt": "IAS",
+     "x": 387,
+     "y": 800,
+     "w": 30,
+     "h": 30
+    },
+    {
+     "alt": "ISO",
+     "x": 437,
+     "y": 800,
+     "w": 37,
+     "h": 30
+    },
+    {
+     "alt": "General Data Protection Regulation",
+     "x": 494,
+     "y": 800,
+     "w": 77,
+     "h": 30
+    }
+   ]
+  },
+  "1440": {
+   "h": 539,
+   "logo": {
+    "x": 70,
+    "y": 23,
+    "w": 200,
+    "h": 25
+   },
+   "headings": [
+    {
+     "text": "Platform",
+     "x": 80,
+     "y": 101,
+     "w": 232,
+     "h": 20
+    },
+    {
+     "text": "Solutions",
+     "x": 342,
+     "y": 101,
+     "w": 232,
+     "h": 20
+    },
+    {
+     "text": "Why Trackier",
+     "x": 604,
+     "y": 101,
+     "w": 232,
+     "h": 20
+    },
+    {
+     "text": "Resources",
+     "x": 866,
+     "y": 101,
+     "w": 232,
+     "h": 20
+    },
+    {
+     "text": "Quick Links",
+     "x": 1128,
+     "y": 101,
+     "w": 232,
+     "h": 20
+    }
+   ],
+   "badges": [
+    {
+     "alt": "CCPA Compliance",
+     "x": 966,
+     "y": 453,
+     "w": 69,
+     "h": 30
+    },
+    {
+     "alt": "CCPA READY",
+     "x": 1055,
+     "y": 453,
+     "w": 82,
+     "h": 30
+    },
+    {
+     "alt": "IAS",
+     "x": 1156,
+     "y": 453,
+     "w": 30,
+     "h": 30
+    },
+    {
+     "alt": "ISO",
+     "x": 1206,
+     "y": 453,
+     "w": 37,
+     "h": 30
+    },
+    {
+     "alt": "General Data Protection Regulation",
+     "x": 1263,
+     "y": 453,
+     "w": 77,
+     "h": 30
+    }
+   ]
+  }
+ }
+}

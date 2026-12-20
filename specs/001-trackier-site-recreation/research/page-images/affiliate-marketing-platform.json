@@ -1,0 +1,63 @@
+{
+ "page": "affiliate-marketing-platform",
+ "capturedAt": "2026-12-19",
+ "source": "raw reference HTML, content region (between page start and footer), lazy src resolved",
+ "images": [
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/Affiliate-Marketing-banner.avif",
+   "alt": "Affiliate marketing banner",
+   "width": 891,
+   "height": 512,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/ready-to-scale.avif",
+   "alt": "Ready to scale growth",
+   "width": 669,
+   "height": 416,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/blind-spots.avif",
+   "alt": "Marketing attribution blind spots",
+   "width": 849,
+   "height": 587,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/flexible.avif",
+   "alt": "Flexible marketing solutions",
+   "width": 818,
+   "height": 653,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/Commission-Automation.avif",
+   "alt": "Commission automation workflow",
+   "width": 843,
+   "height": 554,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/reporting.avif",
+   "alt": "Performance reporting dashboard",
+   "width": 831,
+   "height": 637,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/traffic-quality.avif",
+   "alt": "Traffic quality analysis",
+   "width": 891,
+   "height": 584,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/02/explore-whitepaper.avif",
+   "alt": "Explore whitepaper call to action",
+   "width": 662,
+   "height": 439,
+   "firstOccurrence": true
+  }
+ ]
+}

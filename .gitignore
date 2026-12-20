@@ -1,0 +1,30 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.env*
+!.env.example
+
+# Test & verification artefacts (report.json files are kept for evidence)
+test-results/
+playwright-report/
+specs/*/visual-diff/**/*.png
+
+# Impeccable runtime state (shared artefacts like design.json stay committed)
+.impeccable/config.local.json
+.impeccable/hook.cache.json
+.impeccable/live/*
+!.impeccable/live/config.json
+.impeccable/screenshots/
+.impeccable/cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+public/fonts/

@@ -1,0 +1,41 @@
+# Spec Kit extension hooks: design-skill gates.
+# Each /speckit-* command reads this file and runs the mandatory hooks (optional: false).
+# The gate skills live in .claude/skills/design-gate-*/ and call the globally installed
+# design skills (ui-ux-pro-max, impeccable, vercel-*, web-design-guidelines, webapp-testing).
+# To switch one off temporarily, set enabled: false.
+hooks:
+  after_specify:
+    - extension: design-skills
+      command: design-gate-spec
+      description: Make sure the spec has a measurable Visual Reference section (pages, breakpoints, states, motion, assets, fidelity criteria)
+      prompt: Complete the spec's Visual Reference section?
+      optional: false
+      enabled: true
+  before_plan:
+    - extension: design-skills
+      command: design-gate-plan
+      description: Measure the source site into DESIGN.md and gather React/UX rules into design-research.md
+      prompt: Capture the source design system before planning?
+      optional: false
+      enabled: true
+  after_tasks:
+    - extension: design-skills
+      command: design-gate-tasks
+      description: Add design-token, visual-verification and design-review tasks to tasks.md
+      prompt: Add the design-quality tasks to tasks.md?
+      optional: false
+      enabled: true
+  before_implement:
+    - extension: design-skills
+      command: design-gate-implement
+      description: Load DESIGN.md, Impeccable context and the React best-practice skills before writing UI code
+      prompt: Load the design skills before implementing?
+      optional: false
+      enabled: true
+  after_implement:
+    - extension: design-skills
+      command: design-gate-review
+      description: Run impeccable detect/audit, web-design-guidelines, React review and visual comparison; fix what they find
+      prompt: Run the design review gate?
+      optional: false
+      enabled: true

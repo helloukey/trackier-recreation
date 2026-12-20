@@ -1,0 +1,951 @@
+{
+ "page": "affiliate-tracking-software",
+ "width": 375,
+ "generatedAt": "2026-12-20T14:45:21.574Z",
+ "mismatchPct": 17.54,
+ "pixels": {
+  "mismatchPct": 17.54,
+  "comparedHeight": 9752,
+  "refHeight": 9824,
+  "recHeight": 9752
+ },
+ "docH": {
+  "ref": 9824,
+  "rec": 9752,
+  "deltaPct": -0.7
+ },
+ "sections": [
+  {
+   "id": "affiliate-tracking.hero",
+   "ref": [
+    0
+   ],
+   "refH": 828,
+   "recH": 825,
+   "deltaPct": -0.4,
+   "pass": true
+  },
+  {
+   "id": "affiliate-tracking.tracking",
+   "ref": [
+    1,
+    2
+   ],
+   "refH": 3641,
+   "recH": 3444,
+   "deltaPct": -5.4,
+   "pass": false
+  },
+  {
+   "id": "affiliate-tracking.partners",
+   "ref": [
+    3
+   ],
+   "refH": 1346,
+   "recH": 1358,
+   "deltaPct": 0.9,
+   "pass": true
+  },
+  {
+   "id": "affiliate-tracking.customers",
+   "ref": [
+    4
+   ],
+   "refH": 446,
+   "recH": 556,
+   "deltaPct": 24.7,
+   "pass": false
+  },
+  {
+   "id": "affiliate-tracking.cta",
+   "ref": [
+    5
+   ],
+   "refH": 556,
+   "recH": 637,
+   "deltaPct": 14.6,
+   "pass": false
+  },
+  {
+   "id": "affiliate-tracking.faq",
+   "ref": [
+    6
+   ],
+   "refH": 971,
+   "recH": 973,
+   "deltaPct": 0.2,
+   "pass": true
+  }
+ ],
+ "order": {
+  "expected": [
+   "affiliate-tracking.hero",
+   "affiliate-tracking.tracking",
+   "affiliate-tracking.partners",
+   "affiliate-tracking.customers",
+   "affiliate-tracking.cta",
+   "affiliate-tracking.faq"
+  ],
+  "actual": [
+   "affiliate-tracking.hero",
+   "affiliate-tracking.tracking",
+   "affiliate-tracking.partners",
+   "affiliate-tracking.customers",
+   "affiliate-tracking.cta",
+   "affiliate-tracking.faq"
+  ],
+  "pass": true
+ },
+ "headings": {
+  "total": 27,
+  "ok": 23,
+  "pass": false,
+  "items": [
+   {
+    "text": "Affiliate Tracking Software for Full-Funnel Attribution",
+    "tag": "h1",
+    "recTag": "h1",
+    "status": "ok",
+    "ref": {
+     "size": "32px",
+     "weight": "700",
+     "lh": "35.2px"
+    },
+    "rec": {
+     "size": "32px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "Your Affiliate Tracking Tool\nfor Smarter, Click-Level Attrib",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "600",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "32px"
+    }
+   },
+   {
+    "text": "Flexible Affiliate Link Software & Tracking Methods to Match",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "33px"
+    },
+    "rec": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "28px"
+    }
+   },
+   {
+    "text": "Cross-Device Tracking in Your Affiliate Marketing Software",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "33px"
+    },
+    "rec": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "28px"
+    }
+   },
+   {
+    "text": "Go Beyond Cookie-Based Affiliate Tracking",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "33px"
+    },
+    "rec": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "28px"
+    }
+   },
+   {
+    "text": "Seamless Deep Linking from Web to App",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "33px"
+    },
+    "rec": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "28px"
+    }
+   },
+   {
+    "text": "Built-In Privacy Compliance and Secure Data Handling",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "33px"
+    },
+    "rec": {
+     "size": "22px",
+     "weight": "600",
+     "lh": "28px"
+    }
+   },
+   {
+    "text": "Smarter Partner Management for Scalable Growth",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "600",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "32px"
+    }
+   },
+   {
+    "text": "Marketing Analytics",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Automated Payouts",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Customized Reports",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Fraud Prevention",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Fast growing companies using Trackier",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "17px",
+     "weight": "700",
+     "lh": "20.4px"
+    },
+    "rec": {
+     "size": "32px",
+     "weight": "700",
+     "lh": "40px"
+    }
+   },
+   {
+    "text": "TRUSTED BY 1500+ HAPPY CUSTOMERS ACROSS 20+ COUNTRIES",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "17px",
+     "weight": "700",
+     "lh": "20.4px"
+    },
+    "rec": {
+     "size": "18px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Combine your mobile and web attribution in one Dashboard.",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "19px",
+     "weight": "700",
+     "lh": "22.8px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "32px"
+    }
+   },
+   {
+    "text": "Frequently Asked Questions",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "Is free affiliate tracking software a good option for beginn",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "How does affiliate tracking software prevent fraud?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "What is deep linking in affiliate marketing?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Can affiliate tracking software track users across multiple ",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "What features should you look for in affiliate tracking soft",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "How is free affiliate marketing tracking software different ",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   }
+  ]
+ },
+ "type": {
+  "compared": 34,
+  "pass": false,
+  "items": [
+   {
+    "text": "Affiliate Tracking Software for Full-Funnel Attribution",
+    "tag": "h1",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "35.2px",
+      "rec": "36px"
+     }
+    }
+   },
+   {
+    "text": "Your Affiliate Tracking Tool\nfor Smarter, Click-Level Attrib",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "26px"
+     },
+     "lh": {
+      "ref": "24px",
+      "rec": "32px"
+     }
+    }
+   },
+   {
+    "text": "Flexible Affiliate Link Software & Tracking Methods to Match",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "33px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Cross-Device Tracking in Your Affiliate Marketing Software",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "33px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Go Beyond Cookie-Based Affiliate Tracking",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "33px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Seamless Deep Linking from Web to App",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "33px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Built-In Privacy Compliance and Secure Data Handling",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "33px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Smarter Partner Management for Scalable Growth",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "26px"
+     },
+     "lh": {
+      "ref": "24px",
+      "rec": "32px"
+     }
+    }
+   },
+   {
+    "text": "Fast growing companies using Trackier",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "17px",
+      "rec": "32px"
+     },
+     "lh": {
+      "ref": "20.4px",
+      "rec": "40px"
+     }
+    }
+   },
+   {
+    "text": "TRUSTED BY 1500+ HAPPY CUSTOMERS ACROSS 20+ COUNTRIES",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "17px",
+      "rec": "18px"
+     },
+     "lh": {
+      "ref": "20.4px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Combine your mobile and web attribution in one Dashboard.",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "19px",
+      "rec": "26px"
+     },
+     "lh": {
+      "ref": "22.8px",
+      "rec": "32px"
+     }
+    }
+   },
+   {
+    "text": "Frequently Asked Questions",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Is free affiliate tracking software a good option for beginn",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "How does affiliate tracking software prevent fraud?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "What is deep linking in affiliate marketing?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Can affiliate tracking software track users across multiple ",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "What features should you look for in affiliate tracking soft",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "How is free affiliate marketing tracking software different ",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Use affiliate tracking software and conversion tracking to m",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     }
+    }
+   },
+   {
+    "text": "Stay ahead with a tracking platform that continuously update",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "15px",
+      "rec": "17px"
+     },
+     "lh": {
+      "ref": "25.5px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Trackier’s affiliate tracking software supports multiple cli",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     },
+     "lh": {
+      "ref": "24px",
+      "rec": "23px"
+     }
+    }
+   },
+   {
+    "text": "Understand the complete user journey across desktops, tablet",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     },
+     "lh": {
+      "ref": "24px",
+      "rec": "23px"
+     }
+    }
+   },
+   {
+    "text": "With rising restrictions on third-party cookies and frequent",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     },
+     "lh": {
+      "ref": "24px",
+      "rec": "23px"
+     }
+    }
+   },
+   {
+    "text": "Boost user engagement and conversion rates with Trackier’s i",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     },
+     "lh": {
+      "ref": "24px",
+      "rec": "23px"
+     }
+    }
+   },
+   {
+    "text": "We prioritize user data protection while helping advertisers",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     },
+     "lh": {
+      "ref": "24px",
+      "rec": "23px"
+     }
+    }
+   },
+   {
+    "text": "Whether you’re managing web or mobile campaigns, Trackier’s ",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "15px",
+      "rec": "17px"
+     },
+     "lh": {
+      "ref": "25.5px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Our platform empowers performance marketers to streamline pa",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "15px",
+      "rec": "17px"
+     },
+     "lh": {
+      "ref": "25.5px",
+      "rec": "28px"
+     }
+    }
+   },
+   {
+    "text": "Tons of insightful data from mobile and web attribution. One",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "22.5px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "For beginners exploring partner marketing, free affiliate tr",
+    "tag": "p",
+    "pass": true
+   }
+  ]
+ },
+ "hover": {
+  "pass": true,
+  "items": []
+ },
+ "overflow": {
+  "320": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "pass": true
+  },
+  "1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "pass": true
+  }
+ },
+ "vhSections": [],
+ "errors": [],
+ "pass": false
+}

@@ -1,0 +1,847 @@
+{
+ "page": "performance-marketing-software",
+ "width": 768,
+ "generatedAt": "2026-12-20T14:31:14.837Z",
+ "mismatchPct": 12.19,
+ "pixels": {
+  "mismatchPct": 12.19,
+  "comparedHeight": 6857,
+  "refHeight": 6951,
+  "recHeight": 6857
+ },
+ "docH": {
+  "ref": 6951,
+  "rec": 6857,
+  "deltaPct": -1.4
+ },
+ "sections": [
+  {
+   "id": "performance.hero",
+   "ref": [
+    0
+   ],
+   "refH": 1337,
+   "recH": 1296,
+   "deltaPct": -3.1,
+   "pass": true
+  },
+  {
+   "id": "performance.logos+performance.value",
+   "ref": [
+    1
+   ],
+   "refH": 372,
+   "recH": 372,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "performance.tabs",
+   "ref": [
+    2
+   ],
+   "refH": 972,
+   "recH": 950,
+   "deltaPct": -2.3,
+   "pass": true
+  },
+  {
+   "id": "performance.testimonials",
+   "ref": [
+    3
+   ],
+   "refH": 441,
+   "recH": 476,
+   "deltaPct": 7.9,
+   "pass": false
+  },
+  {
+   "id": "performance.features",
+   "ref": [
+    4
+   ],
+   "refH": 785,
+   "recH": 887,
+   "deltaPct": 13,
+   "pass": false
+  },
+  {
+   "id": "performance.solutions",
+   "ref": [
+    5
+   ],
+   "refH": 665,
+   "recH": 665,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "performance.integrations",
+   "ref": [
+    6
+   ],
+   "refH": 737,
+   "recH": 742,
+   "deltaPct": 0.7,
+   "pass": true
+  },
+  {
+   "id": "performance.cta",
+   "ref": [
+    7
+   ],
+   "refH": 410,
+   "recH": 410,
+   "deltaPct": 0,
+   "pass": true
+  }
+ ],
+ "order": {
+  "expected": [
+   "performance.hero",
+   "performance.logos",
+   "performance.value",
+   "performance.tabs",
+   "performance.testimonials",
+   "performance.features",
+   "performance.solutions",
+   "performance.integrations",
+   "performance.cta"
+  ],
+  "actual": [
+   "performance.hero",
+   "performance.logos",
+   "performance.value",
+   "performance.tabs",
+   "performance.testimonials",
+   "performance.features",
+   "performance.solutions",
+   "performance.integrations",
+   "performance.cta"
+  ],
+  "pass": true
+ },
+ "headings": {
+  "total": 32,
+  "ok": 31,
+  "pass": false,
+  "items": [
+   {
+    "text": "From Ideas to Outcomes,\nPerformance Marketing That Scales",
+    "tag": "h1",
+    "recTag": "h1",
+    "status": "ok",
+    "ref": {
+     "size": "62px",
+     "weight": "700",
+     "lh": "68.2px"
+    },
+    "rec": {
+     "size": "62px",
+     "weight": "700",
+     "lh": "62px"
+    }
+   },
+   {
+    "text": "Faster Time-to-Launch | Full-Funnel Visibility | Built-In Au",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "31px",
+     "weight": "700",
+     "lh": "37.2px"
+    },
+    "rec": {
+     "size": "31px",
+     "weight": "700",
+     "lh": "37.2px"
+    }
+   },
+   {
+    "text": "Accelerate growth with a performance marketing platform to s",
+    "tag": "h2",
+    "status": "missing"
+   },
+   {
+    "text": "See How Leading Brands Drive Growth",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Sahil Singhani",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Pradeep Sadu",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    },
+    "rec": {
+     "size": "14px",
+     "weight": "700",
+     "lh": "16.8px"
+    }
+   },
+   {
+    "text": "All-in-One Performance Marketing Platform",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "32px",
+     "weight": "700",
+     "lh": "38.4px"
+    },
+    "rec": {
+     "size": "32px",
+     "weight": "700",
+     "lh": "38.4px"
+    }
+   },
+   {
+    "text": "Robust API & Integrations",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    }
+   },
+   {
+    "text": "Multi Touch Attribution",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    }
+   },
+   {
+    "text": "Coupon Code Engine",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    }
+   },
+   {
+    "text": "Smart Link Routing",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    }
+   },
+   {
+    "text": "Multi-Currency Payouts",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    }
+   },
+   {
+    "text": "Pixel & Postback Management",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "31.2px"
+    }
+   },
+   {
+    "text": "Pay for marketing that works",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    },
+    "rec": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    }
+   },
+   {
+    "text": "Automate solutions and have a transparent process",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    },
+    "rec": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    }
+   },
+   {
+    "text": "Reach your audience",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    },
+    "rec": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    }
+   },
+   {
+    "text": "Protect yourself against fraud and fraudsters",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    },
+    "rec": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    }
+   },
+   {
+    "text": "Pay for marketing that works",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    },
+    "rec": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    }
+   },
+   {
+    "text": "Automate solutions and have a transparent process",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    },
+    "rec": {
+     "size": "23px",
+     "weight": "500",
+     "lh": "27.6px"
+    }
+   },
+   {
+    "text": "Work With Tools You Know and Trust for Smarter Performance M",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "32px",
+     "weight": "700",
+     "lh": "38.4px"
+    },
+    "rec": {
+     "size": "32px",
+     "weight": "700",
+     "lh": "38.4px"
+    }
+   },
+   {
+    "text": "Tap Every User Attribution in\nReal Time with Trackier",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "42px",
+     "weight": "400",
+     "lh": "42px"
+    },
+    "rec": {
+     "size": "42px",
+     "weight": "400",
+     "lh": "42px"
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   }
+  ]
+ },
+ "type": {
+  "compared": 34,
+  "pass": false,
+  "items": [
+   {
+    "text": "From Ideas to Outcomes,\nPerformance Marketing That Scales",
+    "tag": "h1",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "68.2px",
+      "rec": "62px"
+     }
+    }
+   },
+   {
+    "text": "Faster Time-to-Launch | Full-Funnel Visibility | Built-In Au",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "See How Leading Brands Drive Growth",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Sahil Singhani",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Pradeep Sadu",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "All-in-One Performance Marketing Platform",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Robust API & Integrations",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Multi Touch Attribution",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Coupon Code Engine",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Smart Link Routing",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Multi-Currency Payouts",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Pixel & Postback Management",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Pay for marketing that works",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Automate solutions and have a transparent process",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Reach your audience",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Protect yourself against fraud and fraudsters",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Pay for marketing that works",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Automate solutions and have a transparent process",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Work With Tools You Know and Trust for Smarter Performance M",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Tap Every User Attribution in\nReal Time with Trackier",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Empower your partner, affiliate, and influencer campaigns wi",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Many leading brands rely on Trackier to unify their performa",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Send out targeted alerts about campaign metrics and payout r",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "600",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "27px",
+      "rec": "30px"
+     }
+    }
+   }
+  ]
+ },
+ "hover": {
+  "pass": true,
+  "items": []
+ },
+ "overflow": {
+  "320": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "pass": true
+  },
+  "1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "pass": true
+  }
+ },
+ "vhSections": [],
+ "errors": [],
+ "pass": false
+}

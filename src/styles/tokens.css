@@ -1,0 +1,192 @@
+/*
+ * Design tokens — generated 1:1 from the DESIGN.md frontmatter and .impeccable/design.json.
+ * Source of truth: trackier.com computed styles (specs/001-trackier-site-recreation/reference/measurements/).
+ * Never edit a value here without updating DESIGN.md; tests/unit/tokens.test.js enforces parity.
+ *
+ * Tailwind's default palette, type scale and breakpoints are reset so only measured tokens exist
+ * (constitution IV; no generic `bg-blue-500` drift).
+ */
+@theme {
+  /* ---- Reset Tailwind defaults ---- */
+  --color-*: initial;
+  --breakpoint-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --font-*: initial;
+
+  /* ---- Colours (DESIGN.md colors) ---- */
+  --color-midnight-navy: #050A2C;
+  --color-hero-navy: #040828;
+  --color-deep-ink: #03061F;
+  --color-heading-ink: #3B3958;
+  --color-footer-ink: #232345;
+  --color-graphite-button: #363953;
+  --color-royal-ink: #071E57;
+  --color-signal-green: #27DB94;
+  --color-mint-wash: #27DB941A;
+  --color-forest-green: #1B755B;
+  --color-brand-pink: #FF507E;
+  --color-electric-blue: #356AFF;
+  --color-ice-blue: #E5F2FF;
+  --color-frost-blue: #C6E2FF;
+  --color-sunflower: #FFD43F;
+  --color-slate: #636363;
+  --color-quote-gray: #414141;
+  --color-hairline: #E5E6EB;
+  --color-pill-border: #D6D6D6;
+  --color-footer-gray: #424242;
+  --color-divider: #D4D4D4;
+  --color-social-lilac: #C6C1D2;
+  --color-menu-heading: #1E3456;
+  --color-menu-panel-alt: #F7F7FB;
+  --color-logo-navy: #0B162C;
+  --color-menu-arrow: #170F49;
+  --color-faq-bg: #ECF5FF;
+  --color-faq-icon: #007CFF;
+  --color-inline-link: #CC3366;
+  --color-card-border: #E0E0E0;
+  --color-desc-gray: #474747;
+  --color-pricing-card: #F3FAF9;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* ---- Typeface (FR-044: Figtree replaces Gilroy; metric-matched fallback prevents font-swap shift) ---- */
+  --font-sans: "Figtree", "Figtree Fallback", system-ui, sans-serif;
+
+  /* ---- Type roles (DESIGN.md typography; desktop) ---- */
+  --text-hero-display: 68px;
+  --text-hero-display--line-height: 1.1;
+  --text-hero-display--font-weight: 700;
+  --text-hero-display--letter-spacing: 0em;
+  --text-page-display: 62px;
+  --text-page-display--line-height: 1;
+  --text-page-display--font-weight: 700;
+  --text-showcase-headline: 60px;
+  --text-showcase-headline--line-height: 1;
+  --text-showcase-headline--font-weight: 700;
+  --text-split-headline: 42px;
+  --text-split-headline--line-height: 1;
+  --text-split-headline--font-weight: 400;
+  --text-section-headline: 36px;
+  --text-section-headline--line-height: 1;
+  --text-section-headline--font-weight: 700;
+  --text-section-headline-soft: 34px;
+  --text-section-headline-soft--line-height: 1;
+  --text-section-headline-soft--font-weight: 600;
+  --text-title-lg: 28px;
+  --text-title-lg--line-height: 1.2;
+  --text-title-lg--font-weight: 700;
+  --text-title: 26px;
+  --text-title--line-height: 1;
+  --text-title--font-weight: 700;
+  --text-card-title: 20px;
+  --text-card-title--line-height: 1.2;
+  --text-card-title--font-weight: 700;
+  --text-item-title: 18px;
+  --text-item-title--line-height: 1.2;
+  --text-item-title--font-weight: 600;
+  --text-body-lg: 20px;
+  --text-body-lg--line-height: 1.5;
+  --text-body-lg--font-weight: 500;
+  --text-body: 18px;
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 500;
+  --text-body-sm: 15px;
+  --text-body-sm--line-height: 1.6;
+  --text-body-sm--font-weight: 500;
+  --text-nav: 20px;
+  --text-nav--font-weight: 500;
+  --text-button: 18px;
+  --text-button--font-weight: 600;
+
+  /* ---- Type roles: mobile sizes (≤767px, measured at 375px; DESIGN.md §Typography) ---- */
+  --text-hero-display-sm: 38px;
+  --text-hero-display-sm--line-height: 1.1;
+  --text-hero-display-sm--font-weight: 700;
+  --text-page-display-sm: 36px; /* inner-page H1 at 375px: 36 (Performance, Pricing, About); Affiliate Tracking 32, Affiliate Platform 38 set per page */
+  --text-page-display-sm--line-height: 1.1;
+  --text-page-display-sm--font-weight: 700;
+  --text-showcase-headline-sm: 45px;
+  --text-showcase-headline-sm--line-height: 1;
+  --text-showcase-headline-sm--font-weight: 700;
+  --text-section-headline-sm: 30px;
+  --text-section-headline-sm--line-height: 1;
+  --text-section-headline-sm--font-weight: 700;
+  --text-split-headline-sm: 28px;
+  --text-split-headline-sm--line-height: 1.2;
+  --text-split-headline-sm--font-weight: 400;
+  --text-body-lg-sm: 16px;
+  --text-body-lg-sm--line-height: 1.5;
+  --text-body-lg-sm--font-weight: 500;
+  --text-item-title-sm: 15px;
+  --text-item-title-sm--line-height: 1.2;
+  --text-item-title-sm--font-weight: 600;
+  --text-button-sm: 16px;
+  --text-button-sm--font-weight: 600;
+  --text-input: 16px;
+
+  /* ---- Radii (DESIGN.md rounded) ---- */
+  --radius-hairline: 3px;
+  --radius-button: 5px;
+  --radius-pill: 8px;
+  --radius-tag: 10px;
+  --radius-tile-lg: 15px;
+  --radius-panel: 22px;
+  --radius-round: 50%;
+
+  /* ---- Layout (DESIGN.md spacing) ---- */
+  /* Product-page surfaces measured 2026-12-20 (computed.json + pixel samples of reference/screenshots/*@1440.png). */
+  --color-perf-testimonial-band: #f5f5f5;
+  --color-perf-hero-mint: rgb(175 255 235 / 0.49);
+  --color-perf-tab-off: #f1f2f3;
+  --color-ap-hero-pink: #ffebf0;
+  --color-about-leader: #4b496b;
+  --color-about-stat: #f4f4f4;
+  --color-about-tint: #f5faff;
+  --color-about-year-pink: #ffa7be;
+  --color-about-year-green: #93edc9;
+  --color-about-year-blue: #a4bcff;
+  --color-ap-card-blue: #f5f8ff;
+  --color-ap-card-yellow: #fff9e3;
+  --color-ap-card-green: #e9fbf4;
+  --color-ap-features-blue: #1967dc;
+  --color-ap-body: #303030;
+  --color-ap-lavender: #e2eaff;
+  --container-site: 1320px;
+  --container-narrow: 1050px;
+  --spacing-gutter-mobile: 10px;
+  --spacing-gutter: 20px;
+  --spacing-section-y: 70px;
+  --spacing-section-y-mobile: 50px;
+
+  /* ---- Breakpoints (reference: mobile ≤767, tablet ≤1024; design.json breakpoints) ---- */
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1025px;
+
+  /* ---- Motion (design.json motion) ---- */
+  --ease-standard: ease;
+  --ease-in-out: ease-in-out;
+  --ease-out: ease-out;
+  --animate-fade-in-up: fade-in-up 1.25s both;
+  --animate-zoom-in: zoom-in 1.25s both;
+}
+
+:root {
+  --duration-button: 300ms;
+  --duration-header-button: 400ms;
+  --duration-entrance: 1250ms;
+  --stagger: 150ms;
+  --header-height: 83px;
+  --header-height-mobile: 64px;
+  --input-height: 52px;
+  --chat-fab-size: 64px;
+  /* Shell (reference/measurements/shell.json, 2026-12-20) */
+  --shadow-menu-panel: 0 3px 32px -22px rgba(0, 0, 0, 0.5);
+  --shadow-menu-dropdown-soft: 0 0 10px 0 rgba(0, 0, 0, 0.2);
+  --shadow-dialog: 2px 8px 23px 3px rgba(0, 0, 0, 0.2);
+  --overlay-dialog: rgba(0, 0, 0, 0.8);
+  --duration-menu-open: 500ms;
+  --menu-tile-bg: color-mix(in srgb, var(--color-electric-blue) 10%, transparent);
+}

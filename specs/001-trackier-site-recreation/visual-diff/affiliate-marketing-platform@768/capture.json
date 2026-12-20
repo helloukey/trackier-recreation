@@ -1,0 +1,465 @@
+{
+ "page": "affiliate-marketing-platform",
+ "route": "/affiliate-marketing-platform/",
+ "width": 768,
+ "capturedAt": "2026-12-20T14:45:45.754Z",
+ "baseUrl": "http://localhost:4173",
+ "measured": {
+  "url": "/affiliate-marketing-platform/",
+  "vw": 768,
+  "docH": 12042,
+  "scrollWidth": 768,
+  "sections": [
+   {
+    "id": "affiliate-platform.hero",
+    "y": 64,
+    "h": 983,
+    "visible": true
+   },
+   {
+    "id": "affiliate-platform.intro",
+    "y": 1047,
+    "h": 352,
+    "visible": true
+   },
+   {
+    "id": "affiliate-platform.use-cases",
+    "y": 1399,
+    "h": 2548,
+    "visible": true
+   },
+   {
+    "id": "affiliate-platform.key-features",
+    "y": 3947,
+    "h": 5254,
+    "visible": true
+   },
+   {
+    "id": "affiliate-platform.whitepaper",
+    "y": 9201,
+    "h": 754,
+    "visible": true
+   },
+   {
+    "id": "affiliate-platform.audience",
+    "y": 9954,
+    "h": 479,
+    "visible": true
+   },
+   {
+    "id": "affiliate-platform.faq",
+    "y": 10433,
+    "h": 654,
+    "visible": true
+   }
+  ],
+  "headings": [
+   {
+    "text": "All‑in‑one Affiliate Marketing Platform for Partnerships",
+    "tag": "h1",
+    "size": "62px",
+    "weight": "700",
+    "lh": "68.2px",
+    "color": "rgb(59, 57, 88)",
+    "y": 160
+   },
+   {
+    "text": "Affiliate Marketing Platform Software for Tracking and Manag",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 1097
+   },
+   {
+    "text": "Built for Every Affiliate Use Case",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(255, 80, 126)",
+    "y": 1439
+   },
+   {
+    "text": "Affiliate Marketing Platform for e-Commerce",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1554
+   },
+   {
+    "text": "Agencies,Networks, and Media Buyers",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1554
+   },
+   {
+    "text": "Best Affiliate Marketing Platforms for SaaS",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2198
+   },
+   {
+    "text": "Mobile Apps and D2C Brands",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2198
+   },
+   {
+    "text": "Influencer and Content-led Affiliate Programs",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2842
+   },
+   {
+    "text": "Affiliate Marketing Platform for Banks and Financial Service",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2842
+   },
+   {
+    "text": "Ready to Scale Your Affiliate Program?",
+    "tag": "h3",
+    "size": "42px",
+    "weight": "600",
+    "lh": "42px",
+    "color": "rgb(59, 57, 88)",
+    "y": 3553
+   },
+   {
+    "text": "Key Features of the Affiliate Marketing Platform",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(25, 103, 220)",
+    "y": 3987
+   },
+   {
+    "text": "Affiliate Tracking Without Blind Spots",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "500",
+    "lh": "34px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4155
+   },
+   {
+    "text": "Flexible Attribution Logic",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "500",
+    "lh": "34px",
+    "color": "rgb(5, 10, 44)",
+    "y": 5161
+   },
+   {
+    "text": "Smart Commission Automation",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "500",
+    "lh": "34px",
+    "color": "rgb(5, 10, 44)",
+    "y": 6260
+   },
+   {
+    "text": "Real-Time Reporting Dashboard",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "500",
+    "lh": "34px",
+    "color": "rgb(5, 10, 44)",
+    "y": 7246
+   },
+   {
+    "text": "Fraud Detection and Traffic Quality Checks",
+    "tag": "h3",
+    "size": "34px",
+    "weight": "500",
+    "lh": "34px",
+    "color": "rgb(5, 10, 44)",
+    "y": 8296
+   },
+   {
+    "text": "Explore Affiliate Marketing Whitepapers",
+    "tag": "h2",
+    "size": "42px",
+    "weight": "600",
+    "lh": "42px",
+    "color": "rgb(59, 57, 88)",
+    "y": 9271
+   },
+   {
+    "text": "Built for Marketing and Partnership Teams",
+    "tag": "h2",
+    "size": "42px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(0, 0, 0)",
+    "y": 10074
+   },
+   {
+    "text": "Frequently Asked, Clearly Answered",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(59, 57, 88)",
+    "y": 10453
+   },
+   {
+    "text": "What is affiliate marketing platform?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 10529
+   },
+   {
+    "text": "What is the best platform for affiliate marketing?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 10789
+   },
+   {
+    "text": "How are affiliate marketing tracking software platforms diff",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 10857
+   },
+   {
+    "text": "What should businesses look for in affiliate marketing tools",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 10945
+   },
+   {
+    "text": "Platform",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 11188
+   },
+   {
+    "text": "Solutions",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 11188
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 11188
+   },
+   {
+    "text": "Resources",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 11515
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 11515
+   }
+  ],
+  "paras": [
+   {
+    "text": "Affiliate Marketing Platform",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "18px",
+    "color": "rgb(0, 0, 0)",
+    "y": 104
+   },
+   {
+    "text": "An affiliate marketing platform helps businesses manage affi",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(4, 8, 40)",
+    "y": 385
+   },
+   {
+    "text": "An affiliate marketing platform records affiliate‑driven cli",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "36px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1219
+   },
+   {
+    "text": "See how Trackier’s affiliate marketing platform can help you",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3695
+   },
+   {
+    "text": "Get complete visibility into affiliate performance across de",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(48, 48, 48)",
+    "y": 4239
+   },
+   {
+    "text": "Control how conversions are credited across affiliates, chan",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(48, 48, 48)",
+    "y": 5245
+   },
+   {
+    "text": "Automate calculations and payouts with accuracy. Ensure part",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(48, 48, 48)",
+    "y": 6344
+   },
+   {
+    "text": "Access live insights into affiliate performance, campaign RO",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(48, 48, 48)",
+    "y": 7330
+   },
+   {
+    "text": "Protect your affiliate program from invalid traffic and susp",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(48, 48, 48)",
+    "y": 8380
+   },
+   {
+    "text": "Browse our collection of affiliate marketing whitepapers cov",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "33px",
+    "color": "rgb(59, 57, 88)",
+    "y": 9375
+   },
+   {
+    "text": "This affiliate marketing platform is built for performance m",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(255, 255, 255)",
+    "y": 10178
+   },
+   {
+    "text": "An affiliate marketing platform is software that helps busin",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 10581
+   },
+   {
+    "text": "The best platform for affiliate marketing depends on your bu",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 10841
+   },
+   {
+    "text": "Affiliate marketing tracking software platforms go beyond si",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 10929
+   },
+   {
+    "text": "When evaluating affiliate marketing tools and platforms, bus",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 11017
+   }
+  ]
+ },
+ "vhSections": [],
+ "shellBoxes": {
+  "header": {
+   "y": 0,
+   "h": 64
+  },
+  "footer": {
+   "y": 11087,
+   "h": 955
+  },
+  "notice": {
+   "top": 12006,
+   "bottom": 12032
+  }
+ },
+ "hover": [],
+ "errors": []
+}

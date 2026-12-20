@@ -1,0 +1,1016 @@
+{
+ "page": "pricing",
+ "width": 375,
+ "generatedAt": "2026-12-20T14:32:03.725Z",
+ "mismatchPct": 8.51,
+ "pixels": {
+  "mismatchPct": 8.51,
+  "comparedHeight": 7794,
+  "refHeight": 7794,
+  "recHeight": 7803
+ },
+ "docH": {
+  "ref": 7794,
+  "rec": 7803,
+  "deltaPct": 0.1
+ },
+ "sections": [
+  {
+   "id": "pricing.hero",
+   "ref": [
+    0
+   ],
+   "refH": 1001,
+   "recH": 1014,
+   "deltaPct": 1.3,
+   "pass": true
+  },
+  {
+   "id": "pricing.trial",
+   "ref": [
+    1
+   ],
+   "refH": 250,
+   "recH": 250,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "pricing.features",
+   "ref": [
+    2,
+    3
+   ],
+   "refH": 3432,
+   "recH": 3428,
+   "deltaPct": -0.1,
+   "pass": true
+  },
+  {
+   "id": "pricing.faq",
+   "ref": [
+    4
+   ],
+   "refH": 679,
+   "recH": 679,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "pricing.cta",
+   "ref": [
+    5
+   ],
+   "refH": 434,
+   "recH": 434,
+   "deltaPct": 0,
+   "pass": true
+  }
+ ],
+ "order": {
+  "expected": [
+   "pricing.hero",
+   "pricing.trial",
+   "pricing.features",
+   "pricing.faq",
+   "pricing.cta"
+  ],
+  "actual": [
+   "pricing.hero",
+   "pricing.trial",
+   "pricing.features",
+   "pricing.faq",
+   "pricing.cta"
+  ],
+  "pass": true
+ },
+ "headings": {
+  "total": 27,
+  "ok": 27,
+  "pass": true,
+  "items": [
+   {
+    "text": "Your Goals. Your Growth. Your Prices.",
+    "tag": "h1",
+    "recTag": "h1",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "39.6px"
+    }
+   },
+   {
+    "text": "Track the First 10,000 Conversions for Free",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Turn Clicks Into Conversions\nWith These Powerful Features",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "25px",
+     "weight": "700",
+     "lh": "25px"
+    },
+    "rec": {
+     "size": "30px",
+     "weight": "700",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Improved Conversions & Smarter Tracking",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Real-time Analysis, Hourly Reports",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Easy Campaign Setup",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Tools That Partners Will Love",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Plug & Play Integrations",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Time-Saving Automation",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Advanced Fraud Prevention",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Measurable Marketing Analytics",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Invoice Automation",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Detailed User Control",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Modules Tailored to Your Requirements",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "White-Label & Custom Branding",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Frequently Asked, Clearly Answered",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "Is Trackier suitable for agencies managing multiple clients?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Can I switch plans at any time?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Is there a free trial?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "What integrations are available?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "How does the multi-touch attribution model work?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Still Comparing? We’ll Help You Decide",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "30px",
+     "weight": "700",
+     "lh": "30px"
+    },
+    "rec": {
+     "size": "28px",
+     "weight": "700",
+     "lh": "32px"
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   }
+  ]
+ },
+ "type": {
+  "compared": 39,
+  "pass": false,
+  "items": [
+   {
+    "text": "Your Goals. Your Growth. Your Prices.",
+    "tag": "h1",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "36px",
+      "rec": "39.6px"
+     }
+    }
+   },
+   {
+    "text": "Track the First 10,000 Conversions for Free",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Turn Clicks Into Conversions\nWith These Powerful Features",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "25px",
+      "rec": "30px"
+     },
+     "lh": {
+      "ref": "25px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Improved Conversions & Smarter Tracking",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Real-time Analysis, Hourly Reports",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Easy Campaign Setup",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Tools That Partners Will Love",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Plug & Play Integrations",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Time-Saving Automation",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Advanced Fraud Prevention",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Measurable Marketing Analytics",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Invoice Automation",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Detailed User Control",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Modules Tailored to Your Requirements",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "White-Label & Custom Branding",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Frequently Asked, Clearly Answered",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Is Trackier suitable for agencies managing multiple clients?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Can I switch plans at any time?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Is there a free trial?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "What integrations are available?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "How does the multi-touch attribution model work?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Still Comparing? We’ll Help You Decide",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "30px",
+      "rec": "28px"
+     },
+     "lh": {
+      "ref": "30px",
+      "rec": "32px"
+     }
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Trackier’s affiliate tracking software ensures every click a",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Get hourly reports with insights on ROI and spend. Perfect f",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Create, start, and run campaigns in minutes with no dev help",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Give affiliates custom payout, real-time stats, and a brande",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Link with analytics tools, eComm platforms, CRMs, and ad net",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Set guidelines for traffic routing, fraud filters, payouts, ",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Secure your ad spend automatically by preventing fake leads,",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Segment data by partner, device, campaign, or geo. Use actua",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Handle global payouts in multiple currencies. Our affiliate ",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Control user roles and permissions with enterprise-grade acc",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Trackier grows with you with tools for multi-vertical setups",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Offer affiliates an easy brand experience. With Trackier’s w",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "weight": {
+      "ref": "400",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "22px",
+      "rec": "24px"
+     }
+    }
+   }
+  ]
+ },
+ "hover": {
+  "pass": true,
+  "items": []
+ },
+ "overflow": {
+  "320": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "pass": true
+  },
+  "1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "pass": true
+  }
+ },
+ "vhSections": [],
+ "errors": [],
+ "pass": false
+}

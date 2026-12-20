@@ -1,0 +1,906 @@
+{
+ "page": "home",
+ "width": 1280,
+ "generatedAt": "2026-12-20T14:30:46.177Z",
+ "mismatchPct": 13.35,
+ "pixels": {
+  "mismatchPct": 13.35,
+  "comparedHeight": 5462,
+  "refHeight": 5462,
+  "recHeight": 5486
+ },
+ "docH": {
+  "ref": 5462,
+  "rec": 5486,
+  "deltaPct": 0.4
+ },
+ "sections": [
+  {
+   "id": "home.hero",
+   "ref": [
+    0
+   ],
+   "refH": 606,
+   "recH": 606,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "home.logos",
+   "ref": [
+    1
+   ],
+   "refH": 180,
+   "recH": 180,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "home.industries",
+   "ref": [
+    2
+   ],
+   "refH": 1091,
+   "recH": 1080,
+   "deltaPct": -1,
+   "pass": true
+  },
+  {
+   "id": "home.features",
+   "ref": [
+    3,
+    4
+   ],
+   "refH": 786,
+   "recH": 789,
+   "deltaPct": 0.4,
+   "pass": true
+  },
+  {
+   "id": "home.ai",
+   "ref": [
+    5
+   ],
+   "refH": 417,
+   "recH": 418,
+   "deltaPct": 0.2,
+   "pass": true
+  },
+  {
+   "id": "home.accolades",
+   "ref": [
+    6
+   ],
+   "refH": 615,
+   "recH": 615,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "home.cta",
+   "ref": [
+    7
+   ],
+   "refH": 469,
+   "recH": 469,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "home.faq",
+   "ref": [
+    8
+   ],
+   "refH": 648,
+   "recH": 642,
+   "deltaPct": -0.9,
+   "pass": true
+  }
+ ],
+ "order": {
+  "expected": [
+   "home.hero",
+   "home.logos",
+   "home.industries",
+   "home.features",
+   "home.ai",
+   "home.accolades",
+   "home.cta",
+   "home.faq"
+  ],
+  "actual": [
+   "home.hero",
+   "home.logos",
+   "home.industries",
+   "home.features",
+   "home.ai",
+   "home.accolades",
+   "home.cta",
+   "home.faq"
+  ],
+  "pass": true
+ },
+ "headings": {
+  "total": 44,
+  "ok": 25,
+  "pass": false,
+  "items": [
+   {
+    "text": "One Platform-Multiple Solutions for Brands",
+    "tag": "h1",
+    "recTag": "h1",
+    "status": "ok",
+    "ref": {
+     "size": "68px",
+     "weight": "700",
+     "lh": "74.8px"
+    },
+    "rec": {
+     "size": "68px",
+     "weight": "700",
+     "lh": "74.8px"
+    }
+   },
+   {
+    "text": "Endless Opportunities to Scale, Manage & Optimize Your Perfo",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "E-Commerce",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Fintech",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Banking",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Travel",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Media & Network",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "SaaS",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "24px"
+    }
+   },
+   {
+    "text": "Elevate Partnerships, Amplify Performance",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "Campaign Management",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Marketing Analytics",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Automated Payout",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Easy Automation",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Fraud Detection",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Campaign Wizards",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "18px",
+     "weight": "600",
+     "lh": "21.6px"
+    },
+    "rec": {
+     "size": "18px",
+     "weight": "600",
+     "lh": "21.6px"
+    }
+   },
+   {
+    "text": "Allowed Traffic Channels",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "18px",
+     "weight": "600",
+     "lh": "21.6px"
+    },
+    "rec": {
+     "size": "18px",
+     "weight": "600",
+     "lh": "21.6px"
+    }
+   },
+   {
+    "text": "Bulk Targeting",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "18px",
+     "weight": "600",
+     "lh": "21.6px"
+    },
+    "rec": {
+     "size": "18px",
+     "weight": "600",
+     "lh": "21.6px"
+    }
+   },
+   {
+    "text": "Real-Time Tracking:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Flexible Reporting:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "QR & Coupon Code Tracking:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Cost ETL:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Scaling Payouts:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Delegated Payment Processing:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Automated Workflows:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Smart Links & Deep Links:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Offer Checker & Link Test Tools:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Protect Your Budget:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Validate Your Traffic:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Industry Leading Protection:",
+    "tag": "h3",
+    "status": "missing"
+   },
+   {
+    "text": "Now Inside Your AI Assistant",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "42px",
+     "weight": "400",
+     "lh": "48px"
+    },
+    "rec": {
+     "size": "42px",
+     "weight": "400",
+     "lh": "42px"
+    }
+   },
+   {
+    "text": "Accolades & Appreciations",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "60px",
+     "weight": "700",
+     "lh": "60px"
+    },
+    "rec": {
+     "size": "60px",
+     "weight": "700",
+     "lh": "60px"
+    }
+   },
+   {
+    "text": "Curious to See",
+    "tag": "h2",
+    "status": "missing"
+   },
+   {
+    "text": "How Trackier Performs?",
+    "tag": "h2",
+    "status": "missing"
+   },
+   {
+    "text": "Frequently Asked, Clearly Answered",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    }
+   },
+   {
+    "text": "What is a performance marketing platform?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "What are some examples of performance marketing?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "How does Trackier help improve campaign performance?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "How does Trackier help manage affiliate marketing programs?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Can Trackier help with cross-device tracking?",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "700",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "500",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   }
+  ]
+ },
+ "type": {
+  "compared": 36,
+  "pass": false,
+  "items": [
+   {
+    "text": "One Platform-Multiple Solutions for Brands",
+    "tag": "h1",
+    "pass": true
+   },
+   {
+    "text": "Endless Opportunities to Scale, Manage & Optimize Your Perfo",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "E-Commerce",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Fintech",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Banking",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Travel",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Media & Network",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "SaaS",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Elevate Partnerships, Amplify Performance",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Campaign Wizards",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Allowed Traffic Channels",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Bulk Targeting",
+    "tag": "h3",
+    "pass": true
+   },
+   {
+    "text": "Now Inside Your AI Assistant",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "48px",
+      "rec": "42px"
+     }
+    }
+   },
+   {
+    "text": "Accolades & Appreciations",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "Frequently Asked, Clearly Answered",
+    "tag": "h2",
+    "pass": true
+   },
+   {
+    "text": "What is a performance marketing platform?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "What are some examples of performance marketing?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "How does Trackier help improve campaign performance?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "How does Trackier help manage affiliate marketing programs?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Can Trackier help with cross-device tracking?",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "20px"
+     },
+     "weight": {
+      "ref": "700",
+      "rec": "500"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Trackier’s partner marketing platform streamlines your marke",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Expand your affiliate reach and efficiency with 700+ seamles",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Secure your affiliate marketing campaigns from frauds - Iden",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "With real-time reporting, customize your dashboards as per p",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Increase bookings with easy campaign creation, prevent fraud",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Create and manage campaigns, and onboard affiliates, partner",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Streamline subscription acquisition with efficient campaign ",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Campaign management allows users to effortlessly manage, ana",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Streamline campaign setup with easy-to-use wizards and pre-b",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Control traffic sources, ensuring targeted reach at minimal ",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Apply changes to multiple campaigns simultaneously, saving t",
+    "tag": "p",
+    "pass": true
+   }
+  ]
+ },
+ "hover": {
+  "pass": true,
+  "items": []
+ },
+ "overflow": {
+  "320": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "pass": true
+  },
+  "1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "pass": true
+  }
+ },
+ "vhSections": [],
+ "errors": [],
+ "pass": false
+}

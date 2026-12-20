@@ -1,0 +1,23 @@
+# Netlify deployment (mirrors vercel.json): Vite production build, SPA fallback for deep links,
+# site-wide noindex (FR-043: unofficial recreation), immutable caching for hashed assets.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

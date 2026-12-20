@@ -1,0 +1,543 @@
+{
+ "page": "home",
+ "route": "/",
+ "width": 1280,
+ "capturedAt": "2026-12-20T14:33:22.981Z",
+ "baseUrl": "http://localhost:4173",
+ "measured": {
+  "url": "/",
+  "vw": 1280,
+  "docH": 5486,
+  "scrollWidth": 1280,
+  "sections": [
+   {
+    "id": "home.hero",
+    "y": 83,
+    "h": 606,
+    "visible": true
+   },
+   {
+    "id": "home.logos",
+    "y": 689,
+    "h": 180,
+    "visible": true
+   },
+   {
+    "id": "home.industries",
+    "y": 869,
+    "h": 1080,
+    "visible": true
+   },
+   {
+    "id": "home.features",
+    "y": 1950,
+    "h": 789,
+    "visible": true
+   },
+   {
+    "id": "home.ai",
+    "y": 2739,
+    "h": 418,
+    "visible": true
+   },
+   {
+    "id": "home.accolades",
+    "y": 3157,
+    "h": 615,
+    "visible": true
+   },
+   {
+    "id": "home.cta",
+    "y": 3792,
+    "h": 469,
+    "visible": true
+   },
+   {
+    "id": "home.faq",
+    "y": 4281,
+    "h": 642,
+    "visible": true
+   }
+  ],
+  "headings": [
+   {
+    "text": "One Platform-Multiple Solutions for Brands",
+    "tag": "h1",
+    "size": "68px",
+    "weight": "700",
+    "lh": "74.8px",
+    "color": "rgb(198, 226, 255)",
+    "y": 193
+   },
+   {
+    "text": "Endless Opportunities to Scale, Manage & Optimize Your Perfo",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(59, 57, 88)",
+    "y": 909
+   },
+   {
+    "text": "E-Commerce",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(27, 117, 91)",
+    "y": 1107
+   },
+   {
+    "text": "Fintech",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(27, 117, 91)",
+    "y": 1107
+   },
+   {
+    "text": "Banking",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(27, 117, 91)",
+    "y": 1107
+   },
+   {
+    "text": "Travel",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(27, 117, 91)",
+    "y": 1472
+   },
+   {
+    "text": "Media & Network",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(27, 117, 91)",
+    "y": 1472
+   },
+   {
+    "text": "SaaS",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(27, 117, 91)",
+    "y": 1472
+   },
+   {
+    "text": "Elevate Partnerships, Amplify Performance",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2000
+   },
+   {
+    "text": "Campaign Wizards",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2400
+   },
+   {
+    "text": "Allowed Traffic Channels",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2499
+   },
+   {
+    "text": "Bulk Targeting",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "21.6px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2573
+   },
+   {
+    "text": "Now Inside Your AI Assistant",
+    "tag": "h2",
+    "size": "42px",
+    "weight": "400",
+    "lh": "42px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2879
+   },
+   {
+    "text": "Accolades & Appreciations",
+    "tag": "h2",
+    "size": "60px",
+    "weight": "700",
+    "lh": "60px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3237
+   },
+   {
+    "text": "Curious to See How Trackier Performs?",
+    "tag": "h2",
+    "size": "42px",
+    "weight": "400",
+    "lh": "42px",
+    "color": "rgb(5, 10, 44)",
+    "y": 3892
+   },
+   {
+    "text": "Frequently Asked, Clearly Answered",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(59, 57, 88)",
+    "y": 4331
+   },
+   {
+    "text": "What is a performance marketing platform?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4407
+   },
+   {
+    "text": "What are some examples of performance marketing?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4617
+   },
+   {
+    "text": "How does Trackier help improve campaign performance?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4685
+   },
+   {
+    "text": "How does Trackier help manage affiliate marketing programs?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4753
+   },
+   {
+    "text": "Can Trackier help with cross-device tracking?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4821
+   },
+   {
+    "text": "Platform",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5024
+   },
+   {
+    "text": "Solutions",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5024
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5024
+   },
+   {
+    "text": "Resources",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5024
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5024
+   }
+  ],
+  "paras": [
+   {
+    "text": "Partner Marketing Platform",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "18px",
+    "color": "rgb(255, 255, 255)",
+    "y": 133
+   },
+   {
+    "text": "Trackier’s partner marketing platform streamlines your marke",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "y": 437
+   },
+   {
+    "text": "Expand your affiliate reach and efficiency with 700+ seamles",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1147
+   },
+   {
+    "text": "Secure your affiliate marketing campaigns from frauds - Iden",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1147
+   },
+   {
+    "text": "With real-time reporting, customize your dashboards as per p",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1147
+   },
+   {
+    "text": "Increase bookings with easy campaign creation, prevent fraud",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1512
+   },
+   {
+    "text": "Create and manage campaigns, and onboard affiliates, partner",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1512
+   },
+   {
+    "text": "Streamline subscription acquisition with efficient campaign ",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1512
+   },
+   {
+    "text": "Campaign management allows users to effortlessly manage, ana",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2196
+   },
+   {
+    "text": "Streamline campaign setup with easy-to-use wizards and pre-b",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2421
+   },
+   {
+    "text": "Control traffic sources, ensuring targeted reach at minimal ",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2521
+   },
+   {
+    "text": "Apply changes to multiple campaigns simultaneously, saving t",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2595
+   },
+   {
+    "text": "Connect Claude, ChatGPT or Gemini to your panel and get camp",
+    "tag": "p",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2941
+   },
+   {
+    "text": "4.7/5",
+    "tag": "p",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3398
+   },
+   {
+    "text": "G2",
+    "tag": "p",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3422
+   },
+   {
+    "text": "4.3/5",
+    "tag": "p",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3398
+   },
+   {
+    "text": "Capterra",
+    "tag": "p",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3422
+   },
+   {
+    "text": "8/10",
+    "tag": "p",
+    "size": "20px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3398
+   },
+   {
+    "text": "Trustradius",
+    "tag": "p",
+    "size": "14px",
+    "weight": "500",
+    "lh": "20px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3422
+   },
+   {
+    "text": "Compared to traditional advertising, performance marketing f",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4459
+   },
+   {
+    "text": "Performance marketing is where users pay based on the perfor",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4669
+   },
+   {
+    "text": "Trackier offers a sophisticated attribution model to provide",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4737
+   },
+   {
+    "text": "Trackier’s affiliate tracking software helps you monitor par",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4853
+   },
+   {
+    "text": "Trackier offers better and advanced affiliate management sol",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4805
+   },
+   {
+    "text": "Trackier uses more sophisticated tracking methods that enabl",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4873
+   }
+  ]
+ },
+ "vhSections": [],
+ "shellBoxes": {
+  "header": {
+   "y": 0,
+   "h": 83
+  },
+  "footer": {
+   "y": 4923,
+   "h": 563
+  },
+  "notice": {
+   "top": 5450,
+   "bottom": 5476
+  }
+ },
+ "hover": [],
+ "errors": []
+}

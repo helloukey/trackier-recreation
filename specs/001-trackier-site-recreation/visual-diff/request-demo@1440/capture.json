@@ -1,0 +1,450 @@
+{
+ "page": "request-demo",
+ "route": "/request-demo/",
+ "width": 1440,
+ "capturedAt": "2026-12-20T14:33:06.904Z",
+ "baseUrl": "http://localhost:4173",
+ "measured": {
+  "url": "/request-demo/",
+  "vw": 1440,
+  "docH": 2310,
+  "scrollWidth": 1440,
+  "sections": [
+   {
+    "id": "request-demo.hero",
+    "y": 83,
+    "h": 948,
+    "visible": true
+   },
+   {
+    "id": "request-demo.logos",
+    "y": 1031,
+    "h": 220,
+    "visible": true
+   },
+   {
+    "id": "request-demo.testimonials",
+    "y": 1251,
+    "h": 520,
+    "visible": true
+   }
+  ],
+  "headings": [
+   {
+    "text": "Embrace new opportunities and scale easily with the Best Per",
+    "tag": "h1",
+    "size": "42px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(4, 8, 40)",
+    "y": 241
+   },
+   {
+    "text": "Testimonials",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "600",
+    "lh": "20px",
+    "color": "rgb(5, 10, 44)",
+    "y": 1301
+   },
+   {
+    "text": "What Our Clients Have to Say",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(4, 8, 40)",
+    "y": 1371
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Sahil Singhani",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Pradeep Sadu",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Yana Ivanova",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Siddharth Sehra",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Ajay Choudhary",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Himanshi Arora",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Ankit Agnihotri",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Ashok Nain",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Anurag Srivastava",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Sravya Rasamsetty",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Rohit Jain",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Mohd Shafer Khan",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1493
+   },
+   {
+    "text": "Platform",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1872
+   },
+   {
+    "text": "Solutions",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1872
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1872
+   },
+   {
+    "text": "Resources",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1872
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1872
+   }
+  ],
+  "paras": [
+   {
+    "text": "Book A Demo",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "18px",
+    "color": "rgb(4, 8, 40)",
+    "y": 173
+   },
+   {
+    "text": "Streamline partnership operations, leverage data-driven insi",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(4, 8, 40)",
+    "y": 441
+   },
+   {
+    "text": "Take the first step toward smarter affiliate management—",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(4, 8, 40)",
+    "y": 639
+   },
+   {
+    "text": "Request your demo now!",
+    "tag": "p",
+    "size": "20px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(4, 8, 40)",
+    "y": 669
+   },
+   {
+    "text": "Senior Operations Manager, Cuelinks",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Business Head -JioCoupons",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "VP - Mobile, Xapads Media",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "VP-Affiliate Marketing, GrabOn",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Head of Growth, Wakefit",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Founder & CEO, Refpay Media",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Affiliate Marketing Lead, Exness",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Founder & CEO, Performance Launchpad",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Founder & CEO, Nomadz Digital & Innovation",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "BD & Operations Manager, Affilsoft Pvt. Ltd.",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Sr. Delivery Executive, Optiminastic",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Founder & CEO, ADZ Junction Media",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Chief Business Officer, Affnads",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Manager - Delivery Operations, Profuse Services",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Co-Founder & Director, AdzCircle Media",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   },
+   {
+    "text": "Founder, Neticor Media",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1514
+   }
+  ]
+ },
+ "vhSections": [],
+ "shellBoxes": {
+  "header": {
+   "y": 0,
+   "h": 83
+  },
+  "footer": {
+   "y": 1771,
+   "h": 539
+  },
+  "notice": {
+   "top": 2274,
+   "bottom": 2300
+  }
+ },
+ "hover": [],
+ "errors": []
+}

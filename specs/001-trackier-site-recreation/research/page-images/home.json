@@ -1,0 +1,770 @@
+{
+ "page": "home",
+ "capturedAt": "2026-12-19",
+ "source": "raw reference HTML, content region (between page start and footer), lazy src resolved",
+ "images": [
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/10/Group-1000006911-1-768x526.avif",
+   "alt": "Dashboard Overview - Partner Marketing Platform",
+   "width": 768,
+   "height": 526,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Arata.png",
+   "alt": "Arata",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/daily-objects.png",
+   "alt": "daily-objects",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Exmox-Logo.png",
+   "alt": "Exmox Logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Pepperfry_logo.svg.png",
+   "alt": "Pepperfry_logo.svg",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Shriram-finance-limited.png",
+   "alt": "Shriram finance limited",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/starzplay-logo.png",
+   "alt": "starzplay-logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/vcommission__1_.png",
+   "alt": "vcommission__1_",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/Arata_logo-vibrant_blue-RGB.png",
+   "alt": "Arata_logo-vibrant_blue-RGB",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/image-64910-e1743064070827.avif",
+   "alt": "image 64910",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/Zee_media_logo.svg-1-1-e1743064057277.avif",
+   "alt": "Zee_media_logo.svg 1 1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/image-64912-e1743064081824.avif",
+   "alt": "image 64912",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/auctera_logo-2-e1743064092882.avif",
+   "alt": "auctera_logo-2",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/kapiwa-e1743064102287.avif",
+   "alt": "kapiwa",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/fundsindia-e1743064112189.avif",
+   "alt": "fundsindia",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/image-64913-e1743064125652.avif",
+   "alt": "image 64913",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/Affilsoft-Logo-1-e1743064134567.avif",
+   "alt": "Affilsoft brand logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/Group-1000008920-e1743064146941.avif",
+   "alt": "Group 1000008920",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/nine-network-logo-png_seeklogo-324867-1-e1743064158259.avif",
+   "alt": "nine-network-logo-png_seeklogo-324867 1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/Renee-cosmetic-logo-1024x325-1-e1743064478764.avif",
+   "alt": "Renee-cosmetic-logo-1024x325",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/supermom_icon-scaled-1-e1743064381317.avif",
+   "alt": "supermom_icon-scaled 1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/ventes-logo-1-e1743064587879.avif",
+   "alt": "ventes logo 1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/wakefit-airia-mall-gurgaon-e1743064538274.avif",
+   "alt": "wafefit logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/xapads_13022020-1-e1743064639319.avif",
+   "alt": "Xapads logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/image-64916-e1743064491296.avif",
+   "alt": "image 64916",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/exness-logo-brandlogos.net_-512x512-1.png",
+   "alt": "Exness logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/OLX-Logo-2006-e1743064693320.avif",
+   "alt": "OLX logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/JUST-HERBS-LOGO-PNG-1-e1743064209978.avif",
+   "alt": "_JUST HERBS LOGO PNG 1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/image-64915-e1743064220155.avif",
+   "alt": "image 64915",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/revlinker-logo.png",
+   "alt": "Revlinker",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/neemans.png",
+   "alt": "neemans",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/coffiene.png",
+   "alt": "coffiene",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/03/happy-easy-go.png",
+   "alt": "happy easy go",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/07/clickonik1.avif",
+   "alt": "ClickOnik partner logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Arecaton-Mobility.webp",
+   "alt": "Arecaton Mobility",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Bacca-Bucci-1-e1758286899240.webp",
+   "alt": "Bacca Bucci 1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Bigtrunk.webp",
+   "alt": "Bigtrunk",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Brand-shapper-e1758286936883.webp",
+   "alt": "Brand shapper",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Delta-Exchange-e1758286953597.webp",
+   "alt": "Delta Exchange",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Digital-Rocket.webp",
+   "alt": "Digital Rocket",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Estuaries-World.webp",
+   "alt": "Estuaries World",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Freakins.webp",
+   "alt": "Freakins",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Herody-e1758286981649.webp",
+   "alt": "Herody",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Krishnas-ayurveda.webp",
+   "alt": "Krishnas ayurveda",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Medilab.webp",
+   "alt": "Medilab",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/RBL-Bank-Ltd-1.webp",
+   "alt": "RBL Bank Ltd 1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Swiss.webp",
+   "alt": "Swiss",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/09/Unstop-Logo.webp",
+   "alt": "Unstop-Logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/12/Screenshot-2025-12-22-at-6.52.01-PM.avif",
+   "alt": "eMobi",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/12/Screenshot-2025-12-22-at-6.52.28-PM.avif",
+   "alt": "Fluxrise",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/12/329308981_208963878331205_93595785476245780_n-2.avif",
+   "alt": "loud Europe",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Araby-ads.avif",
+   "alt": "Araby ads",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Blackcrow-e1773401366515.avif",
+   "alt": "Blackcrow",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/cou.jpg",
+   "alt": "cou",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Damgo-Media.avif",
+   "alt": "Damgo Media",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/ETARIP-LLC.avif",
+   "alt": "ETARIP LLC",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/H_K_LOGO_WHITE.webp.avif",
+   "alt": "H_K_LOGO_WHITE.webp",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Mobupps.avif",
+   "alt": "Mobupps",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Nextag-Media.avif",
+   "alt": "Nextag Media",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/NRB-adworks-e1773401436548.avif",
+   "alt": "NRB adworks",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Perfora-2.avif",
+   "alt": "Perfora-2",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Perfora.avif",
+   "alt": "Perfora",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Pingooffers-1.avif",
+   "alt": "Pingooffers-1",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Pingooffers.avif",
+   "alt": "Pingooffers",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Premiumaff.avif",
+   "alt": "Premiumaff",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Shoppermobi.avif",
+   "alt": "Shoppermobi",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/03/Smallhrcompany.avif",
+   "alt": "Smallhrcompany",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/explurger-logo-scaled.avif",
+   "alt": "explurger-logo",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/m-e1779793028469.avif",
+   "alt": "m",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/Skyline-Digital-Growth.avif",
+   "alt": "Skyline-Digital-Growth",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/WeGrowAds.avif",
+   "alt": "WeGrowAds",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/KISHOREE-UDYOG-e1779794016387.avif",
+   "alt": "KISHOREE UDYOG",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/GREENROOTZ-MEDIA.avif",
+   "alt": "GREENROOTZ MEDIA",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/LEADSMAX-e1779793113401.avif",
+   "alt": "LEADSMAX",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/purple-flare.avif",
+   "alt": "purple-flare",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/DIGISOFT-NEXUS.avif",
+   "alt": "DIGISOFT NEXUS",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/EXCESS-INNOVATIONS.avif",
+   "alt": "EXCESS INNOVATIONS",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/Origin-Power.png",
+   "alt": "Origin Power",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/TRAFFIC-CRAFT.avif",
+   "alt": "TRAFFIC CRAFT",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/Travoport-LLC.webp",
+   "alt": "Travoport LLC",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/Webdove-Digital.avif",
+   "alt": "Webdove Digital",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/Adlera.avif",
+   "alt": "Adlera",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/clicksome-1.avif",
+   "alt": "clicksome (1)",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/ANI-20260219085504-removebg-preview-removebg-preview-e1779794069521.avif",
+   "alt": "ANI-20260219085504-removebg-preview-removebg-preview",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/05/APPSTERRA.webp",
+   "alt": "APPSTERRA",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/11/asowin.png",
+   "alt": "asowin",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/11/scalexmedia.png",
+   "alt": "scalexmedia",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/11/worldmobile.png",
+   "alt": "worldmobile",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/11/eppingads.png",
+   "alt": "eppingads",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/11/moonly.png",
+   "alt": "moonly",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2026/11/zorbit-ads.png",
+   "alt": "zorbit-ads",
+   "width": null,
+   "height": null,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005619-1-1.svg",
+   "alt": "Campaign Management",
+   "width": 491,
+   "height": 421,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005840-1.svg",
+   "alt": "comprehensive marketing analytics",
+   "width": 533,
+   "height": 442,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005851.svg",
+   "alt": "Budget Capping & Pacing",
+   "width": 526,
+   "height": 373,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005647-1.svg",
+   "alt": "Dynamic Attribution",
+   "width": 423,
+   "height": 395,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005630-1-1.svg",
+   "alt": "Real-Time Fraud Detection",
+   "width": 491,
+   "height": 402,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005619-1-1.svg",
+   "alt": "Campaign Management",
+   "width": 491,
+   "height": 421,
+   "firstOccurrence": false
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005840-1.svg",
+   "alt": "comprehensive marketing analytics",
+   "width": 533,
+   "height": 442,
+   "firstOccurrence": false
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005851.svg",
+   "alt": "Budget Capping & Pacing",
+   "width": 526,
+   "height": 373,
+   "firstOccurrence": false
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005647-1.svg",
+   "alt": "Dynamic Attribution",
+   "width": 423,
+   "height": 395,
+   "firstOccurrence": false
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005630-1-1.svg",
+   "alt": "Real-Time Fraud Detection",
+   "width": 491,
+   "height": 402,
+   "firstOccurrence": false
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/04/image-16-1.avif",
+   "alt": "Expert's Choice 2019 Award",
+   "width": 359,
+   "height": 210,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/04/image-15-1.avif",
+   "alt": "Great User Experience",
+   "width": 368,
+   "height": 210,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/04/image-17-2.avif",
+   "alt": "Supreme Software - 2019 award",
+   "width": 380,
+   "height": 210,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/04/image-76-1.avif",
+   "alt": "Happiest Users",
+   "width": 215,
+   "height": 214,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004505.webp",
+   "alt": "Easiest Setup WINTER 2024",
+   "width": 159,
+   "height": 180,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004506-1.webp",
+   "alt": "Best Est. ROI WINTER 2024",
+   "width": 159,
+   "height": 180,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004507.webp",
+   "alt": "Fastest Implementation WINTER 2024",
+   "width": 162,
+   "height": 180,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004504.webp",
+   "alt": "High Performer Asia Pacific WINTER 2024",
+   "width": 161,
+   "height": 180,
+   "firstOccurrence": true
+  }
+ ]
+}

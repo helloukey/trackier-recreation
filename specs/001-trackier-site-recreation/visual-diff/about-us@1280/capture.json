@@ -1,0 +1,714 @@
+{
+ "page": "about-us",
+ "route": "/about-us/",
+ "width": 1280,
+ "capturedAt": "2026-12-20T14:32:40.397Z",
+ "baseUrl": "http://localhost:4173",
+ "measured": {
+  "url": "/about-us/",
+  "vw": 1280,
+  "docH": 7279,
+  "scrollWidth": 1280,
+  "sections": [
+   {
+    "id": "about.hero",
+    "y": 83,
+    "h": 434,
+    "visible": true
+   },
+   {
+    "id": "about.story",
+    "y": 517,
+    "h": 1118,
+    "visible": true
+   },
+   {
+    "id": "about.numbers",
+    "y": 1635,
+    "h": 498,
+    "visible": true
+   },
+   {
+    "id": "about.culture",
+    "y": 2133,
+    "h": 571,
+    "visible": true
+   },
+   {
+    "id": "about.innovation",
+    "y": 2704,
+    "h": 405,
+    "visible": true
+   },
+   {
+    "id": "about.timeline",
+    "y": 3109,
+    "h": 2586,
+    "visible": true
+   },
+   {
+    "id": "about.why",
+    "y": 5695,
+    "h": 540,
+    "visible": true
+   },
+   {
+    "id": "about.join",
+    "y": 6255,
+    "h": 441,
+    "visible": true
+   }
+  ],
+  "headings": [
+   {
+    "text": "Shaping the Future of Partner Marketing",
+    "tag": "h1",
+    "size": "62px",
+    "weight": "700",
+    "lh": "62px",
+    "color": "rgb(255, 255, 255)",
+    "y": 170
+   },
+   {
+    "text": "Our Story",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 567
+   },
+   {
+    "text": "Bridging the Gap Between Marketers and Customers",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "600",
+    "lh": "20px",
+    "color": "rgb(59, 57, 88)",
+    "y": 621
+   },
+   {
+    "text": "Faizan Ayubi, Co-Founder & CEO",
+    "tag": "h3",
+    "size": "22px",
+    "weight": "700",
+    "lh": "22px",
+    "color": "rgb(255, 212, 63)",
+    "y": 836
+   },
+   {
+    "text": "Udit Verma, Co-Founder & CMO",
+    "tag": "h3",
+    "size": "22px",
+    "weight": "700",
+    "lh": "22px",
+    "color": "rgb(255, 212, 63)",
+    "y": 1042
+   },
+   {
+    "text": "Mukul Kaushik, Chief Revenue Officer",
+    "tag": "h3",
+    "size": "22px",
+    "weight": "700",
+    "lh": "22px",
+    "color": "rgb(255, 212, 63)",
+    "y": 1248
+   },
+   {
+    "text": "Abhay Chauhan, Chief Technology Officer",
+    "tag": "h3",
+    "size": "22px",
+    "weight": "700",
+    "lh": "22px",
+    "color": "rgb(255, 212, 63)",
+    "y": 1454
+   },
+   {
+    "text": "Trackier By the Numbers",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 1645
+   },
+   {
+    "text": "Growing Better Together",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2143
+   },
+   {
+    "text": "Careers at Trackier",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2305
+   },
+   {
+    "text": "Social Responsibility",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2305
+   },
+   {
+    "text": "Leadership Summit",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "500",
+    "lh": "32px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2305
+   },
+   {
+    "text": "Our Commitment to Innovation",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2714
+   },
+   {
+    "text": "Our Journey: Key Milestones",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 3159
+   },
+   {
+    "text": "2016: The Vision – Trackier is Born",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 3361
+   },
+   {
+    "text": "2017: The Beginning – Our First Customer",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 3628
+   },
+   {
+    "text": "2018: Taking the Stage – Entering Global Markets",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 3896
+   },
+   {
+    "text": "2019: The $1M ARR Breakthrough",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 4163
+   },
+   {
+    "text": "2020-21: Strengthening Our Core – Product Innovation",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 4431
+   },
+   {
+    "text": "2022: Going Global – Expanding to the US & Singapore",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 4702
+   },
+   {
+    "text": "2023: Building for the Future – Dubai Expansion & Apptrove L",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 4970
+   },
+   {
+    "text": "2024: Innovation & Growth – Launching Affnook & Scaling to $",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 5237
+   },
+   {
+    "text": "2025: Aiming Higher – The Road to $9M ARR",
+    "tag": "h3",
+    "size": "18px",
+    "weight": "600",
+    "lh": "24px",
+    "color": "rgb(4, 8, 40)",
+    "y": 5488
+   },
+   {
+    "text": "Why Choose Trackier?",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 5761
+   },
+   {
+    "text": "Join Us",
+    "tag": "h3",
+    "size": "42px",
+    "weight": "700",
+    "lh": "42px",
+    "color": "rgb(59, 57, 88)",
+    "y": 6428
+   },
+   {
+    "text": "Platform",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 6817
+   },
+   {
+    "text": "Solutions",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 6817
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 6817
+   },
+   {
+    "text": "Resources",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 6817
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 6817
+   }
+  ],
+  "paras": [
+   {
+    "text": "Trackier empowers marketers worldwide with advanced technolo",
+    "tag": "p",
+    "size": "20px",
+    "weight": "400",
+    "lh": "30px",
+    "color": "rgb(255, 255, 255)",
+    "y": 310
+   },
+   {
+    "text": "Trackier was founded to solve a critical challenge—enabling ",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 661
+   },
+   {
+    "text": "At Trackier, data ethics and privacy are at the core of our ",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(229, 242, 255)",
+    "y": 868
+   },
+   {
+    "text": "Understanding the customer is our priority. We focus on thei",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(229, 242, 255)",
+    "y": 1074
+   },
+   {
+    "text": "Trackier is not just about selling software—we are dedicated",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(229, 242, 255)",
+    "y": 1280
+   },
+   {
+    "text": "At Trackier, technology is built with purpose. We focus on c",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(229, 242, 255)",
+    "y": 1486
+   },
+   {
+    "text": "100+ 100+",
+    "tag": "p",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "color": "rgb(255, 80, 126)",
+    "y": 1754
+   },
+   {
+    "text": "Employees",
+    "tag": "p",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1794
+   },
+   {
+    "text": "500+ 500+",
+    "tag": "p",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "color": "rgb(255, 80, 126)",
+    "y": 1754
+   },
+   {
+    "text": "Partners",
+    "tag": "p",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1794
+   },
+   {
+    "text": "1,500+ 1,500+",
+    "tag": "p",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "color": "rgb(255, 80, 126)",
+    "y": 1754
+   },
+   {
+    "text": "Customers",
+    "tag": "p",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1794
+   },
+   {
+    "text": "10 Billion Clicks 10 Billion Clicks",
+    "tag": "p",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "color": "rgb(255, 80, 126)",
+    "y": 1970
+   },
+   {
+    "text": "Processed Daily",
+    "tag": "p",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2010
+   },
+   {
+    "text": "300+ 300+",
+    "tag": "p",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "color": "rgb(255, 80, 126)",
+    "y": 1970
+   },
+   {
+    "text": "API Integrations",
+    "tag": "p",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2010
+   },
+   {
+    "text": "20+ 20+",
+    "tag": "p",
+    "size": "32px",
+    "weight": "500",
+    "lh": "40px",
+    "color": "rgb(255, 80, 126)",
+    "y": 1970
+   },
+   {
+    "text": "Countries",
+    "tag": "p",
+    "size": "32px",
+    "weight": "400",
+    "lh": "40px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2010
+   },
+   {
+    "text": "We believe in continuous improvement—for our customers, empl",
+    "tag": "p",
+    "size": "20px",
+    "weight": "600",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2193
+   },
+   {
+    "text": "We foster a culture of innovation and collaboration, where e",
+    "tag": "p",
+    "size": "28px",
+    "weight": "400",
+    "lh": "42px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2361
+   },
+   {
+    "text": "We actively engage in initiatives that have a positive impac",
+    "tag": "p",
+    "size": "28px",
+    "weight": "400",
+    "lh": "42px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2361
+   },
+   {
+    "text": "Each year, our leadership team gathers to strategize and str",
+    "tag": "p",
+    "size": "28px",
+    "weight": "400",
+    "lh": "42px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2361
+   },
+   {
+    "text": "Trackier is built on the foundation of constant evolution. W",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "36px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2768
+   },
+   {
+    "text": "We invest in research and development to refine our technolo",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "36px",
+    "color": "rgb(59, 57, 88)",
+    "y": 2860
+   },
+   {
+    "text": "From our first customer to becoming a global marketing techn",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 3209
+   },
+   {
+    "text": "Three college friends founded Trackier to bridge the gap bet",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3405
+   },
+   {
+    "text": "2016",
+    "tag": "p",
+    "size": "36px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 3321
+   },
+   {
+    "text": "Trackier’s journey began with our first customer, validating",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3672
+   },
+   {
+    "text": "2017",
+    "tag": "p",
+    "size": "36px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 3588
+   },
+   {
+    "text": "We participated in AdTech, our first international industry ",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3940
+   },
+   {
+    "text": "2018",
+    "tag": "p",
+    "size": "36px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 3856
+   },
+   {
+    "text": "Reaching $1M ARR proved our platform’s value, reinforcing ou",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4207
+   },
+   {
+    "text": "2019",
+    "tag": "p",
+    "size": "36px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 4123
+   },
+   {
+    "text": "We enhanced our platform with new features, automation tools",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4475
+   },
+   {
+    "text": "2020-21",
+    "tag": "p",
+    "size": "36px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 4391
+   },
+   {
+    "text": "To support our growing international customer base, we made ",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4746
+   },
+   {
+    "text": "2022",
+    "tag": "p",
+    "size": "36px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 4662
+   },
+   {
+    "text": "We launched an entity in Dubai and introduced Apptrove, a mo",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 5014
+   },
+   {
+    "text": "2023",
+    "tag": "p",
+    "size": "36px",
+    "weight": "700",
+    "lh": "30px",
+    "color": "rgb(59, 57, 88)",
+    "y": 4930
+   },
+   {
+    "text": "We launched Affnook, our iGaming platform, and surpassed $5.",
+    "tag": "p",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 5281
+   }
+  ]
+ },
+ "vhSections": [],
+ "shellBoxes": {
+  "header": {
+   "y": 0,
+   "h": 83
+  },
+  "footer": {
+   "y": 6716,
+   "h": 563
+  },
+  "notice": {
+   "top": 7243,
+   "bottom": 7269
+  }
+ },
+ "hover": [],
+ "errors": []
+}

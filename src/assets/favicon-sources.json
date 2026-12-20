@@ -1,0 +1,9 @@
+{
+  "capturedAt": "2026-12-20",
+  "note": "Reference favicons in public/, copied once (spec FR-045). To be merged into src/assets/asset-manifest.json in T010/T011.",
+  "files": {
+    "favicon-32x32.webp": "https://trackier.com/wp-content/uploads/2024/12/cropped-Fav-Icon-4-32x32.webp",
+    "favicon-192x192.webp": "https://trackier.com/wp-content/uploads/2024/12/cropped-Fav-Icon-4-192x192.webp",
+    "favicon-180x180.webp": "https://trackier.com/wp-content/uploads/2024/12/cropped-Fav-Icon-4-180x180.webp"
+  }
+}

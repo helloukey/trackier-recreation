@@ -1,0 +1,51 @@
+// T032 / SC-002 regression gate: every built page's [data-section] order and heights match the reference
+// (section-map.json, |Δ| ≤ 5%) at the 4 reference widths, plus no horizontal overflow at 320 and 1920 px.
+// Pages still on their route scaffold (no [data-section] yet) are skipped with a reason. Screenshots, pixel diffs and
+// the heading/type/hover checks live in `npm run visual` (scripts/run-visual.mjs), which writes the reports.
+import { readFileSync } from 'node:fs';
+import { expect, test } from '@playwright/test';
+import { contextOptions, OVERFLOW_WIDTHS, PAGES, SECTION_MAP, WIDTHS } from '../../scripts/visual/config.mjs';
+import { measurePage } from '../../scripts/visual/measure.mjs';
+
+const sectionMap = JSON.parse(readFileSync(SECTION_MAP, 'utf8'));
+
+test.describe.configure({ mode: 'parallel' });
+
+for (const [pageId, route] of Object.entries(PAGES)) {
+  const pageMap = sectionMap.pages[pageId];
+
+  for (const width of WIDTHS) {
+    test(`${pageId}@${width}: sections in inventory order, heights within 5% of the reference`, async ({ browser, browserName }) => {
+      test.skip(browserName !== 'chromium', 'Reference geometry was measured in Chrome');
+      const context = await browser.newContext(contextOptions(width));
+      const page = await context.newPage();
+      await page.goto(route);
+      await page.evaluate(() => document.fonts.ready);
+      const measured = await page.evaluate(measurePage);
+      await context.close();
+      test.skip(measured.sections.length === 0, `${route} is still a route scaffold (no [data-section] yet)`);
+
+      expect(measured.sections.map((s) => s.id), 'data-section ids in inventory order').toEqual(pageMap.inventory);
+      const byId = new Map(measured.sections.map((s) => [s.id, s.h]));
+      const rows = pageMap.entries.map((e) => {
+        const refH = e.widths[width].refH;
+        const recH = e.ids.reduce((sum, id) => sum + byId.get(id), 0);
+        return { section: e.ids.join('+'), refH, recH, deltaPct: +(((recH - refH) / refH) * 100).toFixed(1) };
+      });
+      const failing = rows.filter((r) => Math.abs(r.deltaPct) > 5);
+      expect(failing, `sections outside ±5% at ${width}px`).toEqual([]);
+    });
+  }
+
+  test(`${pageId}: no horizontal overflow at ${OVERFLOW_WIDTHS.join(' and ')} px`, async ({ browser, browserName }) => {
+    test.skip(browserName !== 'chromium', 'Checked once, in Chrome');
+    for (const width of OVERFLOW_WIDTHS) {
+      const context = await browser.newContext(contextOptions(width));
+      const page = await context.newPage();
+      await page.goto(route);
+      const { scrollWidth, innerWidth } = await page.evaluate(() => ({ scrollWidth: document.documentElement.scrollWidth, innerWidth }));
+      await context.close();
+      expect(scrollWidth, `${route} @${width}`).toBe(innerWidth);
+    }
+  });
+}

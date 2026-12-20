@@ -1,0 +1,57 @@
+{
+  "name": "trackier-recreation",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Unofficial, non-commercial recreation of seven trackier.com pages, built with AI-assisted tooling (Spec Kit).",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "predev": "node scripts/copy-fonts.mjs",
+    "prebuild": "node scripts/copy-fonts.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test --project=chromium",
+    "test:e2e:matrix": "playwright test",
+    "test:a11y": "playwright test tests/e2e/a11y.spec.js --project=chromium",
+    "visual": "node scripts/run-visual.mjs",
+    "assets:fetch": "node scripts/fetch-assets.mjs",
+    "assets:check": "node scripts/check-manifest.mjs",
+    "visual:map": "node scripts/build-section-map.mjs",
+    "visual:validate-reference": "node scripts/validate-reference.mjs",
+    "visual:shell": "node scripts/compare-shell.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "5.3.1",
+    "embla-carousel-autoplay": "8.6.0",
+    "embla-carousel-react": "8.6.0",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "8.5.5"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@eslint/js": "9.39.5",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@testing-library/react": "16.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint": "9.39.5",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "^16.0.0",
+    "jsdom": "27.4.0",
+    "pixelmatch": "8.0.0",
+    "pngjs": "7.0.0",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.4",
+    "vite-imagetools": "12.0.2",
+    "vitest": "5.1.2",
+    "yaml": "^2.8.0"
+  }
+}

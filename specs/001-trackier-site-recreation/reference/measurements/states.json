@@ -1,0 +1,897 @@
+{
+ "capturedAt": "2026-12-20",
+ "hover": {
+  "header-request-demo": {
+   "page": "/",
+   "selector": ".elementor-location-header a.elementor-button",
+   "index": 0,
+   "changed": {
+    "color": {
+     "from": "rgb(255, 255, 255)",
+     "to": "rgb(39, 219, 148)"
+    },
+    "bg": {
+     "from": "rgba(97, 206, 112, 0)",
+     "to": "rgba(0, 124, 255, 0)"
+    },
+    "border": {
+     "from": "2px solid rgb(255, 255, 255)",
+     "to": "2px solid rgb(39, 219, 148)"
+    },
+    "borderColor": {
+     "from": "rgb(255, 255, 255)",
+     "to": "rgb(39, 219, 148)"
+    },
+    "outline": {
+     "from": "3px none rgb(255, 255, 255)",
+     "to": "3px none rgb(39, 219, 148)"
+    }
+   }
+  },
+  "header-free-trial": {
+   "page": "/",
+   "selector": ".elementor-location-header a.elementor-button",
+   "index": 1,
+   "changed": {
+    "color": {
+     "from": "rgb(255, 255, 255)",
+     "to": "rgb(5, 10, 44)"
+    },
+    "bg": {
+     "from": "rgb(35, 35, 69)",
+     "to": "rgb(39, 219, 148)"
+    },
+    "border": {
+     "from": "0px solid rgb(255, 255, 255)",
+     "to": "0px solid rgb(39, 219, 148)"
+    },
+    "borderColor": {
+     "from": "rgb(255, 255, 255)",
+     "to": "rgb(39, 219, 148)"
+    },
+    "outline": {
+     "from": "3px none rgb(255, 255, 255)",
+     "to": "3px none rgb(5, 10, 44)"
+    }
+   }
+  },
+  "hero-book-demo": {
+   "page": "/",
+   "selector": "[data-elementor-type=\"wp-page\"] a.elementor-button",
+   "index": 0,
+   "changed": {
+    "color": {
+     "from": "rgb(255, 255, 255)",
+     "to": "rgb(39, 219, 148)"
+    },
+    "outline": {
+     "from": "3px none rgb(255, 255, 255)",
+     "to": "3px none rgb(39, 219, 148)"
+    }
+   }
+  },
+  "hero-explore-platform": {
+   "page": "/",
+   "selector": "[data-elementor-type=\"wp-page\"] a.elementor-button",
+   "index": 1,
+   "changed": {}
+  },
+  "industry-learn-more": {
+   "page": "/",
+   "selector": "a[href=\"/ecommerce/\"]",
+   "index": 0,
+   "changed": {}
+  },
+  "mcp-pill": {
+   "page": "/",
+   "selector": "a[href*=\"trackier-mcp\"]",
+   "index": 0,
+   "changed": {}
+  },
+  "faq-question": {
+   "page": "/",
+   "selector": ".elementor-tab-title, .e-n-accordion-item-title, .elementor-accordion-title",
+   "index": 1,
+   "changed": {}
+  },
+  "feature-tab": {
+   "page": "/",
+   "selector": "a[href=\"#ac-features\"]",
+   "index": 1,
+   "changed": {}
+  },
+  "nav-title": {
+   "page": "/",
+   "selector": ".e-n-menu-title",
+   "index": 1,
+   "changed": {}
+  },
+  "footer-link": {
+   "page": "/",
+   "selector": ".elementor-location-footer a[href=\"/about-us\"]",
+   "index": 0,
+   "changed": {}
+  },
+  "footer-social": {
+   "page": "/",
+   "selector": ".elementor-location-footer .elementor-social-icon",
+   "index": 0,
+   "changed": {}
+  },
+  "pricing-trial-button": {
+   "page": "/pricing/",
+   "selector": "a[href=\"/free-trial/\"]",
+   "index": 0,
+   "changed": {}
+  },
+  "pricing-feature-card": {
+   "page": "/pricing/",
+   "selector": ".elementor-widget-icon-box",
+   "index": 0,
+   "changed": {}
+  },
+  "about-view-roles": {
+   "page": "/about-us/",
+   "selector": "a[href=\"/career\"]",
+   "index": 0,
+   "changed": {}
+  },
+  "perf-free-trial": {
+   "page": "/performance-marketing-software/",
+   "selector": "a[href=\"/free-trial/\"]",
+   "index": 0,
+   "changed": {}
+  }
+ },
+ "menus": {
+  "Platform": {
+   "rect": {
+    "x": 58.546875,
+    "y": 63,
+    "w": 1320,
+    "h": 555
+   },
+   "bg": "rgba(160, 82, 82, 0)",
+   "shadow": "none",
+   "radius": "0px",
+   "groups": [
+    "Essential Suite",
+    "Built for You",
+    "Best in Class"
+   ],
+   "links": [
+    {
+     "text": "Marketing Analytics",
+     "href": "/marketing-analytics/",
+     "hasIcon": true
+    },
+    {
+     "text": "Automated Invoicing",
+     "href": "/automated-invoicing",
+     "hasIcon": true
+    },
+    {
+     "text": "Campaign Management",
+     "href": "/campaign-management/",
+     "hasIcon": true
+    },
+    {
+     "text": "Marketing Automation",
+     "href": "/marketing-automation",
+     "hasIcon": true
+    },
+    {
+     "text": "Fraud Prevention",
+     "href": "/fraud-prevention/",
+     "hasIcon": true
+    },
+    {
+     "text": "E-Commerce",
+     "href": "/ecommerce-affiliate-marketing-software/",
+     "hasIcon": true
+    },
+    {
+     "text": "Banking",
+     "href": "/bank-affiliate-marketing-software/",
+     "hasIcon": true
+    },
+    {
+     "text": "Fintech",
+     "href": "/fintech-affiliate-marketing-software/",
+     "hasIcon": true
+    },
+    {
+     "text": "Travel",
+     "href": "/travel-affiliate-management-software/",
+     "hasIcon": true
+    },
+    {
+     "text": "Media & Networks",
+     "href": "/media-and-networks/",
+     "hasIcon": true
+    },
+    {
+     "text": "SaaS",
+     "href": "/saas-affiliate-management-software/",
+     "hasIcon": true
+    },
+    {
+     "text": "Performance Marketing Software",
+     "href": "/performance-marketing-software/",
+     "hasIcon": false
+    },
+    {
+     "text": "Affiliate Tracking Software",
+     "href": "/affiliate-tracking-software/",
+     "hasIcon": false
+    },
+    {
+     "text": "Partner Ecosystem",
+     "href": "https://trackier.com/partner-ecosystem/",
+     "hasIcon": false
+    }
+   ],
+   "images": 0
+  },
+  "Resources": {
+   "rect": {
+    "x": 508.546875,
+    "y": 63,
+    "w": 365,
+    "h": 725
+   },
+   "bg": "rgba(247, 146, 146, 0)",
+   "shadow": "none",
+   "radius": "0px",
+   "groups": [],
+   "links": [
+    {
+     "text": "Glossary",
+     "href": "/glossary/",
+     "hasIcon": true
+    },
+    {
+     "text": "Blogs",
+     "href": "/blog",
+     "hasIcon": true
+    },
+    {
+     "text": "Case Studies",
+     "href": "/case-studies",
+     "hasIcon": true
+    },
+    {
+     "text": "E-Books and Guides",
+     "href": "/e-books-and-guides",
+     "hasIcon": true
+    },
+    {
+     "text": "Industry Reports",
+     "href": "https://trackier.com/industry-reports/",
+     "hasIcon": true
+    },
+    {
+     "text": "Checklist",
+     "href": "https://trackier.com/checklist/",
+     "hasIcon": true
+    },
+    {
+     "text": "Product Updates",
+     "href": "https://trackier.com/product-updates/",
+     "hasIcon": true
+    },
+    {
+     "text": "Whitepaper",
+     "href": "/whitepaper",
+     "hasIcon": true
+    },
+    {
+     "text": "Watchroom",
+     "href": "https://www.youtube.com/@wearetrackier",
+     "hasIcon": true
+    }
+   ],
+   "images": 0
+  },
+  "Why Trackier": {
+   "rect": {
+    "x": 648.546875,
+    "y": 63,
+    "w": 365,
+    "h": 583
+   },
+   "bg": "rgba(2, 1, 1, 0)",
+   "shadow": "none",
+   "radius": "0px",
+   "groups": [],
+   "links": [
+    {
+     "text": "Who We Are",
+     "href": "/about-us",
+     "hasIcon": true
+    },
+    {
+     "text": "Careers",
+     "href": "/career",
+     "hasIcon": true
+    },
+    {
+     "text": "Newsroom",
+     "href": "/newsroom",
+     "hasIcon": true
+    },
+    {
+     "text": "Contact Us",
+     "href": "/contact-us",
+     "hasIcon": true
+    },
+    {
+     "text": "Compare Us",
+     "href": "/compare-us",
+     "hasIcon": true
+    },
+    {
+     "text": "Security and Compliance",
+     "href": "https://trackier.com/trackier-security-compliance-protection-you-trust/",
+     "hasIcon": true
+    },
+    {
+     "text": "Social Impact",
+     "href": "https://trackier.com/social-impact/",
+     "hasIcon": true
+    }
+   ],
+   "images": 0
+  }
+ },
+ "mobileNav": {
+  "toggleExpanded": "true",
+  "panel": {
+   "y": 66,
+   "h": 172,
+   "w": 355
+  },
+  "bg": "rgba(0, 0, 0, 0)",
+  "items": [
+   "Platform",
+   "Pricing",
+   "Resources",
+   "Why Trackier"
+  ],
+  "bodyOverflow": "clip visible",
+  "platformExpandedLinks": [
+   "Marketing Analytics",
+   "Automated Invoicing",
+   "Campaign Management",
+   "Marketing Automation",
+   "Fraud Prevention",
+   "E-Commerce",
+   "Banking",
+   "Fintech",
+   "Travel",
+   "Media & Networks",
+   "SaaS",
+   "Performance Marketing Software",
+   "Affiliate Tracking Software",
+   "Partner Ecosystem"
+  ]
+ },
+ "chatPopup": {
+  "visible": true,
+  "rect": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 900
+  },
+  "text": "",
+  "fields": [],
+  "iframes": [
+   "https://js.hsforms.net/ui-forms-embed-components-app/frame.html?_hsPortalId=48677773&_hsFormId=01aec5c1-8748-4e04-bd2e-ac517728851e&_hsIsQa=false&_hsHublet=na1&_hsDisableScriptloader=true&_hsDisableRedirect=true&_hsInstanceId=3069cd2c-4e37-44e6-bba5-6dae9382ff99&_hsUtk=2b12bf71fe0f5354a2dfa5c4ce4ef20b"
+  ]
+ },
+ "notes": [
+  "hover cta-book-demo-green: selector not found"
+ ],
+ "hoverRules": {
+  "/": {
+   "header-cta": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-button:focus",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-button:hover",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-31 .elementor-element.elementor-element-8279130 .elementor-button:focus",
+     "style": "background-color: rgba(0, 124, 255, 0); color: rgb(39, 219, 148); border-color: rgb(39, 219, 148);"
+    },
+    {
+     "selector": ".elementor-31 .elementor-element.elementor-element-8279130 .elementor-button:hover",
+     "style": "background-color: rgba(0, 124, 255, 0); color: rgb(39, 219, 148); border-color: rgb(39, 219, 148);"
+    },
+    {
+     "selector": ".elementor-31 .elementor-element.elementor-element-3d318a3 .elementor-button:focus",
+     "style": "background-color: rgb(39, 219, 148); color: var(--e-global-color-primary); border-color: rgb(39, 219, 148);"
+    },
+    {
+     "selector": ".elementor-31 .elementor-element.elementor-element-3d318a3 .elementor-button:hover",
+     "style": "background-color: rgb(39, 219, 148); color: var(--e-global-color-primary); border-color: rgb(39, 219, 148);"
+    }
+   ],
+   "hero-button": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:not([href]):not([tabindex])",
+     "style": "color: inherit; text-decoration: none;"
+    },
+    {
+     "selector": "a:not([href]):not([tabindex]):focus",
+     "style": "color: inherit; text-decoration: none;"
+    },
+    {
+     "selector": "a:not([href]):not([tabindex]):hover",
+     "style": "color: inherit; text-decoration: none;"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-button:focus",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-button:hover",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-dee81f4 .elementor-button:focus",
+     "style": "color: rgb(39, 219, 148);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-dee81f4 .elementor-button:hover",
+     "style": "color: rgb(39, 219, 148);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-131552e .elementor-button:focus",
+     "style": "background-color: rgb(39, 219, 148); color: rgb(0, 0, 0); border-color: rgb(39, 219, 148);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-131552e .elementor-button:hover",
+     "style": "background-color: rgb(39, 219, 148); color: rgb(0, 0, 0); border-color: rgb(39, 219, 148);"
+    }
+   ],
+   "learn-more": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-button:focus",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-button:hover",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-12e78c5:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-da6bd03:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-27fe8c7 .elementor-button:focus",
+     "style": "background-color: var(--e-global-color-primary); color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-27fe8c7 .elementor-button:hover",
+     "style": "background-color: var(--e-global-color-primary); color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-27fe8c7 .elementor-button:focus svg",
+     "style": "fill: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-27fe8c7 .elementor-button:hover svg",
+     "style": "fill: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".cta-button-aman .elementor-button:hover svg",
+     "style": "fill: rgb(39, 219, 148) !important;"
+    }
+   ],
+   "mcp-pill": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-button:focus",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-button:hover",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-4f21596 .elementor-button:focus",
+     "style": "background-color: transparent; color: rgb(0, 0, 0); background-image: linear-gradient(100deg, rgba(255, 255, 255, 0.25) 0px, rgba(255, 255, 255, 0.4) 100%); border-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-4f21596 .elementor-button:hover",
+     "style": "background-color: transparent; color: rgb(0, 0, 0); background-image: linear-gradient(100deg, rgba(255, 255, 255, 0.25) 0px, rgba(255, 255, 255, 0.4) 100%); border-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".rn-mcp-btn .elementor-button:focus-visible .elementor-button-text",
+     "style": "-webkit-text-fill-color: transparent; font-weight: 600;"
+    },
+    {
+     "selector": ".rn-mcp-btn .elementor-button:hover .elementor-button-text",
+     "style": "-webkit-text-fill-color: transparent; font-weight: 600;"
+    }
+   ],
+   "feature-tab": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-icon:hover",
+     "style": "color: rgb(105, 114, 125);"
+    }
+   ],
+   "faq-title": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "[tabindex]:not([tabindex=\"-1\"]):not([contenteditable]):focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    }
+   ],
+   "nav-title": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "button:focus",
+     "style": "background-color: rgb(204, 51, 102); color: rgb(255, 255, 255); text-decoration: none;"
+    },
+    {
+     "selector": "button:hover",
+     "style": "background-color: rgb(204, 51, 102); color: rgb(255, 255, 255); text-decoration: none;"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": "button:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-widget-n-menu .e-n-menu-title:hover:not(.e-current) .e-n-menu-title-container:not(.e-link)",
+     "style": "cursor: default;"
+    },
+    {
+     "selector": ".elementor-widget-n-menu .e-n-menu-title:hover:not(.e-current) svg",
+     "style": "fill: var(--n-menu-title-color-hover,var(--n-menu-title-hover-color-fallback));"
+    },
+    {
+     "selector": ".elementor-widget-n-menu .e-n-menu-title:hover:not(.e-current)",
+     "style": "color: var(--n-menu-title-color-hover);"
+    },
+    {
+     "selector": ".elementor-widget-n-menu .e-n-menu-title:hover:not(.e-current) a",
+     "style": "color: var(--n-menu-title-color-hover);"
+    },
+    {
+     "selector": ".elementor-widget-n-menu .e-n-menu-title:hover:not(.e-current) .e-n-menu-dropdown-icon svg",
+     "style": "fill: var(--n-menu-dropdown-indicator-color-hover,var(--n-menu-title-color-hover));"
+    },
+    {
+     "selector": ".header-menu .e-n-menu-item .e-n-menu-title:hover .e-n-menu-title-text",
+     "style": "fill: rgb(255, 80, 126) !important; color: rgb(255, 80, 126) !important;"
+    }
+   ],
+   "menu-link": "not found",
+   "footer-link": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-icon:hover",
+     "style": "color: rgb(105, 114, 125);"
+    },
+    {
+     "selector": ".elementor-social-icon:hover",
+     "style": "color: rgb(255, 255, 255); opacity: 0.9;"
+    },
+    {
+     "selector": ".elementor-41251 .elementor-element.elementor-element-087e219 .elementor-social-icon:hover",
+     "style": "background-color: var(--e-global-color-text);"
+    },
+    {
+     "selector": ".elementor-41251 .elementor-element.elementor-element-087e219 .elementor-social-icon:hover svg",
+     "style": "fill: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-animation-grow:active",
+     "style": "transform: scale(1.1);"
+    },
+    {
+     "selector": ".elementor-animation-grow:focus",
+     "style": "transform: scale(1.1);"
+    },
+    {
+     "selector": ".elementor-animation-grow:hover",
+     "style": "transform: scale(1.1);"
+    }
+   ],
+   "social-icon": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-icon:hover",
+     "style": "color: rgb(105, 114, 125);"
+    },
+    {
+     "selector": ".elementor-social-icon:hover",
+     "style": "color: rgb(255, 255, 255); opacity: 0.9;"
+    },
+    {
+     "selector": ".elementor-41251 .elementor-element.elementor-element-087e219 .elementor-social-icon:hover",
+     "style": "background-color: var(--e-global-color-text);"
+    },
+    {
+     "selector": ".elementor-41251 .elementor-element.elementor-element-087e219 .elementor-social-icon:hover svg",
+     "style": "fill: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-animation-grow:active",
+     "style": "transform: scale(1.1);"
+    },
+    {
+     "selector": ".elementor-animation-grow:focus",
+     "style": "transform: scale(1.1);"
+    },
+    {
+     "selector": ".elementor-animation-grow:hover",
+     "style": "transform: scale(1.1);"
+    }
+   ],
+   "industry-card": [
+    {
+     "selector": ".elementor-icon:hover",
+     "style": "color: rgb(105, 114, 125);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-12e78c5:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-da6bd03:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-41da77a:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-50632c8:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-99ec2c1:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-44985 .elementor-element.elementor-element-0ca1495:hover",
+     "style": "background-color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".industry-aman:hover .elementor-icon",
+     "style": "background-color: rgb(27, 117, 91) !important;"
+    },
+    {
+     "selector": ".industry-aman:hover .icon-green",
+     "style": "fill: rgb(255, 212, 63);"
+    }
+   ]
+  },
+  "/pricing/": {
+   "pricing-card": [
+    {
+     "selector": ".elementor-icon:hover",
+     "style": "color: rgb(105, 114, 125);"
+    }
+   ],
+   "pricing-button": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-button:focus",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-button:hover",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-29611 .elementor-element.elementor-element-8f82581 .elementor-button:focus",
+     "style": "background-color: var(--e-global-color-primary);"
+    },
+    {
+     "selector": ".elementor-29611 .elementor-element.elementor-element-8f82581 .elementor-button:hover",
+     "style": "background-color: var(--e-global-color-primary);"
+    },
+    {
+     "selector": ".elementor-29611 .elementor-element.elementor-element-5eff0cd .elementor-button:focus",
+     "style": "background-color: var(--e-global-color-primary); color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-29611 .elementor-element.elementor-element-5eff0cd .elementor-button:hover",
+     "style": "background-color: var(--e-global-color-primary); color: rgb(255, 255, 255);"
+    }
+   ]
+  },
+  "/performance-marketing-software/": {
+   "image-box": [
+    {
+     "selector": ".elementor-2584 .elementor-element.elementor-element-7143db6:hover",
+     "style": "border-radius: 5px; box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 23px 7px;"
+    },
+    {
+     "selector": ".elementor-2584 .elementor-element.elementor-element-b346fdc:hover",
+     "style": "border-radius: 5px; box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 23px 7px;"
+    },
+    {
+     "selector": ".elementor-2584 .elementor-element.elementor-element-aadc7c5:hover",
+     "style": "border-radius: 5px; box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 23px 7px;"
+    }
+   ],
+   "perf-button": [
+    {
+     "selector": "a:active",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:hover",
+     "style": "color: rgb(51, 51, 102);"
+    },
+    {
+     "selector": "a:not([href]):not([tabindex])",
+     "style": "color: inherit; text-decoration: none;"
+    },
+    {
+     "selector": "a:not([href]):not([tabindex]):focus",
+     "style": "color: inherit; text-decoration: none;"
+    },
+    {
+     "selector": "a:not([href]):not([tabindex]):hover",
+     "style": "color: inherit; text-decoration: none;"
+    },
+    {
+     "selector": "a:focus-visible",
+     "style": "box-shadow: rgb(255, 255, 255) 0px 0px 0px 4px; outline: 2px solid rgb(0, 0, 0); outline-offset: 2px;"
+    },
+    {
+     "selector": ".elementor-button:focus",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-button:hover",
+     "style": "color: rgb(255, 255, 255);"
+    },
+    {
+     "selector": ".elementor-2584 .elementor-element.elementor-element-c2744bf .elementor-button:focus",
+     "style": "color: var(--e-global-color-text);"
+    },
+    {
+     "selector": ".elementor-2584 .elementor-element.elementor-element-c2744bf .elementor-button:hover",
+     "style": "color: var(--e-global-color-text);"
+    },
+    {
+     "selector": ".elementor-2584 .elementor-element.elementor-element-e31c8fd .elementor-button:focus",
+     "style": "background-color: var(--e-global-color-text); color: rgb(255, 255, 255); border-color: var(--e-global-color-text);"
+    },
+    {
+     "selector": ".elementor-2584 .elementor-element.elementor-element-e31c8fd .elementor-button:hover",
+     "style": "background-color: var(--e-global-color-text); color: rgb(255, 255, 255); border-color: var(--e-global-color-text);"
+    }
+   ]
+  }
+ }
+}

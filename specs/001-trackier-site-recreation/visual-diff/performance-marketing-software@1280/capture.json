@@ -1,0 +1,531 @@
+{
+ "page": "performance-marketing-software",
+ "route": "/performance-marketing-software/",
+ "width": 1280,
+ "capturedAt": "2026-12-20T14:31:19.517Z",
+ "baseUrl": "http://localhost:4173",
+ "measured": {
+  "url": "/performance-marketing-software/",
+  "vw": 1280,
+  "docH": 5908,
+  "scrollWidth": 1280,
+  "sections": [
+   {
+    "id": "performance.hero",
+    "y": 83,
+    "h": 780,
+    "visible": true
+   },
+   {
+    "id": "performance.logos",
+    "y": 863,
+    "h": 180,
+    "visible": true
+   },
+   {
+    "id": "performance.value",
+    "y": 1043,
+    "h": 155,
+    "visible": true
+   },
+   {
+    "id": "performance.tabs",
+    "y": 1198,
+    "h": 733,
+    "visible": true
+   },
+   {
+    "id": "performance.testimonials",
+    "y": 1931,
+    "h": 509,
+    "visible": true
+   },
+   {
+    "id": "performance.features",
+    "y": 2440,
+    "h": 714,
+    "visible": true
+   },
+   {
+    "id": "performance.solutions",
+    "y": 3153,
+    "h": 665,
+    "visible": true
+   },
+   {
+    "id": "performance.integrations",
+    "y": 3818,
+    "h": 1077,
+    "visible": true
+   },
+   {
+    "id": "performance.cta",
+    "y": 4915,
+    "h": 410,
+    "visible": true
+   }
+  ],
+  "headings": [
+   {
+    "text": "From Ideas to Outcomes, Performance Marketing That Scales",
+    "tag": "h1",
+    "size": "62px",
+    "weight": "700",
+    "lh": "62px",
+    "color": "rgb(59, 57, 88)",
+    "y": 201
+   },
+   {
+    "text": "Faster Time-to-Launch | Full-Funnel Visibility | Built-In Au",
+    "tag": "h2",
+    "size": "31px",
+    "weight": "700",
+    "lh": "37.2px",
+    "color": "rgb(7, 30, 87)",
+    "y": 1043
+   },
+   {
+    "text": "See How Leading Brands Drive Growth",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(4, 8, 40)",
+    "y": 2061
+   },
+   {
+    "text": "Rachit Chugh",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2183
+   },
+   {
+    "text": "Vijay Tiwari",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2183
+   },
+   {
+    "text": "Rohit Arora",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2183
+   },
+   {
+    "text": "Sahil Singhani",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2183
+   },
+   {
+    "text": "Pradeep Sadu",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2183
+   },
+   {
+    "text": "Surendra Tiwari",
+    "tag": "h3",
+    "size": "14px",
+    "weight": "700",
+    "lh": "16.8px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2183
+   },
+   {
+    "text": "All-in-One Performance Marketing Platform",
+    "tag": "h2",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "color": "rgb(7, 30, 87)",
+    "y": 2500
+   },
+   {
+    "text": "Robust API & Integrations",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "600",
+    "lh": "31.2px",
+    "color": "rgb(7, 30, 87)",
+    "y": 2683
+   },
+   {
+    "text": "Multi Touch Attribution",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "600",
+    "lh": "31.2px",
+    "color": "rgb(7, 30, 87)",
+    "y": 2683
+   },
+   {
+    "text": "Coupon Code Engine",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "600",
+    "lh": "31.2px",
+    "color": "rgb(7, 30, 87)",
+    "y": 2683
+   },
+   {
+    "text": "Smart Link Routing",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "600",
+    "lh": "31.2px",
+    "color": "rgb(7, 30, 87)",
+    "y": 2919
+   },
+   {
+    "text": "Multi-Currency Payouts",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "600",
+    "lh": "31.2px",
+    "color": "rgb(7, 30, 87)",
+    "y": 2919
+   },
+   {
+    "text": "Pixel & Postback Management",
+    "tag": "h3",
+    "size": "26px",
+    "weight": "600",
+    "lh": "31.2px",
+    "color": "rgb(7, 30, 87)",
+    "y": 2919
+   },
+   {
+    "text": "Pay for marketing that works",
+    "tag": "h3",
+    "size": "23px",
+    "weight": "500",
+    "lh": "27.6px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3483
+   },
+   {
+    "text": "Automate solutions and have a transparent process",
+    "tag": "h3",
+    "size": "23px",
+    "weight": "500",
+    "lh": "27.6px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3483
+   },
+   {
+    "text": "Reach your audience",
+    "tag": "h3",
+    "size": "23px",
+    "weight": "500",
+    "lh": "27.6px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3483
+   },
+   {
+    "text": "Protect yourself against fraud and fraudsters",
+    "tag": "h3",
+    "size": "23px",
+    "weight": "500",
+    "lh": "27.6px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3483
+   },
+   {
+    "text": "Work With Tools You Know and Trust for Smarter Performance M",
+    "tag": "h2",
+    "size": "32px",
+    "weight": "700",
+    "lh": "38.4px",
+    "color": "rgb(7, 30, 87)",
+    "y": 3848
+   },
+   {
+    "text": "Tap Every User Attribution in Real Time with Trackier",
+    "tag": "h2",
+    "size": "42px",
+    "weight": "400",
+    "lh": "42px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4964
+   },
+   {
+    "text": "Platform",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5446
+   },
+   {
+    "text": "Solutions",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5446
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5446
+   },
+   {
+    "text": "Resources",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5446
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 5446
+   }
+  ],
+  "paras": [
+   {
+    "text": "Performance Marketing Software",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "18px",
+    "color": "rgb(0, 0, 0)",
+    "y": 145
+   },
+   {
+    "text": "Empower your partner, affiliate, and influencer campaigns (o",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(5, 10, 44)",
+    "y": 407
+   },
+   {
+    "text": "Many leading brands rely on Trackier to unify their performa",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(5, 10, 44)",
+    "y": 637
+   },
+   {
+    "text": "Accelerate growth with a performance marketing platform to s",
+    "tag": "p",
+    "size": "24px",
+    "weight": "500",
+    "lh": "28.8px",
+    "color": "rgb(7, 30, 87)",
+    "y": 1100
+   },
+   {
+    "text": "Send out targeted alerts about campaign metrics and payout r",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 1216
+   },
+   {
+    "text": "Senior Operations Manager, Cuelinks",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2204
+   },
+   {
+    "text": "Business Head -JioCoupons",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2204
+   },
+   {
+    "text": "VP - Mobile, Xapads Media",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2204
+   },
+   {
+    "text": "VP-Affiliate Marketing, GrabOn",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2204
+   },
+   {
+    "text": "Head of Growth, Wakefit",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2204
+   },
+   {
+    "text": "Founder & CEO, Refpay Media",
+    "tag": "p",
+    "size": "14px",
+    "weight": "400",
+    "lh": "21px",
+    "color": "rgb(0, 0, 0)",
+    "y": 2204
+   },
+   {
+    "text": "Connect seamlessly with CRMs, ad networks, and analytics too",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "color": "rgb(71, 71, 71)",
+    "y": 2726
+   },
+   {
+    "text": "Track the full customer journey and assign credit where it’s",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "color": "rgb(71, 71, 71)",
+    "y": 2726
+   },
+   {
+    "text": "Launch, manage, and track promo codes with ease.",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "color": "rgb(71, 71, 71)",
+    "y": 2726
+   },
+   {
+    "text": "Auto-redirect users to top-performing offers based on device",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "color": "rgb(71, 71, 71)",
+    "y": 2962
+   },
+   {
+    "text": "Automate affiliate payments globally, manage compliance and ",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "color": "rgb(71, 71, 71)",
+    "y": 2962
+   },
+   {
+    "text": "Ensure precise event tracking across all digital channels an",
+    "tag": "p",
+    "size": "18px",
+    "weight": "600",
+    "lh": "27px",
+    "color": "rgb(71, 71, 71)",
+    "y": 2962
+   },
+   {
+    "text": "We follow the CPA model to get you the best ROI so you only ",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3526
+   },
+   {
+    "text": "Get complete and transparent statistics and develop a thrivi",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3526
+   },
+   {
+    "text": "Harness every digital channel. Clients are everywhere, and t",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3526
+   },
+   {
+    "text": "Trackier’s progressive anti-fraud system automatically detec",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(255, 255, 255)",
+    "y": 3526
+   },
+   {
+    "text": "What if you could measure all of your marketing spends & rev",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(99, 99, 99)",
+    "y": 3941
+   }
+  ]
+ },
+ "vhSections": [],
+ "shellBoxes": {
+  "header": {
+   "y": 0,
+   "h": 83
+  },
+  "footer": {
+   "y": 5345,
+   "h": 563
+  },
+  "notice": {
+   "top": 5872,
+   "bottom": 5898
+  }
+ },
+ "hover": [],
+ "errors": []
+}

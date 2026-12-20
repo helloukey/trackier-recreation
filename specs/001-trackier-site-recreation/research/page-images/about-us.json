@@ -1,0 +1,105 @@
+{
+ "page": "about-us",
+ "capturedAt": "2026-12-19",
+ "source": "raw reference HTML, content region (between page start and footer), lazy src resolved",
+ "images": [
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/about-faizan01.png",
+   "alt": "Trackier Co-Founder & CEO - Faizan Ayubi",
+   "width": 380,
+   "height": 248,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/about-udit.png",
+   "alt": "Udit Verma, Co-Founder & CMO",
+   "width": 381,
+   "height": 237,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/about-mukul.png",
+   "alt": "Mukul Kaushik, Chief Revenue Officer",
+   "width": 381,
+   "height": 239,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/12/about-abhay.avif",
+   "alt": "Trackier CTO (Abhay Chauhan)",
+   "width": 374,
+   "height": 255,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2016-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 229,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2017-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 229,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2018-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 230,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2019-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 229,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2021-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 230,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2022-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 229,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2023-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 230,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2024-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 229,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/2025-icon.svg",
+   "alt": "",
+   "width": 229,
+   "height": 118,
+   "firstOccurrence": true
+  },
+  {
+   "url": "https://trackier.com/wp-content/uploads/2025/02/About-cta1.png",
+   "alt": "About-cta1",
+   "width": 473,
+   "height": 331,
+   "firstOccurrence": true
+  }
+ ]
+}

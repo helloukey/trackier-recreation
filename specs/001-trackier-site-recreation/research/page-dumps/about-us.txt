@@ -1,0 +1,101 @@
+data-elementor-type="wp-page" data-elementor-id="31479" class="elementor elementor-31479" data-elementor-post-type="page">
+<h1> Shaping the Future of
+Partner Marketing
+[A:https://trackier.com/] Trackier
+empowers marketers worldwide with advanced technology and a customer-first approach. We help businesses build impactful campaigns, create exceptional user experiences, and ensure data privacy. Our smart solutions are designed to optimize marketing strategies, enhance efficiency, and foster long-term customer relationships based on trust.
+<h2> Our Story
+<h3> Bridging the Gap Between Marketers and Customers
+Trackier was founded to solve a critical challenge—enabling marketers to accurately measure success and build meaningful customer connections. We believe data is not an obstacle but a powerful tool that helps teams become smarter and more effective.
+<h3> Faizan Ayubi, Co-Founder & CEO
+At Trackier, data ethics and privacy are at the core of our DNA. We are committed to ensuring that our technology upholds the highest security and compliance standards.
+[IMG:U:2025/02/about-faizan01.png]
+<h3> Udit Verma, Co-Founder & CMO
+Understanding the customer is our priority. We focus on their needs rather than competitors’ moves, ensuring we build an AdTech platform that truly delivers.
+[IMG:U:2025/02/about-udit.png]
+<h3> Mukul Kaushik, Chief Revenue Officer
+Trackier is not just about selling software—we are dedicated to enabling affiliate marketing success. Our mission has always been to simplify complex processes for our customers.
+[IMG:U:2025/02/about-mukul.png]
+<h3> Abhay Chauhan, Chief Technology Officer
+At Trackier, technology is built with purpose. We focus on creating systems that are secure, stable, and easy to use, so our customers can scale with confidence.
+[IMG:U:2025/12/about-abhay.avif]
+<h2> Trackier By the Numbers
+Employees
+0
++
+Partners
+0
++
+Customers
+0
++
+Processed Daily
+0
+Billion Clicks
+API Integrations
+0
++
+Countries
+0
++
+<h2> Growing Better Together
+We believe in continuous improvement—for our customers, employees, and communities.
+Careers at Trackier
+We foster a culture of innovation and collaboration, where every team member has the opportunity to grow, take on new challenges, and contribute to meaningful projects. We encourage learning and professional development, ensuring that each individual thrives in an environment that values expertise and dedication.
+Social Responsibility
+We actively engage in initiatives that have a positive impact on the communities around us. Our focus extends beyond business success—we contribute to causes that align with our values, supporting education, sustainability, and social welfare programs.
+Leadership Summit
+Each year, our leadership team gathers to strategize and strengthen collaboration. The Summit acts as a platform to enhance leadership skills, foster a culture of continuous learning, and reinforce our commitment to teamwork and excellence.
+<h2> Our Commitment to Innovation
+Trackier is built on the foundation of constant evolution. We anticipate industry shifts and proactively develop solutions that keep our customers ahead of the curve.
+We invest in research and development to refine our technology, ensuring it meets the evolving needs of marketers. Our platform is built with adaptability in mind, enabling businesses to customize and scale effortlessly. Our commitment to security, compliance, and performance ensures that our clients can rely on Trackier for consistent results.
+<h2> Our Journey: Key Milestones
+From our first customer to becoming a global marketing technology leader,
+here’s how we’ve evolved over the years.
+2016: The Vision – Trackier is Born
+Three college friends founded Trackier to bridge the gap between marketers and data-driven decision-making, setting the foundation for a cutting-edge partner marketing solution.
+2016
+[IMG:U:2025/02/2016-icon.svg]
+[IMG:U:2025/02/2017-icon.svg]
+2017
+2017: The Beginning – Our First Customer
+Trackier’s journey began with our first customer, validating our vision and driving our mission to create solutions that empower marketers with precision and efficiency.
+2018: Taking the Stage – Entering Global Markets
+We participated in AdTech, our first international industry event, expanding our network and establishing Trackier as a trusted name in performance marketing technology.
+2018
+[IMG:U:2025/02/2018-icon.svg]
+[IMG:U:2025/02/2019-icon.svg]
+2019
+2019: The $1M ARR Breakthrough
+Reaching $1M ARR proved our platform’s value, reinforcing our commitment to innovation, growth, and delivering impactful solutions to marketers worldwide.
+2020-21: Strengthening Our Core – Product Innovation
+We enhanced our platform with new features, automation tools, and smarter tracking, empowering marketers with better insights and improved campaign performance.
+2020-21
+[IMG:U:2025/02/2021-icon.svg]
+[IMG:U:2025/02/2022-icon.svg]
+2022
+2022: Going Global – Expanding to the US & Singapore
+To support our growing international customer base, we made our first global hire and established entities in the United States and Singapore.
+2023: Building for the Future – Dubai Expansion & Apptrove Launch
+We launched an entity in Dubai and introduced Apptrove, a mobile marketing platform designed to streamline app performance tracking.
+2023
+[IMG:U:2025/02/2023-icon.svg]
+[IMG:U:2025/02/2024-icon.svg]
+2024
+2024: Innovation & Growth – Launching Affnook & Scaling to $5.5M ARR
+We launched Affnook, our iGaming platform, and surpassed $5.5M ARR, strengthening our leadership in performance marketing technology.
+2025: Aiming Higher – The Road to $9M ARR
+With a projected $9M ARR, we continue innovating and developing smart solutions that empower marketers worldwide.
+2025
+[IMG:U:2025/02/2025-icon.svg]
+<h2> Why Choose Trackier?
+A customer-first approach to innovation and success
+End-to-end attribution tracking with real-time insights
+Secure and privacy-compliant infrastructure
+Seamless API integrations for a connected ecosystem
+Smart marketing solutions designed for performance
+<h3> Join Us
+Be a part of a company that values innovation, customer success, and ethical marketing. Whether you’re looking to grow your career, collaborate with industry leaders, or leverage cutting-edge technology, Trackier is the place for you.
+[A:/career]
+View Open Roles
+[IMG:U:2025/02/About-cta1.png]
+<footer data-elementor-type="footer" data-elementor-id="41251" class="elementor elementor-41251

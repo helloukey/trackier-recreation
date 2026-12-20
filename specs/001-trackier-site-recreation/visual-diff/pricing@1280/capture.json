@@ -1,0 +1,489 @@
+{
+ "page": "pricing",
+ "route": "/pricing/",
+ "width": 1280,
+ "capturedAt": "2026-12-20T14:33:52.838Z",
+ "baseUrl": "http://localhost:4173",
+ "measured": {
+  "url": "/pricing/",
+  "vw": 1280,
+  "docH": 5114,
+  "scrollWidth": 1280,
+  "sections": [
+   {
+    "id": "pricing.hero",
+    "y": 83,
+    "h": 808,
+    "visible": true
+   },
+   {
+    "id": "pricing.trial",
+    "y": 891,
+    "h": 284,
+    "visible": true
+   },
+   {
+    "id": "pricing.features",
+    "y": 1175,
+    "h": 2388,
+    "visible": true
+   },
+   {
+    "id": "pricing.faq",
+    "y": 3563,
+    "h": 573,
+    "visible": true
+   },
+   {
+    "id": "pricing.cta",
+    "y": 4156,
+    "h": 375,
+    "visible": true
+   }
+  ],
+  "headings": [
+   {
+    "text": "Your Goals. Your Growth. Your Prices.",
+    "tag": "h1",
+    "size": "62px",
+    "weight": "700",
+    "lh": "62px",
+    "color": "rgb(255, 255, 255)",
+    "y": 133
+   },
+   {
+    "text": "Track the First 10,000 Conversions for Free",
+    "tag": "h2",
+    "size": "34px",
+    "weight": "600",
+    "lh": "34px",
+    "color": "rgb(59, 57, 88)",
+    "y": 983
+   },
+   {
+    "text": "Turn Clicks Into Conversions With These Powerful Features",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1195
+   },
+   {
+    "text": "Improved Conversions & Smarter Tracking",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 1383
+   },
+   {
+    "text": "Real-time Analysis, Hourly Reports",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 1383
+   },
+   {
+    "text": "Easy Campaign Setup",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 1771
+   },
+   {
+    "text": "Tools That Partners Will Love",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 1771
+   },
+   {
+    "text": "Plug & Play Integrations",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2147
+   },
+   {
+    "text": "Time-Saving Automation",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2147
+   },
+   {
+    "text": "Advanced Fraud Prevention",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2523
+   },
+   {
+    "text": "Measurable Marketing Analytics",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2511
+   },
+   {
+    "text": "Invoice Automation",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2899
+   },
+   {
+    "text": "Detailed User Control",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 2899
+   },
+   {
+    "text": "Modules Tailored to Your Requirements",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 3263
+   },
+   {
+    "text": "White-Label & Custom Branding",
+    "tag": "h3",
+    "size": "28px",
+    "weight": "700",
+    "lh": "24px",
+    "color": "rgb(5, 10, 44)",
+    "y": 3263
+   },
+   {
+    "text": "Frequently Asked, Clearly Answered",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "36px",
+    "color": "rgb(59, 57, 88)",
+    "y": 3563
+   },
+   {
+    "text": "Is Trackier suitable for agencies managing multiple clients?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3639
+   },
+   {
+    "text": "Can I switch plans at any time?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3774
+   },
+   {
+    "text": "Is there a free trial?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3842
+   },
+   {
+    "text": "What integrations are available?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3910
+   },
+   {
+    "text": "How does the multi-touch attribution model work?",
+    "tag": "h3",
+    "size": "20px",
+    "weight": "500",
+    "lh": "30px",
+    "color": "rgb(0, 0, 0)",
+    "y": 3978
+   },
+   {
+    "text": "Still Comparing? We’ll Help You Decide",
+    "tag": "h2",
+    "size": "36px",
+    "weight": "700",
+    "lh": "40px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4317
+   },
+   {
+    "text": "Platform",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 4652
+   },
+   {
+    "text": "Solutions",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 4652
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 4652
+   },
+   {
+    "text": "Resources",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 4652
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h2",
+    "size": "20px",
+    "weight": "700",
+    "lh": "20px",
+    "color": "rgb(35, 35, 69)",
+    "y": 4652
+   }
+  ],
+  "paras": [
+   {
+    "text": "Get Your Personalized Price Estimate",
+    "tag": "p",
+    "size": "16px",
+    "weight": "500",
+    "lh": "24px",
+    "color": "rgb(255, 255, 255)",
+    "y": 211
+   },
+   {
+    "text": "Trackier’s affiliate tracking software ensures every click a",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1467
+   },
+   {
+    "text": "Get hourly reports with insights on ROI and spend. Perfect f",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1467
+   },
+   {
+    "text": "Create, start, and run campaigns in minutes with no dev help",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1843
+   },
+   {
+    "text": "Give affiliates custom payout, real-time stats, and a brande",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 1843
+   },
+   {
+    "text": "Link with analytics tools, eComm platforms, CRMs, and ad net",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 2219
+   },
+   {
+    "text": "Set guidelines for traffic routing, fraud filters, payouts, ",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 2219
+   },
+   {
+    "text": "Secure your ad spend automatically by preventing fake leads,",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 2595
+   },
+   {
+    "text": "Segment data by partner, device, campaign, or geo. Use actua",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 2595
+   },
+   {
+    "text": "Handle global payouts in multiple currencies. Our affiliate ",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 2971
+   },
+   {
+    "text": "Control user roles and permissions with enterprise-grade acc",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 2971
+   },
+   {
+    "text": "Trackier grows with you with tools for multi-vertical setups",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 3347
+   },
+   {
+    "text": "Offer affiliates an easy brand experience. With Trackier’s w",
+    "tag": "p",
+    "size": "24px",
+    "weight": "400",
+    "lh": "29px",
+    "color": "rgb(35, 35, 69)",
+    "y": 3347
+   },
+   {
+    "text": "Definitely. Trackier’s Agency and Enterprise plans have feat",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 3691
+   },
+   {
+    "text": "Yes, you can upgrade or downgrade your affiliate tracking so",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 3826
+   },
+   {
+    "text": "Absolutely. Start with a free trial of our affiliate marketi",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 3894
+   },
+   {
+    "text": "Real-time adjustments ensure you can quickly adapt to changi",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4010
+   },
+   {
+    "text": "Trackier integrates with over 100+ ad networks, CRMs, analyt",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 3962
+   },
+   {
+    "text": "Trackier’s performance marketing tool uses a multi-touch att",
+    "tag": "p",
+    "size": "20px",
+    "weight": "500",
+    "lh": "25px",
+    "color": "rgb(5, 10, 44)",
+    "y": 4030
+   },
+   {
+    "text": "Receive personalized guidance from our experts. See why Trac",
+    "tag": "p",
+    "size": "18px",
+    "weight": "500",
+    "lh": "27px",
+    "color": "rgb(0, 0, 0)",
+    "y": 4373
+   }
+  ]
+ },
+ "vhSections": [],
+ "shellBoxes": {
+  "header": {
+   "y": 0,
+   "h": 83
+  },
+  "footer": {
+   "y": 4551,
+   "h": 563
+  },
+  "notice": {
+   "top": 5078,
+   "bottom": 5104
+  }
+ },
+ "hover": [],
+ "errors": []
+}

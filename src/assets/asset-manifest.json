@@ -1,0 +1,2358 @@
+{
+  "capturedAt": "2026-12-20",
+  "assets": [
+    {
+      "file": "../../public/favicon-180x180.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2024/12/cropped-Fav-Icon-4-180x180.webp",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 2592,
+      "capturedAt": "2026-12-20"
+    },
+    {
+      "file": "../../public/favicon-192x192.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2024/12/cropped-Fav-Icon-4-192x192.webp",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 2728,
+      "capturedAt": "2026-12-20"
+    },
+    {
+      "file": "../../public/favicon-32x32.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2024/12/cropped-Fav-Icon-4-32x32.webp",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 492,
+      "capturedAt": "2026-12-20"
+    },
+    {
+      "file": "about/2016-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2016-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 2637,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 229
+    },
+    {
+      "file": "about/2017-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2017-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 1800,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 229
+    },
+    {
+      "file": "about/2018-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2018-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 2314,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 230
+    },
+    {
+      "file": "about/2019-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2019-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 2910,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 229
+    },
+    {
+      "file": "about/2021-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2021-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 2124,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 230
+    },
+    {
+      "file": "about/2022-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2022-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 3028,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 229
+    },
+    {
+      "file": "about/2023-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2023-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 1961,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 230
+    },
+    {
+      "file": "about/2024-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2024-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 2622,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 229
+    },
+    {
+      "file": "about/2025-icon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/2025-icon.svg",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 1840,
+      "capturedAt": "2026-12-20",
+      "width": 229,
+      "height": 118
+    },
+    {
+      "file": "about/about-abhay.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/12/about-abhay.avif",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 8621,
+      "capturedAt": "2026-12-20",
+      "width": 374,
+      "height": 255
+    },
+    {
+      "file": "about/about-cta1.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/About-cta1.png",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 132334,
+      "capturedAt": "2026-12-20",
+      "width": 473,
+      "height": 331
+    },
+    {
+      "file": "about/about-faizan01.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/about-faizan01.png",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 89485,
+      "capturedAt": "2026-12-20",
+      "width": 380,
+      "height": 248
+    },
+    {
+      "file": "about/about-mukul.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/about-mukul.png",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 78212,
+      "capturedAt": "2026-12-20",
+      "width": 381,
+      "height": 239
+    },
+    {
+      "file": "about/about-udit.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/about-udit.png",
+      "usedOn": [
+        "about"
+      ],
+      "bytes": 70121,
+      "capturedAt": "2026-12-20",
+      "width": 381,
+      "height": 237
+    },
+    {
+      "file": "affiliate-platform/affiliate-marketing-banner.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/Affiliate-Marketing-banner.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 14524,
+      "capturedAt": "2026-12-20",
+      "width": 891,
+      "height": 512
+    },
+    {
+      "file": "affiliate-platform/blind-spots.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/blind-spots.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 13963,
+      "capturedAt": "2026-12-20",
+      "width": 849,
+      "height": 587
+    },
+    {
+      "file": "affiliate-platform/commission-automation.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/Commission-Automation.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 12932,
+      "capturedAt": "2026-12-20",
+      "width": 843,
+      "height": 554
+    },
+    {
+      "file": "affiliate-platform/explore-whitepaper.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/explore-whitepaper.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 11959,
+      "capturedAt": "2026-12-20",
+      "width": 662,
+      "height": 439
+    },
+    {
+      "file": "affiliate-platform/flexible.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/flexible.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 11535,
+      "capturedAt": "2026-12-20",
+      "width": 818,
+      "height": 653
+    },
+    {
+      "file": "affiliate-platform/ready-to-scale.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/ready-to-scale.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 21702,
+      "capturedAt": "2026-12-20",
+      "width": 669,
+      "height": 416
+    },
+    {
+      "file": "affiliate-platform/reporting.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/reporting.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 12633,
+      "capturedAt": "2026-12-20",
+      "width": 831,
+      "height": 637
+    },
+    {
+      "file": "affiliate-platform/traffic-quality.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/02/traffic-quality.avif",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "bytes": 13516,
+      "capturedAt": "2026-12-20",
+      "width": 891,
+      "height": 584
+    },
+    {
+      "file": "affiliate-tracking/cross-device-tracking-for-a-holistic-view-of-your-campaign-performance.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Cross-device-tracking-for-a-holistic-view-of-your-campaign-performance.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 28002,
+      "capturedAt": "2026-12-20",
+      "width": 242,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/cta-footer-image.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/CTA-Footer-Image.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 19084,
+      "capturedAt": "2026-12-20",
+      "width": 218,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/customisable-reporting-2.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Customisable-Reporting-2.avif",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 36071,
+      "capturedAt": "2026-12-20",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "file": "affiliate-tracking/fraud-shields-1-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Fraud-Shields-1-1.avif",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 12417,
+      "capturedAt": "2026-12-20",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "file": "affiliate-tracking/grab-on.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/GRAB-ON.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 6865,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/marketing-analytics-1-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Marketing-Analytics-1-1.avif",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 16839,
+      "capturedAt": "2026-12-20",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "file": "affiliate-tracking/move-ahead-of-traditional-tracking.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Move-ahead-of-traditional-tracking.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 13382,
+      "capturedAt": "2026-12-20",
+      "width": 242,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/multiple-tracking-options-to-suit-your-specific-needs.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Multiple-tracking-options-to-suit-your-specific-needs.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 72693,
+      "capturedAt": "2026-12-20",
+      "width": 242,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/olx.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/OLX.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 1617,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/open.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/OPEN.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 4044,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/payouts-commissions-automation-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Payouts-Commissions-Automation-1.avif",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 16430,
+      "capturedAt": "2026-12-20",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "file": "affiliate-tracking/simplify-the-user-journey-with-our-deeplinking-solution.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Simplify-the-user-journey-with-our-deeplinking-solution.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 29296,
+      "capturedAt": "2026-12-20",
+      "width": 242,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/times-internet.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/TIMES-INTERNET.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 3127,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/trackier-affiliate-software-top-banner.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Trackier-affiliate-software-top-banner.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 40804,
+      "capturedAt": "2026-12-20",
+      "width": 150,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/wakefit.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/WAKEFIT.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 5309,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/xapads.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Xapads.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 4313,
+      "capturedAt": "2026-12-20",
+      "width": 197,
+      "height": 150
+    },
+    {
+      "file": "affiliate-tracking/your-privacy-is-our-priority.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Your-privacy-is-our-priority.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 16859,
+      "capturedAt": "2026-12-20",
+      "width": 242,
+      "height": 150
+    },
+    {
+      "file": "home/group-1000005619-1-1.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005619-1-1.svg",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 34501,
+      "capturedAt": "2026-12-20",
+      "width": 491,
+      "height": 421
+    },
+    {
+      "file": "home/group-1000005630-1-1.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005630-1-1.svg",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 35805,
+      "capturedAt": "2026-12-20",
+      "width": 491,
+      "height": 402
+    },
+    {
+      "file": "home/group-1000005647-1.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005647-1.svg",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 22582,
+      "capturedAt": "2026-12-20",
+      "width": 423,
+      "height": 395
+    },
+    {
+      "file": "home/group-1000005840-1.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005840-1.svg",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 41599,
+      "capturedAt": "2026-12-20",
+      "width": 533,
+      "height": 442
+    },
+    {
+      "file": "home/group-1000005851.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005851.svg",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 23595,
+      "capturedAt": "2026-12-20",
+      "width": 526,
+      "height": 373
+    },
+    {
+      "file": "home/group-1000006911-1-768x526.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/10/Group-1000006911-1-768x526.avif",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 23649,
+      "capturedAt": "2026-12-20",
+      "width": 768,
+      "height": 526
+    },
+    {
+      "file": "home/image-15-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/image-15-1.avif",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 22064,
+      "capturedAt": "2026-12-20",
+      "width": 368,
+      "height": 210
+    },
+    {
+      "file": "home/image-16-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/image-16-1.avif",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 21033,
+      "capturedAt": "2026-12-20",
+      "width": 359,
+      "height": 210
+    },
+    {
+      "file": "home/image-17-2.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/image-17-2.avif",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 23214,
+      "capturedAt": "2026-12-20",
+      "width": 380,
+      "height": 210
+    },
+    {
+      "file": "home/image-76-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/image-76-1.avif",
+      "usedOn": [
+        "home"
+      ],
+      "bytes": 12043,
+      "capturedAt": "2026-12-20",
+      "width": 215,
+      "height": 214
+    },
+    {
+      "file": "performance/coupon-code-support-min.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Coupon-Code-Support-min.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 81042,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "performance/dashboard-06-min.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Dashboard-06-min.png",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 25011,
+      "capturedAt": "2026-12-20",
+      "width": 834,
+      "height": 1042
+    },
+    {
+      "file": "performance/dashboard-07-min-820x1024.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Dashboard-07-min-820x1024.png",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 68171,
+      "capturedAt": "2026-12-20",
+      "width": 820,
+      "height": 1024
+    },
+    {
+      "file": "performance/dashboard-08-min-820x1024-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Dashboard-08-min-820x1024-1.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 16893,
+      "capturedAt": "2026-12-20",
+      "width": 820,
+      "height": 1024
+    },
+    {
+      "file": "performance/dashboard-09-min-820x1024-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Dashboard-09-min-820x1024-1.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 22636,
+      "capturedAt": "2026-12-20",
+      "width": 820,
+      "height": 1024
+    },
+    {
+      "file": "performance/dashboard-10-min-820x1024.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Dashboard-10-min-820x1024.png",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 102098,
+      "capturedAt": "2026-12-20",
+      "width": 820,
+      "height": 1024
+    },
+    {
+      "file": "performance/feature-rich-api-min-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Feature-Rich-API-min-1.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 49819,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "performance/multi-currency-payout-min.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Multi-Currency-Payout-min.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 56700,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "performance/multi-touch-attribution-min-1.gif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Multi-Touch-Attribution-min-1.gif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 361557,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "performance/performance-marketing-from-ideas-to-effective-marketing-strategies-weve-got-you-covered.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Performance-Marketing_From-Ideas-to-Effective-Marketing-Strategies-Weve-Got-You-Covered.svg",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 42265,
+      "capturedAt": "2026-12-20",
+      "width": 150,
+      "height": 150
+    },
+    {
+      "file": "performance/performance-marketing-scaled-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Performance-Marketing-scaled-1.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 40264,
+      "capturedAt": "2026-12-20",
+      "width": 2560,
+      "height": 1707
+    },
+    {
+      "file": "performance/pixel-and-postback-management-min.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Pixel-and-Postback-Management-min.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 46454,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "performance/smartlink-min.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/04/Smartlink-min.avif",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 24823,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "performance/solution-1-e-commerce-pay-for-marketing-that-works.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Solution_1-E-Commerce-Pay-for-marketing-that-works-.svg",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 30869,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "performance/solution-2-e-commerce-tracking-and-attributing-the-right-conversion-channels.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Solution_2-E-Commerce-Tracking-and-attributing-the-right-conversion-channels.svg",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 41598,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "performance/solution-3-e-commerce-protect-yourself-against-fraud-and-fraudsters.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Solution_3-E-Commerce-Protect-yourself-against-fraud-and-fraudsters.svg",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 15130,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "performance/solution-4-e-commerce-automate-solutions-and-have-a-transparent-process.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Solution_4-E-Commerce-Automate-solutions-and-have-a-transparent-process.svg",
+      "usedOn": [
+        "performance"
+      ],
+      "bytes": 21548,
+      "capturedAt": "2026-12-20",
+      "width": 250,
+      "height": 150
+    },
+    {
+      "file": "pricing/pricing-form.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/11/pricing-form.avif",
+      "usedOn": [
+        "pricing"
+      ],
+      "bytes": 21689,
+      "capturedAt": "2026-12-20",
+      "width": 842,
+      "height": 563
+    },
+    {
+      "file": "request-demo/1754912076559.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912076559.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 9222,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912081509.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912081509.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 8184,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912088216.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912088216.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 2281,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912093434.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912093434.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 6200,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912113754.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912113754.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 3516,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912119333.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912119333.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 5432,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912125024.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912125024.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 4999,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912194777.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912194777.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 5747,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/1754912200996-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/08/1754912200996-1.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 4387,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "file": "request-demo/exmox-logo.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Exmox-Logo.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2861,
+      "capturedAt": "2026-12-20",
+      "width": 159,
+      "height": 34
+    },
+    {
+      "file": "request-demo/g-ratings1.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/g-ratings1.webp",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 2896,
+      "capturedAt": "2026-12-20",
+      "width": 124,
+      "height": 109
+    },
+    {
+      "file": "request-demo/images-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/05/images-1.avif",
+      "usedOn": [
+        "request-demo"
+      ],
+      "bytes": 1940,
+      "capturedAt": "2026-12-20",
+      "width": 225,
+      "height": 225
+    },
+    {
+      "file": "shared/329308981-208963878331205-93595785476245780-n-2.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/12/329308981_208963878331205_93595785476245780_n-2.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3429,
+      "capturedAt": "2026-12-20",
+      "width": 241,
+      "height": 91
+    },
+    {
+      "file": "shared/adlera.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/Adlera.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 8686,
+      "capturedAt": "2026-12-20",
+      "width": 436,
+      "height": 142
+    },
+    {
+      "file": "shared/affilsoft-logo-1-e1743064134567.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/Affilsoft-Logo-1-e1743064134567.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1970,
+      "capturedAt": "2026-12-20",
+      "width": 165,
+      "height": 50
+    },
+    {
+      "file": "shared/ani-20260219085504-removebg-preview-removebg-preview-e1779794069521.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/ANI-20260219085504-removebg-preview-removebg-preview-e1779794069521.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 31406,
+      "capturedAt": "2026-12-20",
+      "width": 576,
+      "height": 248
+    },
+    {
+      "file": "shared/appsterra.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/APPSTERRA.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1244,
+      "capturedAt": "2026-12-20",
+      "width": 144,
+      "height": 34
+    },
+    {
+      "file": "shared/araby-ads.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Araby-ads.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2952,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 88
+    },
+    {
+      "file": "shared/arata-logo-vibrant-blue-rgb.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/Arata_logo-vibrant_blue-RGB.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2566,
+      "capturedAt": "2026-12-20",
+      "width": 188,
+      "height": 36
+    },
+    {
+      "file": "shared/arata.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Arata.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1740,
+      "capturedAt": "2026-12-20",
+      "width": 193,
+      "height": 42
+    },
+    {
+      "file": "shared/arecaton-mobility.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Arecaton-Mobility.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6332,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 40
+    },
+    {
+      "file": "shared/asowin.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/11/asowin.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 7044,
+      "capturedAt": "2026-12-20",
+      "width": 300,
+      "height": 150
+    },
+    {
+      "file": "shared/auctera-logo-2-e1743064092882.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/auctera_logo-2-e1743064092882.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3495,
+      "capturedAt": "2026-12-20",
+      "width": 204,
+      "height": 50
+    },
+    {
+      "file": "shared/bacca-bucci-1-e1758286899240.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Bacca-Bucci-1-e1758286899240.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4912,
+      "capturedAt": "2026-12-20",
+      "width": 80,
+      "height": 110
+    },
+    {
+      "file": "shared/bigtrunk.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Bigtrunk.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4186,
+      "capturedAt": "2026-12-20",
+      "width": 178,
+      "height": 52
+    },
+    {
+      "file": "shared/blackcrow-e1773401366515.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Blackcrow-e1773401366515.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2301,
+      "capturedAt": "2026-12-20",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "file": "shared/brand-shapper-e1758286936883.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Brand-shapper-e1758286936883.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4434,
+      "capturedAt": "2026-12-20",
+      "width": 100,
+      "height": 89
+    },
+    {
+      "file": "shared/clickonik1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/07/clickonik1.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 12695,
+      "capturedAt": "2026-12-20",
+      "width": 549,
+      "height": 123
+    },
+    {
+      "file": "shared/clicksome-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/clicksome-1.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4488,
+      "capturedAt": "2026-12-20",
+      "width": 300,
+      "height": 90
+    },
+    {
+      "file": "shared/coffiene.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/coffiene.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 14373,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 68
+    },
+    {
+      "file": "shared/cou.jpg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/cou.jpg",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 30441,
+      "capturedAt": "2026-12-20",
+      "width": 336,
+      "height": 68
+    },
+    {
+      "file": "shared/daily-objects.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/daily-objects.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2027,
+      "capturedAt": "2026-12-20",
+      "width": 155,
+      "height": 40
+    },
+    {
+      "file": "shared/damgo-media.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Damgo-Media.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2940,
+      "capturedAt": "2026-12-20",
+      "width": 156,
+      "height": 160
+    },
+    {
+      "file": "shared/delta-exchange-e1758286953597.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Delta-Exchange-e1758286953597.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2858,
+      "capturedAt": "2026-12-20",
+      "width": 80,
+      "height": 93
+    },
+    {
+      "file": "shared/digisoft-nexus.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/DIGISOFT-NEXUS.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 11217,
+      "capturedAt": "2026-12-20",
+      "width": 500,
+      "height": 283
+    },
+    {
+      "file": "shared/digital-rocket.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Digital-Rocket.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6182,
+      "capturedAt": "2026-12-20",
+      "width": 180,
+      "height": 88
+    },
+    {
+      "file": "shared/eppingads.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/11/eppingads.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 8765,
+      "capturedAt": "2026-12-20",
+      "width": 300,
+      "height": 150
+    },
+    {
+      "file": "shared/estuaries-world.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Estuaries-World.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 7126,
+      "capturedAt": "2026-12-20",
+      "width": 182,
+      "height": 79
+    },
+    {
+      "file": "shared/etarip-llc.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/ETARIP-LLC.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2882,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 100
+    },
+    {
+      "file": "shared/excess-innovations.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/EXCESS-INNOVATIONS.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 9793,
+      "capturedAt": "2026-12-20",
+      "width": 1077,
+      "height": 354
+    },
+    {
+      "file": "shared/exness-logo-brandlogos.net-512x512-1.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/exness-logo-brandlogos.net_-512x512-1.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3856,
+      "capturedAt": "2026-12-20",
+      "width": 194,
+      "height": 29
+    },
+    {
+      "file": "shared/explurger-logo-scaled.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/explurger-logo-scaled.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 72625,
+      "capturedAt": "2026-12-20",
+      "width": 2560,
+      "height": 1308
+    },
+    {
+      "file": "shared/freakins.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Freakins.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2748,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 37
+    },
+    {
+      "file": "shared/fundsindia-e1743064112189.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/fundsindia-e1743064112189.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4502,
+      "capturedAt": "2026-12-20",
+      "width": 206,
+      "height": 50
+    },
+    {
+      "file": "shared/grabon.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/grabon.svg",
+      "usedOn": [
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1199,
+      "capturedAt": "2026-12-20",
+      "width": 75,
+      "height": 75
+    },
+    {
+      "file": "shared/greenrootz-media.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/GREENROOTZ-MEDIA.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3833,
+      "capturedAt": "2026-12-20",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "file": "shared/group-1000004465.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2024/12/Group-1000004465.webp",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 5554,
+      "capturedAt": "2026-12-20",
+      "width": 230,
+      "height": 100
+    },
+    {
+      "file": "shared/group-1000004504.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004504.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6610,
+      "capturedAt": "2026-12-20",
+      "width": 161,
+      "height": 180
+    },
+    {
+      "file": "shared/group-1000004505.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004505.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5780,
+      "capturedAt": "2026-12-20",
+      "width": 159,
+      "height": 180
+    },
+    {
+      "file": "shared/group-1000004506-1.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004506-1.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5416,
+      "capturedAt": "2026-12-20",
+      "width": 159,
+      "height": 180
+    },
+    {
+      "file": "shared/group-1000004507.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000004507.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5714,
+      "capturedAt": "2026-12-20",
+      "width": 162,
+      "height": 180
+    },
+    {
+      "file": "shared/group-1000008920-e1743064146941.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/Group-1000008920-e1743064146941.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5816,
+      "capturedAt": "2026-12-20",
+      "width": 190,
+      "height": 50
+    },
+    {
+      "file": "shared/group-1261154818.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2024/12/Group-1261154818.avif",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 13702,
+      "capturedAt": "2026-12-20",
+      "width": 1000,
+      "height": 422
+    },
+    {
+      "file": "shared/group-2.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/11/Group-2.avif",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 3127,
+      "capturedAt": "2026-12-20",
+      "width": 232,
+      "height": 90
+    },
+    {
+      "file": "shared/h-k-logo-white.webp.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/H_K_LOGO_WHITE.webp.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2823,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 92
+    },
+    {
+      "file": "shared/happy-easy-go.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/happy-easy-go.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5232,
+      "capturedAt": "2026-12-20",
+      "width": 188,
+      "height": 37
+    },
+    {
+      "file": "shared/herody-e1758286981649.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Herody-e1758286981649.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4360,
+      "capturedAt": "2026-12-20",
+      "width": 80,
+      "height": 92
+    },
+    {
+      "file": "shared/image-18-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/11/image-18-1.avif",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 2084,
+      "capturedAt": "2026-12-20",
+      "width": 163,
+      "height": 60
+    },
+    {
+      "file": "shared/image-2154-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/11/image-2154-1.avif",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 2048,
+      "capturedAt": "2026-12-20",
+      "width": 68,
+      "height": 68
+    },
+    {
+      "file": "shared/image-64910-e1743064070827.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/image-64910-e1743064070827.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6163,
+      "capturedAt": "2026-12-20",
+      "width": 193,
+      "height": 50
+    },
+    {
+      "file": "shared/image-64912-e1743064081824.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/image-64912-e1743064081824.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4989,
+      "capturedAt": "2026-12-20",
+      "width": 203,
+      "height": 50
+    },
+    {
+      "file": "shared/image-64913-e1743064125652.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/image-64913-e1743064125652.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4364,
+      "capturedAt": "2026-12-20",
+      "width": 133,
+      "height": 50
+    },
+    {
+      "file": "shared/image-64915-e1743064220155.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/image-64915-e1743064220155.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1582,
+      "capturedAt": "2026-12-20",
+      "width": 54,
+      "height": 50
+    },
+    {
+      "file": "shared/image-64916-e1743064491296.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/image-64916-e1743064491296.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6691,
+      "capturedAt": "2026-12-20",
+      "width": 201,
+      "height": 70
+    },
+    {
+      "file": "shared/just-herbs-logo-png-1-e1743064209978.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/JUST-HERBS-LOGO-PNG-1-e1743064209978.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4311,
+      "capturedAt": "2026-12-20",
+      "width": 104,
+      "height": 50
+    },
+    {
+      "file": "shared/kapiwa-e1743064102287.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/kapiwa-e1743064102287.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1875,
+      "capturedAt": "2026-12-20",
+      "width": 154,
+      "height": 50
+    },
+    {
+      "file": "shared/kishoree-udyog-e1779794016387.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/KISHOREE-UDYOG-e1779794016387.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 8275,
+      "capturedAt": "2026-12-20",
+      "width": 248,
+      "height": 155
+    },
+    {
+      "file": "shared/krishnas-ayurveda.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Krishnas-ayurveda.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6456,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 53
+    },
+    {
+      "file": "shared/leadsmax-e1779793113401.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/LEADSMAX-e1779793113401.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2658,
+      "capturedAt": "2026-12-20",
+      "width": 261,
+      "height": 72
+    },
+    {
+      "file": "shared/logo-shape.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2024/12/logo-shape.webp",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 3710,
+      "capturedAt": "2026-12-20",
+      "width": 122,
+      "height": 100
+    },
+    {
+      "file": "shared/m-e1779793028469.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/m-e1779793028469.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3640,
+      "capturedAt": "2026-12-20",
+      "width": 403,
+      "height": 106
+    },
+    {
+      "file": "shared/medilab.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Medilab.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3896,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 29
+    },
+    {
+      "file": "shared/mobupps.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Mobupps.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3037,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 84
+    },
+    {
+      "file": "shared/moonly.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/11/moonly.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 7089,
+      "capturedAt": "2026-12-20",
+      "width": 300,
+      "height": 150
+    },
+    {
+      "file": "shared/neemans.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/neemans.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3780,
+      "capturedAt": "2026-12-20",
+      "width": 194,
+      "height": 36
+    },
+    {
+      "file": "shared/nextag-media.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Nextag-Media.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3439,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 168
+    },
+    {
+      "file": "shared/nine-network-logo-png-seeklogo-324867-1-e1743064158259.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/nine-network-logo-png_seeklogo-324867-1-e1743064158259.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3242,
+      "capturedAt": "2026-12-20",
+      "width": 104,
+      "height": 50
+    },
+    {
+      "file": "shared/nrb-adworks-e1773401436548.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/NRB-adworks-e1773401436548.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1902,
+      "capturedAt": "2026-12-20",
+      "width": 100,
+      "height": 90
+    },
+    {
+      "file": "shared/olx-logo-2006-e1743064693320.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/OLX-Logo-2006-e1743064693320.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3974,
+      "capturedAt": "2026-12-20",
+      "width": 71,
+      "height": 70
+    },
+    {
+      "file": "shared/origin-power.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/Origin-Power.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5713,
+      "capturedAt": "2026-12-20",
+      "width": 338,
+      "height": 68
+    },
+    {
+      "file": "shared/pepperfry-logo.svg.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Pepperfry_logo.svg.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3821,
+      "capturedAt": "2026-12-20",
+      "width": 165,
+      "height": 36
+    },
+    {
+      "file": "shared/perfora-2.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Perfora-2.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2663,
+      "capturedAt": "2026-12-20",
+      "width": 400,
+      "height": 200
+    },
+    {
+      "file": "shared/perfora.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Perfora.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2204,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 200
+    },
+    {
+      "file": "shared/pingooffers-1.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Pingooffers-1.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2985,
+      "capturedAt": "2026-12-20",
+      "width": 316,
+      "height": 84
+    },
+    {
+      "file": "shared/pingooffers.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Pingooffers.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2559,
+      "capturedAt": "2026-12-20",
+      "width": 408,
+      "height": 240
+    },
+    {
+      "file": "shared/premiumaff.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Premiumaff.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4677,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 92
+    },
+    {
+      "file": "shared/purple-flare.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/purple-flare.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4051,
+      "capturedAt": "2026-12-20",
+      "width": 486,
+      "height": 90
+    },
+    {
+      "file": "shared/rachit-chugh.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Rachit-Chugh.svg",
+      "usedOn": [
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2001,
+      "capturedAt": "2026-12-20",
+      "width": 75,
+      "height": 75
+    },
+    {
+      "file": "shared/rating.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/rating.svg",
+      "usedOn": [
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6057,
+      "capturedAt": "2026-12-20",
+      "width": 99,
+      "height": 16
+    },
+    {
+      "file": "shared/rbl-bank-ltd-1.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/RBL-Bank-Ltd-1.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4744,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 60
+    },
+    {
+      "file": "shared/refpay.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/refpay.svg",
+      "usedOn": [
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3295,
+      "capturedAt": "2026-12-20",
+      "width": 75,
+      "height": 75
+    },
+    {
+      "file": "shared/renee-cosmetic-logo-1024x325-1-e1743064478764.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/Renee-cosmetic-logo-1024x325-1-e1743064478764.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3599,
+      "capturedAt": "2026-12-20",
+      "width": 220,
+      "height": 70
+    },
+    {
+      "file": "shared/revlinker-logo.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/revlinker-logo.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5797,
+      "capturedAt": "2026-12-20",
+      "width": 188,
+      "height": 34
+    },
+    {
+      "file": "shared/rohit-arora.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Rohit-Arora.svg",
+      "usedOn": [
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 10241,
+      "capturedAt": "2026-12-20",
+      "width": 75,
+      "height": 75
+    },
+    {
+      "file": "shared/scalexmedia.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/11/scalexmedia.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 14083,
+      "capturedAt": "2026-12-20",
+      "width": 300,
+      "height": 150
+    },
+    {
+      "file": "shared/screenshot-2025-12-22-at-6.52.01-pm.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/12/Screenshot-2025-12-22-at-6.52.01-PM.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6678,
+      "capturedAt": "2026-12-20",
+      "width": 494,
+      "height": 236
+    },
+    {
+      "file": "shared/screenshot-2025-12-22-at-6.52.28-pm.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/12/Screenshot-2025-12-22-at-6.52.28-PM.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 7209,
+      "capturedAt": "2026-12-20",
+      "width": 894,
+      "height": 216
+    },
+    {
+      "file": "shared/shoppermobi.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Shoppermobi.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3988,
+      "capturedAt": "2026-12-20",
+      "width": 324,
+      "height": 128
+    },
+    {
+      "file": "shared/shriram-finance-limited.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Shriram-finance-limited.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3563,
+      "capturedAt": "2026-12-20",
+      "width": 140,
+      "height": 46
+    },
+    {
+      "file": "shared/skyline-digital-growth.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/Skyline-Digital-Growth.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 22434,
+      "capturedAt": "2026-12-20",
+      "width": 1539,
+      "height": 396
+    },
+    {
+      "file": "shared/smallhrcompany.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/03/Smallhrcompany.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2521,
+      "capturedAt": "2026-12-20",
+      "width": 336,
+      "height": 136
+    },
+    {
+      "file": "shared/starzplay-logo.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/starzplay-logo.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1775,
+      "capturedAt": "2026-12-20",
+      "width": 177,
+      "height": 26
+    },
+    {
+      "file": "shared/supermom-icon-scaled-1-e1743064381317.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/supermom_icon-scaled-1-e1743064381317.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2867,
+      "capturedAt": "2026-12-20",
+      "width": 82,
+      "height": 60
+    },
+    {
+      "file": "shared/swiss.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Swiss.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3316,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 42
+    },
+    {
+      "file": "shared/trackier-logo.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/11/trackier-logo.avif",
+      "usedOn": [
+        "shell"
+      ],
+      "bytes": 2449,
+      "capturedAt": "2026-12-20",
+      "width": 388,
+      "height": 48
+    },
+    {
+      "file": "shared/traffic-craft.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/TRAFFIC-CRAFT.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 11714,
+      "capturedAt": "2026-12-20",
+      "width": 1261,
+      "height": 534
+    },
+    {
+      "file": "shared/travoport-llc.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/Travoport-LLC.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2404,
+      "capturedAt": "2026-12-20",
+      "width": 180,
+      "height": 47
+    },
+    {
+      "file": "shared/unstop-logo.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/09/Unstop-Logo.webp",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5048,
+      "capturedAt": "2026-12-20",
+      "width": 200,
+      "height": 80
+    },
+    {
+      "file": "shared/vcommission-1.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/vcommission__1_.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 3436,
+      "capturedAt": "2026-12-20",
+      "width": 130,
+      "height": 44
+    },
+    {
+      "file": "shared/ventes-logo-1-e1743064587879.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/ventes-logo-1-e1743064587879.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5673,
+      "capturedAt": "2026-12-20",
+      "width": 121,
+      "height": 70
+    },
+    {
+      "file": "shared/vijay-tiwari.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Vijay-Tiwari.svg",
+      "usedOn": [
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 5819,
+      "capturedAt": "2026-12-20",
+      "width": 75,
+      "height": 75
+    },
+    {
+      "file": "shared/wakefit-airia-mall-gurgaon-e1743064538274.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/wakefit-airia-mall-gurgaon-e1743064538274.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 6727,
+      "capturedAt": "2026-12-20",
+      "width": 211,
+      "height": 70
+    },
+    {
+      "file": "shared/wakefit.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/wakefit.svg",
+      "usedOn": [
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1116,
+      "capturedAt": "2026-12-20",
+      "width": 75,
+      "height": 75
+    },
+    {
+      "file": "shared/webdove-digital.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/Webdove-Digital.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 1872,
+      "capturedAt": "2026-12-20",
+      "width": 308,
+      "height": 117
+    },
+    {
+      "file": "shared/wegrowads.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/05/WeGrowAds.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 4237,
+      "capturedAt": "2026-12-20",
+      "width": 383,
+      "height": 120
+    },
+    {
+      "file": "shared/worldmobile.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/11/worldmobile.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 9805,
+      "capturedAt": "2026-12-20",
+      "width": 300,
+      "height": 150
+    },
+    {
+      "file": "shared/xapads-13022020-1-e1743064639319.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/xapads_13022020-1-e1743064639319.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2321,
+      "capturedAt": "2026-12-20",
+      "width": 92,
+      "height": 70
+    },
+    {
+      "file": "shared/zee-media-logo.svg-1-1-e1743064057277.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/03/Zee_media_logo.svg-1-1-e1743064057277.avif",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 2212,
+      "capturedAt": "2026-12-20",
+      "width": 111,
+      "height": 50
+    },
+    {
+      "file": "shared/zorbit-ads.png",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2026/11/zorbit-ads.png",
+      "usedOn": [
+        "home",
+        "performance",
+        "request-demo"
+      ],
+      "bytes": 12835,
+      "capturedAt": "2026-12-20",
+      "width": 300,
+      "height": 150
+    },
+    {
+      "file": "home/banner-decor.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/banner-decor.svg",
+      "usedOn": [
+        "home"
+      ],
+      "width": 1277,
+      "height": 149,
+      "bytes": 8554,
+      "capturedAt": "2026-12-20",
+      "note": "CSS background image (Elementor post CSS); fetched T037–T042"
+    },
+    {
+      "file": "home/industries-foliage-fox.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005612-1.svg",
+      "usedOn": [
+        "home"
+      ],
+      "width": 1515,
+      "height": 268,
+      "bytes": 47780,
+      "capturedAt": "2026-12-20",
+      "note": "CSS background image (Elementor post CSS); fetched T037–T042"
+    },
+    {
+      "file": "home/accolades-hedgehog-grass.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005836-1-1.svg",
+      "usedOn": [
+        "home"
+      ],
+      "width": 1191,
+      "height": 179,
+      "bytes": 23654,
+      "capturedAt": "2026-12-20",
+      "note": "CSS background image (Elementor post CSS); fetched T037–T042"
+    },
+    {
+      "file": "home/cta-dashboard-person.webp",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/01/Group-1000005911.webp",
+      "usedOn": [
+        "home",
+        "performance"
+      ],
+      "width": 689,
+      "height": 299,
+      "bytes": 28336,
+      "capturedAt": "2026-12-20",
+      "note": "CSS background image (Elementor post CSS); fetched T037–T042"
+    },
+    {
+      "file": "affiliate-platform/audience-fox.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/02/ecommerce-cta.svg",
+      "usedOn": [
+        "affiliate-platform"
+      ],
+      "width": 616,
+      "height": 195,
+      "bytes": 26400,
+      "capturedAt": "2026-12-20",
+      "note": "CSS background image (Elementor post CSS); fetched T053/T054"
+    },
+    {
+      "file": "pricing/still-comparing-person-penguin.avif",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2025/07/Group-1000007577.avif",
+      "usedOn": [
+        "pricing"
+      ],
+      "width": 795,
+      "height": 464,
+      "bytes": 23561,
+      "capturedAt": "2026-12-20",
+      "note": "CSS background image; fetched T065"
+    },
+    {
+      "file": "affiliate-tracking/partners-watermark.svg",
+      "originalUrl": "https://trackier.com/wp-content/uploads/2024/12/Group-1000003168-1.svg",
+      "usedOn": [
+        "affiliate-tracking"
+      ],
+      "bytes": 6622,
+      "capturedAt": "2026-12-20",
+      "note": "Slide background image (Elementor slides widget, contain); fetched T051",
+      "width": 190,
+      "height": 23
+    }
+  ]
+}

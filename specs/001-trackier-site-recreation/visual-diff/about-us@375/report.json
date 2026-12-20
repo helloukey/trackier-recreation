@@ -1,0 +1,772 @@
+{
+ "page": "about-us",
+ "width": 375,
+ "generatedAt": "2026-12-20T14:32:29.228Z",
+ "mismatchPct": 14.33,
+ "pixels": {
+  "mismatchPct": 14.33,
+  "comparedHeight": 10645,
+  "refHeight": 10645,
+  "recHeight": 10737
+ },
+ "docH": {
+  "ref": 10645,
+  "rec": 10737,
+  "deltaPct": 0.9
+ },
+ "sections": [
+  {
+   "id": "about.hero",
+   "ref": [
+    0
+   ],
+   "refH": 404,
+   "recH": 407,
+   "deltaPct": 0.7,
+   "pass": true
+  },
+  {
+   "id": "about.story",
+   "ref": [
+    1
+   ],
+   "refH": 1842,
+   "recH": 1832,
+   "deltaPct": -0.5,
+   "pass": true
+  },
+  {
+   "id": "about.numbers",
+   "ref": [
+    2
+   ],
+   "refH": 860,
+   "recH": 860,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "about.culture",
+   "ref": [
+    3
+   ],
+   "refH": 702,
+   "recH": 702,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "about.innovation",
+   "ref": [
+    4
+   ],
+   "refH": 661,
+   "recH": 660,
+   "deltaPct": -0.2,
+   "pass": true
+  },
+  {
+   "id": "about.timeline",
+   "ref": [
+    5
+   ],
+   "refH": 2616,
+   "recH": 2616,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "about.why",
+   "ref": [
+    6
+   ],
+   "refH": 1034,
+   "recH": 1034,
+   "deltaPct": 0,
+   "pass": true
+  },
+  {
+   "id": "about.join",
+   "ref": [
+    7
+   ],
+   "refH": 608,
+   "recH": 627,
+   "deltaPct": 3.1,
+   "pass": true
+  }
+ ],
+ "order": {
+  "expected": [
+   "about.hero",
+   "about.story",
+   "about.numbers",
+   "about.culture",
+   "about.innovation",
+   "about.timeline",
+   "about.why",
+   "about.join"
+  ],
+  "actual": [
+   "about.hero",
+   "about.story",
+   "about.numbers",
+   "about.culture",
+   "about.innovation",
+   "about.timeline",
+   "about.why",
+   "about.join"
+  ],
+  "pass": true
+ },
+ "headings": {
+  "total": 18,
+  "ok": 18,
+  "pass": true,
+  "items": [
+   {
+    "text": "Shaping the Future of\nPartner Marketing",
+    "tag": "h1",
+    "recTag": "h1",
+    "status": "ok",
+    "ref": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "36px"
+    },
+    "rec": {
+     "size": "36px",
+     "weight": "700",
+     "lh": "39.6px"
+    }
+   },
+   {
+    "text": "Our Story",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "28px",
+     "weight": "600",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Bridging the Gap Between Marketers and Customers",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "18px",
+     "weight": "600",
+     "lh": "18px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "600",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Faizan Ayubi, Co-Founder & CEO",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px"
+    }
+   },
+   {
+    "text": "Udit Verma, Co-Founder & CMO",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px"
+    }
+   },
+   {
+    "text": "Mukul Kaushik, Chief Revenue Officer",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px"
+    }
+   },
+   {
+    "text": "Abhay Chauhan, Chief Technology Officer",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "22px"
+    }
+   },
+   {
+    "text": "Trackier By the Numbers",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "28px",
+     "weight": "600",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Growing Better Together",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "28px",
+     "weight": "600",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Our Commitment to Innovation",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "28px",
+     "weight": "600",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Our Journey: Key Milestones",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "28px",
+     "weight": "600",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Why Choose Trackier?",
+    "tag": "h2",
+    "recTag": "h2",
+    "status": "ok",
+    "ref": {
+     "size": "26px",
+     "weight": "600",
+     "lh": "26px"
+    },
+    "rec": {
+     "size": "28px",
+     "weight": "600",
+     "lh": "30px"
+    }
+   },
+   {
+    "text": "Join Us",
+    "tag": "h3",
+    "recTag": "h3",
+    "status": "ok",
+    "ref": {
+     "size": "28px",
+     "weight": "700",
+     "lh": "28px"
+    },
+    "rec": {
+     "size": "34px",
+     "weight": "700",
+     "lh": "38px"
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "recTag": "h2",
+    "status": "ok-exception",
+    "ref": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    },
+    "rec": {
+     "size": "20px",
+     "weight": "700",
+     "lh": "20px"
+    }
+   }
+  ]
+ },
+ "type": {
+  "compared": 30,
+  "pass": false,
+  "items": [
+   {
+    "text": "Shaping the Future of\nPartner Marketing",
+    "tag": "h1",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "36px",
+      "rec": "39.6px"
+     }
+    }
+   },
+   {
+    "text": "Our Story",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "28px"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Bridging the Gap Between Marketers and Customers",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "20px"
+     },
+     "lh": {
+      "ref": "18px",
+      "rec": "20px"
+     }
+    }
+   },
+   {
+    "text": "Faizan Ayubi, Co-Founder & CEO",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "20px",
+      "rec": "22px"
+     }
+    }
+   },
+   {
+    "text": "Udit Verma, Co-Founder & CMO",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "20px",
+      "rec": "22px"
+     }
+    }
+   },
+   {
+    "text": "Mukul Kaushik, Chief Revenue Officer",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "20px",
+      "rec": "22px"
+     }
+    }
+   },
+   {
+    "text": "Abhay Chauhan, Chief Technology Officer",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "20px",
+      "rec": "22px"
+     }
+    }
+   },
+   {
+    "text": "Trackier By the Numbers",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "28px"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Growing Better Together",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "28px"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Our Commitment to Innovation",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "28px"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Our Journey: Key Milestones",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "28px"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Why Choose Trackier?",
+    "tag": "h2",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "26px",
+      "rec": "28px"
+     },
+     "lh": {
+      "ref": "26px",
+      "rec": "30px"
+     }
+    }
+   },
+   {
+    "text": "Join Us",
+    "tag": "h3",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "28px",
+      "rec": "34px"
+     },
+     "lh": {
+      "ref": "28px",
+      "rec": "38px"
+     }
+    }
+   },
+   {
+    "text": "Platform",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Solutions",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Why Trackier",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Resources",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Quick Links",
+    "tag": "h4",
+    "pass": true
+   },
+   {
+    "text": "Trackier empowers marketers worldwide with advanced technolo",
+    "tag": "p",
+    "pass": true
+   },
+   {
+    "text": "Trackier was founded to solve a critical challenge—enabling ",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     }
+    }
+   },
+   {
+    "text": "At Trackier, data ethics and privacy are at the core of our ",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     }
+    }
+   },
+   {
+    "text": "Understanding the customer is our priority. We focus on thei",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     }
+    }
+   },
+   {
+    "text": "Trackier is not just about selling software—we are dedicated",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     }
+    }
+   },
+   {
+    "text": "At Trackier, technology is built with purpose. We focus on c",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "16px",
+      "rec": "15px"
+     }
+    }
+   },
+   {
+    "text": "We believe in continuous improvement—for our customers, empl",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "18px",
+      "rec": "16px"
+     },
+     "lh": {
+      "ref": "27px",
+      "rec": "24px"
+     }
+    }
+   },
+   {
+    "text": "Each year, our leadership team gathers to strategize and str",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "18px"
+     }
+    }
+   },
+   {
+    "text": "We foster a culture of innovation and collaboration, where e",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "18px"
+     }
+    }
+   },
+   {
+    "text": "We actively engage in initiatives that have a positive impac",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "18px"
+     }
+    }
+   },
+   {
+    "text": "Each year, our leadership team gathers to strategize and str",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "18px"
+     }
+    }
+   },
+   {
+    "text": "We foster a culture of innovation and collaboration, where e",
+    "tag": "p",
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "18px"
+     }
+    }
+   }
+  ]
+ },
+ "hover": {
+  "pass": true,
+  "items": []
+ },
+ "overflow": {
+  "320": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "pass": true
+  },
+  "1920": {
+   "scrollWidth": 1920,
+   "innerWidth": 1920,
+   "pass": true
+  }
+ },
+ "vhSections": [],
+ "errors": [],
+ "pass": false
+}
