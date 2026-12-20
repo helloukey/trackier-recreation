@@ -616,7 +616,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
   - Outcome: constitution VIII evidence · Depends: T079 · Accept: every page × width row passes or is justified; the developer signs · Est: 1h · Priority: P1
 ### Documentation and deployment (H45–H46)
 
-- [ ] T081 [P] Complete `README.md` with:
+- [X] T081 [P] Complete `README.md` with:
   - prerequisites and setup (`npm install`, `npm run assets:fetch`);
   - the scripts table;
   - testing and visual verification;
@@ -625,7 +625,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
   - the unofficial-recreation disclaimer and asset provenance (link to `asset-manifest.json`);
   - the typeface note (Figtree replacing Gilroy).
   - Outcome: constitution X README · Depends: T080 · Accept: a fresh clone can follow the README to `npm run preview` · Est: 25m · Priority: P2
-- [ ] T082 [P] Complete `docs/ai-workflow.md` with:
+- [X] T082 [P] Complete `docs/ai-workflow.md` with:
   - the AI tools and skills used, and at which phase;
   - the Spec Kit artifacts;
   - the design-gate hooks;
@@ -656,7 +656,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
 | T078 Lighthouse | Not run |
 | T079 final design-skill pass | Done in the audit except Impeccable critique/polish per page (detector: 0 warnings, 52 justified size advisories) |
 | T080 full screenshot comparison | **Run**: 127/144 sections within ±5% (all pages pass at 1440; Pricing at all widths); sign-off pending |
-| T033 / T035 / T081–T083 | Production deploy **done on Netlify** (developer choice; https://trackier-site-recreation.netlify.app, routes/noindex/caching verified). Shell sign-off, full README (T081) and ai-workflow completion (T082) still pending |
+| T033 / T035 / T081–T083 | Production deploy **done on Netlify** (developer choice; https://trackier-site-recreation.netlify.app, routes/noindex/caching verified). README (T081) and ai-workflow log (T082) **done** (fresh clone → `npm run preview` verified). Shell sign-off still pending |
 
 ## Dependencies & Execution Order
 
