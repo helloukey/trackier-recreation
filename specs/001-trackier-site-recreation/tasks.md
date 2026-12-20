@@ -633,7 +633,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
   - deviations and their justifications;
   - manual-edit exceptions (or "none").
   - Outcome: constitution VII and X · Depends: T080 · Accept: every developer decision since the constitution is listed with its date · Est: 25m · Priority: P2
-- [ ] T083 **Production deployment**: run `npm run build`, then `npx vercel --prod`. **Ask the developer before publishing.** Run quickstart V16 against the production URL (the `X-Robots-Tag` header, the meta robots tag, the footer notice), then run quickstart V2 and V3 against it. Record the URL in the README and `docs/ai-workflow.md`.
+- [X] T083 **Production deployment**: run `npm run build`, then `npx vercel --prod`. **Ask the developer before publishing.** Run quickstart V16 against the production URL (the `X-Robots-Tag` header, the meta robots tag, the footer notice), then run quickstart V2 and V3 against it. Record the URL in the README and `docs/ai-workflow.md`.
   - Outcome: the deployed website (constitution X) · Depends: T081, T082 · Accept: all 7 routes return 200 on refresh; noindex is present; links and images pass the crawl on production · Est: 30m · Priority: P1
 
 **Buffer (H46–H48)**: unplanned fixes only. If the schedule slips, follow the degradation order in plan.md, with the developer's approval and a record in design-review.md.
@@ -656,7 +656,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
 | T078 Lighthouse | Not run |
 | T079 final design-skill pass | Done in the audit except Impeccable critique/polish per page (detector: 0 warnings, 52 justified size advisories) |
 | T080 full screenshot comparison | **Run**: 127/144 sections within ±5% (all pages pass at 1440; Pricing at all widths); sign-off pending |
-| T033 / T035 / T081–T083 | Production deploy **done on Netlify** (developer choice; https://trackier-site-recreation.netlify.app, routes/noindex/caching verified). README (T081) and ai-workflow log (T082) **done** (fresh clone → `npm run preview` verified). Shell sign-off still pending |
+| T033 / T035 / T081–T083 | **T083 done 2026-12-20**: quickstart V2, V3 and V16 pass against https://trackier-site-recreation.netlify.app (24/24: `BASE_URL=… npx playwright test routes links production --project=chromium`). Production deploy **done on Netlify** (developer choice; https://trackier-site-recreation.netlify.app, routes/noindex/caching verified). README (T081) and ai-workflow log (T082) **done** (fresh clone → `npm run preview` verified). Shell sign-off still pending |
 
 ## Dependencies & Execution Order
 

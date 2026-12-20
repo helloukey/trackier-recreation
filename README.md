@@ -113,6 +113,12 @@ npx netlify-cli login                # once
 npx netlify-cli deploy --build --prod
 ```
 
+To run the route, link and robots checks against a deployed site (quickstart V2, V3 and V16):
+
+```bash
+BASE_URL=https://trackier-site-recreation.netlify.app npx playwright test routes links production --project=chromium
+```
+
 The Netlify site deploys from this machine with the CLI and is not linked to the GitHub repository. To deploy on every push to `main`, link the repository in the Netlify dashboard (Site configuration → Build & deploy).
 
 **Vercel** works too: [`vercel.json`](vercel.json) provides the same SPA rewrite, `noindex` header and asset caching (`npx vercel --prod`).

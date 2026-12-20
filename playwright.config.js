@@ -6,13 +6,16 @@ export default defineConfig({
   testMatch: ['e2e/**/*.spec.js', 'visual/**/*.spec.js'],
   fullyParallel: true,
   reporter: [['list']],
-  use: { baseURL: 'http://localhost:4173', trace: 'retain-on-failure' },
-  webServer: {
-    command: 'npm run build && npm run preview',
-    url: 'http://localhost:4173',
-    reuseExistingServer: true,
-    timeout: 180_000,
-  },
+  // BASE_URL runs the suites against a deployed site (quickstart V2/V3/V16 on production); otherwise build + preview.
+  use: { baseURL: process.env.BASE_URL ?? 'http://localhost:4173', trace: 'retain-on-failure' },
+  webServer: process.env.BASE_URL
+    ? undefined
+    : {
+        command: 'npm run build && npm run preview',
+        url: 'http://localhost:4173',
+        reuseExistingServer: true,
+        timeout: 180_000,
+      },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'], channel: 'chrome' } }, // installed Google Chrome (SC-010 desktop Chrome)
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },

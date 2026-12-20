@@ -126,6 +126,7 @@ None. Every file was generated or edited through the AI workflow, and the develo
 | 2026-12-20 | Affiliate Tracking Software (T046, T051, T052, T055) | Page built from the reference; route scaffold removed. 6/6 sections at 1440. H1 line-height bug fixed on both affiliate pages; vertical tab keyboard support added; `product-pages.spec` written; design-gate-review PASS |
 | 2026-12-20 | Repository + production deploy (developer request) | Private GitHub repo `helloukey/trackier-recreation` (default branch `main`; feature branch `001-trackier-site-recreation`). Netlify production: https://trackier-site-recreation.netlify.app (`netlify.toml`: build, SPA fallback, site-wide `X-Robots-Tag: noindex, nofollow`, immutable `/assets/*`). Verified live: 7 routes 200 on direct load, noindex header + meta, asset caching |
 | 2026-12-20 | T081, T082 documentation | README completed (setup → preview, scripts, testing, deployment, structure, notice, provenance, typeface); this log completed |
+| 2026-12-20 | T083 production checks | Quickstart V2 (7 routes: titles, refresh, 404, slash-less redirects), V3 (link contract, 0 broken images, no console errors, no overflow) and V16 (`X-Robots-Tag` + meta `noindex`, footer recreation notice) all pass on the live Netlify site: 24/24. Playwright now accepts `BASE_URL` for deployed-site runs; `links.spec` gained the broken-image check and waits for the code-split page content |
 
 ## Open items
 

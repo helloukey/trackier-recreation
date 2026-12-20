@@ -13,6 +13,8 @@ for (const route of ROUTES) {
       if (m.type() === 'error') errors.push(m.text());
     });
     await page.goto(route);
+    // Pages are code-split: wait for the route's own content before reading its links (slower over a real network).
+    await expect(page.locator('main [data-section]').first()).toBeVisible();
     const links = await page.locator('a[href]').evaluateAll((as) => as.map((a) => ({ href: a.getAttribute('href'), target: a.getAttribute('target'), rel: a.getAttribute('rel') })));
     expect(links.length).toBeGreaterThan(20);
     for (const { href, target, rel } of links) {
@@ -21,6 +23,16 @@ for (const route of ROUTES) {
       if (target === '_blank') expect(rel ?? '').toContain('noopener');
       if (/^https:\/\/trackier\.com\//.test(href)) expect(target, `${href} stays in the same tab`).toBeNull();
     }
+    // Quickstart V3: no broken images. Scroll through the page so lazy images load, then every <img> must have decoded.
+    await page.evaluate(async () => {
+      for (let y = 0; y < document.documentElement.scrollHeight; y += 600) {
+        window.scrollTo(0, y);
+        await new Promise((r) => setTimeout(r, 60));
+      }
+    });
+    await page.waitForLoadState('networkidle');
+    const broken = await page.locator('img').evaluateAll((imgs) => imgs.filter((i) => i.complete && i.naturalWidth === 0).map((i) => i.currentSrc || i.src));
+    expect(broken, 'broken images').toEqual([]);
     for (const width of [320, 1920]) {
       await page.setViewportSize({ width, height: 900 });
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBe(0);
