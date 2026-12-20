@@ -656,7 +656,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
 | T078 Lighthouse | Not run |
 | T079 final design-skill pass | Done in the audit except Impeccable critique/polish per page (detector: 0 warnings, 52 justified size advisories) |
 | T080 full screenshot comparison | **Run**: 127/144 sections within ±5% (all pages pass at 1440; Pricing at all widths); sign-off pending |
-| T033 / T035 / T081–T083 | Shell sign-off, preview/production deploys and docs: pending developer action |
+| T033 / T035 / T081–T083 | Production deploy **done on Netlify** (developer choice; https://trackier-site-recreation.netlify.app, routes/noindex/caching verified). Shell sign-off, full README (T081) and ai-workflow completion (T082) still pending |
 
 ## Dependencies & Execution Order
 

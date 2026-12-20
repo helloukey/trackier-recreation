@@ -49,3 +49,7 @@ Vercel, using `vercel.json`, which provides the SPA rewrite, `X-Robots-Tag: noin
 ## AI-assisted workflow
 
 See [`docs/ai-workflow.md`](docs/ai-workflow.md).
+
+## Live site
+
+Production (unofficial recreation, `noindex`): https://trackier-site-recreation.netlify.app — deployed with Netlify from `netlify.toml`.
