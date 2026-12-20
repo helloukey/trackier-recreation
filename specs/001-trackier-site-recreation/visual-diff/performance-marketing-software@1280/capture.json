@@ -2,12 +2,12 @@
  "page": "performance-marketing-software",
  "route": "/performance-marketing-software/",
  "width": 1280,
- "capturedAt": "2026-12-20T14:31:19.517Z",
+ "capturedAt": "2026-12-20T15:32:05.658Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/performance-marketing-software/",
   "vw": 1280,
-  "docH": 5908,
+  "docH": 5837,
   "scrollWidth": 1280,
   "sections": [
    {
@@ -55,12 +55,12 @@
    {
     "id": "performance.integrations",
     "y": 3818,
-    "h": 1077,
+    "h": 1006,
     "visible": true
    },
    {
     "id": "performance.cta",
-    "y": 4915,
+    "y": 4844,
     "h": 410,
     "visible": true
    }
@@ -262,7 +262,7 @@
     "weight": "400",
     "lh": "42px",
     "color": "rgb(5, 10, 44)",
-    "y": 4964
+    "y": 4893
    },
    {
     "text": "Platform",
@@ -271,7 +271,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5446
+    "y": 5375
    },
    {
     "text": "Solutions",
@@ -280,7 +280,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5446
+    "y": 5375
    },
    {
     "text": "Why Trackier",
@@ -289,7 +289,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5446
+    "y": 5375
    },
    {
     "text": "Resources",
@@ -298,7 +298,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5446
+    "y": 5375
    },
    {
     "text": "Quick Links",
@@ -307,7 +307,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5446
+    "y": 5375
    }
   ],
   "paras": [
@@ -518,12 +518,12 @@
    "h": 83
   },
   "footer": {
-   "y": 5345,
+   "y": 5274,
    "h": 563
   },
   "notice": {
-   "top": 5872,
-   "bottom": 5898
+   "top": 5801,
+   "bottom": 5827
   }
  },
  "hover": [],

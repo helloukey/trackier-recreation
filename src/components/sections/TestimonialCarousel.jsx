@@ -14,7 +14,7 @@ function HorizontalCard({ t }) {
   return (
     <article className="flex h-full gap-5 rounded-tag border border-card-border bg-white p-5">
       {t.photo ? <Picture image={t.photo} className="size-[50px] shrink-0 object-contain md:size-[76px]" /> : null}
-      <div className="min-w-0 pt-[25px]">
+      <div className="min-w-0 lg:pt-[25px]">
         <h3 className="text-[14px] leading-[16.8px] font-bold text-black">{t.name}</h3>
         <p className="mt-1 text-[14px] leading-[21px] font-normal text-black">{t.role}</p>
         <img src={RATING_STARS.src} alt={RATING_STARS.alt} width={RATING_STARS.width} height={RATING_STARS.height} loading="lazy" decoding="async" className="mt-1 h-3.5 w-auto" />
@@ -38,12 +38,15 @@ const ORIENTATION = {
   vertical: { axis: 'y', autoplayMs: 5000, speedMs: 300, perView: { base: 3 }, Card: VerticalCard, slide: 'py-2' },
 };
 
-/** @param {{ testimonials: object[], orientation: keyof typeof ORIENTATION, label?: string, viewportClassName?: string, className?: string }} props */
-export default function TestimonialCarousel({ testimonials, orientation, label = 'Testimonials', viewportClassName = '', className = '' }) {
+/**
+ * `perView` overrides the orientation's slides-per-view where a page differs (Request Demo shows one wide card at 768).
+ * @param {{ testimonials: object[], orientation: keyof typeof ORIENTATION, perView?: { base: number, md?: number, lg?: number }, label?: string, viewportClassName?: string, className?: string }} props
+ */
+export default function TestimonialCarousel({ testimonials, orientation, perView, label = 'Testimonials', viewportClassName = '', className = '' }) {
   const o = ORIENTATION[orientation];
   const { Card } = o;
   return (
-    <Carousel label={label} axis={o.axis} autoplayMs={o.autoplayMs} speedMs={o.speedMs} perView={o.perView} className={className}>
+    <Carousel label={label} axis={o.axis} autoplayMs={o.autoplayMs} speedMs={o.speedMs} perView={perView ?? o.perView} className={className}>
       <div className={orientation === 'vertical' ? 'flex gap-6' : ''}>
         {orientation === 'vertical' ? (
           <Carousel.Dots className="hidden flex-col justify-center gap-[23px] lg:flex" dotClassName={(on) => `size-3 rounded-round ${on ? 'bg-sunflower' : 'bg-white/30'}`} />

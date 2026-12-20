@@ -14,7 +14,7 @@ export function WhitepaperPromo({ id, content }) {
   return (
     <section data-section={id} aria-labelledby={`${id}-title`} className="pt-5">
       <Container>
-        <div className="grid items-center gap-6 rounded-tag bg-ap-card-yellow p-5 md:px-[50px] md:py-[50px] lg:grid-cols-[1fr_45%]">
+        <div className="grid items-center gap-6 rounded-tag bg-ap-card-yellow p-5 md:px-[50px] md:py-[50px] lg:grid-cols-[1fr_45%] lg:max-[1439px]:py-[78px]">
           <div>
             <h2 id={`${id}-title`} className="text-[30px] leading-[32px] font-semibold text-heading-ink md:text-[42px] md:leading-[42px]">
               {title[0]}

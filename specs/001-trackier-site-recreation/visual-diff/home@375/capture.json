@@ -2,7 +2,7 @@
  "page": "home",
  "route": "/",
  "width": 375,
- "capturedAt": "2026-12-20T14:33:13.157Z",
+ "capturedAt": "2026-12-20T15:35:42.224Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/",
@@ -346,7 +346,7 @@
     "weight": "400",
     "lh": "33.6px",
     "color": "rgb(5, 10, 44)",
-    "y": 5860
+    "y": 5865
    },
    {
     "text": "Frequently Asked, Clearly Answered",

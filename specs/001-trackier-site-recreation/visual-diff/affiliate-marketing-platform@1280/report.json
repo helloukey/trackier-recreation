@@ -1,18 +1,18 @@
 {
  "page": "affiliate-marketing-platform",
  "width": 1280,
- "generatedAt": "2026-12-20T14:45:37.945Z",
- "mismatchPct": 9.88,
+ "generatedAt": "2026-12-20T15:33:01.951Z",
+ "mismatchPct": 11.3,
  "pixels": {
-  "mismatchPct": 9.88,
+  "mismatchPct": 11.3,
   "comparedHeight": 7716,
   "refHeight": 7716,
-  "recHeight": 7756
+  "recHeight": 7812
  },
  "docH": {
   "ref": 7716,
-  "rec": 7756,
-  "deltaPct": 0.5
+  "rec": 7812,
+  "deltaPct": 1.2
  },
  "sections": [
   {
@@ -41,9 +41,9 @@
     2
    ],
    "refH": 941,
-   "recH": 884,
-   "deltaPct": -6.1,
-   "pass": false
+   "recH": 940,
+   "deltaPct": -0.1,
+   "pass": true
   },
   {
    "id": "affiliate-platform.faq",

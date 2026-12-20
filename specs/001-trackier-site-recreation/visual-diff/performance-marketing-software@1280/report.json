@@ -1,18 +1,18 @@
 {
  "page": "performance-marketing-software",
  "width": 1280,
- "generatedAt": "2026-12-20T14:31:20.440Z",
- "mismatchPct": 12.66,
+ "generatedAt": "2026-12-20T15:32:06.621Z",
+ "mismatchPct": 12.72,
  "pixels": {
-  "mismatchPct": 12.66,
-  "comparedHeight": 5908,
+  "mismatchPct": 12.72,
+  "comparedHeight": 5837,
   "refHeight": 5972,
-  "recHeight": 5908
+  "recHeight": 5837
  },
  "docH": {
   "ref": 5972,
-  "rec": 5908,
-  "deltaPct": -1.1
+  "rec": 5837,
+  "deltaPct": -2.3
  },
  "sections": [
   {
@@ -81,9 +81,9 @@
     6
    ],
    "refH": 1006,
-   "recH": 1077,
-   "deltaPct": 7.1,
-   "pass": false
+   "recH": 1006,
+   "deltaPct": 0,
+   "pass": true
   },
   {
    "id": "performance.cta",

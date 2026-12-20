@@ -2,7 +2,7 @@
  "page": "request-demo",
  "route": "/request-demo/",
  "width": 1280,
- "capturedAt": "2026-12-20T14:33:02.977Z",
+ "capturedAt": "2026-12-20T15:34:15.222Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/request-demo/",
@@ -53,7 +53,7 @@
     "tag": "h2",
     "size": "36px",
     "weight": "700",
-    "lh": "36px",
+    "lh": "30px",
     "color": "rgb(4, 8, 40)",
     "y": 1371
    },
@@ -64,7 +64,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Vijay Tiwari",
@@ -73,7 +73,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Rohit Arora",
@@ -82,7 +82,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Sahil Singhani",
@@ -91,7 +91,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Pradeep Sadu",
@@ -100,7 +100,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Surendra Tiwari",
@@ -109,7 +109,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Yana Ivanova",
@@ -118,7 +118,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Siddharth Sehra",
@@ -127,7 +127,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Ajay Choudhary",
@@ -136,7 +136,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Himanshi Arora",
@@ -145,7 +145,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Ankit Agnihotri",
@@ -154,7 +154,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Ashok Nain",
@@ -163,7 +163,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Anurag Srivastava",
@@ -172,7 +172,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Sravya Rasamsetty",
@@ -181,7 +181,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Rohit Jain",
@@ -190,7 +190,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Mohd Shafer Khan",
@@ -199,7 +199,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 1493
+    "y": 1487
    },
    {
     "text": "Platform",
@@ -291,7 +291,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Business Head -JioCoupons",
@@ -300,7 +300,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "VP - Mobile, Xapads Media",
@@ -309,7 +309,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "VP-Affiliate Marketing, GrabOn",
@@ -318,7 +318,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Head of Growth, Wakefit",
@@ -327,7 +327,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Founder & CEO, Refpay Media",
@@ -336,7 +336,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Affiliate Marketing Lead, Exness",
@@ -345,7 +345,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Founder & CEO, Performance Launchpad",
@@ -354,7 +354,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Founder & CEO, Nomadz Digital & Innovation",
@@ -363,7 +363,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "BD & Operations Manager, Affilsoft Pvt. Ltd.",
@@ -372,7 +372,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Sr. Delivery Executive, Optiminastic",
@@ -381,7 +381,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Founder & CEO, ADZ Junction Media",
@@ -390,7 +390,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Chief Business Officer, Affnads",
@@ -399,7 +399,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Manager - Delivery Operations, Profuse Services",
@@ -408,7 +408,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Co-Founder & Director, AdzCircle Media",
@@ -417,7 +417,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    },
    {
     "text": "Founder, Neticor Media",
@@ -426,7 +426,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 1514
+    "y": 1508
    }
   ]
  },

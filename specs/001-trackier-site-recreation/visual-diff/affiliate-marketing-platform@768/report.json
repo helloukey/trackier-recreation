@@ -1,18 +1,18 @@
 {
  "page": "affiliate-marketing-platform",
  "width": 768,
- "generatedAt": "2026-12-20T14:45:47.101Z",
- "mismatchPct": 14.33,
+ "generatedAt": "2026-12-20T15:32:55.513Z",
+ "mismatchPct": 12.58,
  "pixels": {
-  "mismatchPct": 14.33,
-  "comparedHeight": 12042,
+  "mismatchPct": 12.58,
+  "comparedHeight": 12134,
   "refHeight": 12312,
-  "recHeight": 12042
+  "recHeight": 12134
  },
  "docH": {
   "ref": 12312,
-  "rec": 12042,
-  "deltaPct": -2.2
+  "rec": 12134,
+  "deltaPct": -1.4
  },
  "sections": [
   {
@@ -21,9 +21,9 @@
     0
    ],
    "refH": 1076,
-   "recH": 983,
-   "deltaPct": -8.6,
-   "pass": false
+   "recH": 1075,
+   "deltaPct": -0.1,
+   "pass": true
   },
   {
    "id": "affiliate-platform.intro+affiliate-platform.use-cases+affiliate-platform.key-features",

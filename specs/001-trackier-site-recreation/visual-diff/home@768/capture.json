@@ -2,59 +2,59 @@
  "page": "home",
  "route": "/",
  "width": 768,
- "capturedAt": "2026-12-20T14:33:18.149Z",
+ "capturedAt": "2026-12-20T15:35:47.296Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/",
   "vw": 768,
-  "docH": 6614,
+  "docH": 6672,
   "scrollWidth": 768,
   "sections": [
    {
     "id": "home.hero",
     "y": 64,
-    "h": 1001,
+    "h": 1059,
     "visible": true
    },
    {
     "id": "home.logos",
-    "y": 1065,
+    "y": 1123,
     "h": 180,
     "visible": true
    },
    {
     "id": "home.industries",
-    "y": 1245,
+    "y": 1303,
     "h": 1355,
     "visible": true
    },
    {
     "id": "home.features",
-    "y": 2600,
+    "y": 2658,
     "h": 812,
     "visible": true
    },
    {
     "id": "home.ai",
-    "y": 3412,
+    "y": 3470,
     "h": 390,
     "visible": true
    },
    {
     "id": "home.accolades",
-    "y": 3802,
+    "y": 3860,
     "h": 656,
     "visible": true
    },
    {
     "id": "home.cta",
-    "y": 4478,
+    "y": 4536,
     "h": 469,
     "visible": true
    },
    {
     "id": "home.faq",
-    "y": 4967,
+    "y": 5025,
     "h": 692,
     "visible": true
    }
@@ -76,7 +76,7 @@
     "weight": "700",
     "lh": "36px",
     "color": "rgb(59, 57, 88)",
-    "y": 1285
+    "y": 1343
    },
    {
     "text": "E-Commerce",
@@ -85,7 +85,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(27, 117, 91)",
-    "y": 1483
+    "y": 1541
    },
    {
     "text": "Fintech",
@@ -94,7 +94,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(27, 117, 91)",
-    "y": 1483
+    "y": 1541
    },
    {
     "text": "Banking",
@@ -103,7 +103,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(27, 117, 91)",
-    "y": 1848
+    "y": 1906
    },
    {
     "text": "Travel",
@@ -112,7 +112,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(27, 117, 91)",
-    "y": 1848
+    "y": 1906
    },
    {
     "text": "Media & Network",
@@ -121,7 +121,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(27, 117, 91)",
-    "y": 2213
+    "y": 2271
    },
    {
     "text": "SaaS",
@@ -130,7 +130,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(27, 117, 91)",
-    "y": 2213
+    "y": 2271
    },
    {
     "text": "Elevate Partnerships, Amplify Performance",
@@ -139,7 +139,7 @@
     "weight": "700",
     "lh": "36px",
     "color": "rgb(59, 57, 88)",
-    "y": 2650
+    "y": 2708
    },
    {
     "text": "Campaign Management",
@@ -148,7 +148,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 2718
+    "y": 2776
    },
    {
     "text": "Campaign Wizards",
@@ -157,7 +157,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 2892
+    "y": 2950
    },
    {
     "text": "Allowed Traffic Channels",
@@ -166,7 +166,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 2946
+    "y": 3004
    },
    {
     "text": "Bulk Targeting",
@@ -175,7 +175,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3000
+    "y": 3058
    },
    {
     "text": "Marketing Analytics",
@@ -184,7 +184,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 3078
+    "y": 3136
    },
    {
     "text": "Real-Time Tracking:",
@@ -193,7 +193,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3276
+    "y": 3334
    },
    {
     "text": "Flexible Reporting:",
@@ -202,7 +202,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3354
+    "y": 3412
    },
    {
     "text": "QR & Coupon Code Tracking:",
@@ -211,7 +211,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3432
+    "y": 3490
    },
    {
     "text": "Automated Payout",
@@ -220,7 +220,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 3152
+    "y": 3210
    },
    {
     "text": "Cost ETL:",
@@ -229,7 +229,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3326
+    "y": 3384
    },
    {
     "text": "Scaling Payouts:",
@@ -238,7 +238,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3380
+    "y": 3438
    },
    {
     "text": "Delegated Payment Processing:",
@@ -247,7 +247,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3434
+    "y": 3492
    },
    {
     "text": "Easy Automation",
@@ -256,7 +256,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 3226
+    "y": 3284
    },
    {
     "text": "Automated Workflows:",
@@ -265,7 +265,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3400
+    "y": 3458
    },
    {
     "text": "Smart Links & Deep Links:",
@@ -274,7 +274,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3454
+    "y": 3512
    },
    {
     "text": "Offer Checker & Link Test Tools:",
@@ -283,7 +283,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3508
+    "y": 3566
    },
    {
     "text": "Fraud Detection",
@@ -292,7 +292,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 3300
+    "y": 3358
    },
    {
     "text": "Protect Your Budget:",
@@ -301,7 +301,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3474
+    "y": 3532
    },
    {
     "text": "Validate Your Traffic:",
@@ -310,7 +310,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3528
+    "y": 3586
    },
    {
     "text": "Industry Leading Protection:",
@@ -319,7 +319,7 @@
     "weight": "600",
     "lh": "18px",
     "color": "rgb(5, 10, 44)",
-    "y": 3582
+    "y": 3640
    },
    {
     "text": "Now Inside Your AI Assistant",
@@ -328,7 +328,7 @@
     "weight": "400",
     "lh": "42px",
     "color": "rgb(5, 10, 44)",
-    "y": 3538
+    "y": 3596
    },
    {
     "text": "Accolades & Appreciations",
@@ -337,7 +337,7 @@
     "weight": "700",
     "lh": "60px",
     "color": "rgb(255, 255, 255)",
-    "y": 3862
+    "y": 3920
    },
    {
     "text": "Curious to See How Trackier Performs?",
@@ -346,7 +346,7 @@
     "weight": "400",
     "lh": "42px",
     "color": "rgb(5, 10, 44)",
-    "y": 4566
+    "y": 4624
    },
    {
     "text": "Frequently Asked, Clearly Answered",
@@ -355,7 +355,7 @@
     "weight": "700",
     "lh": "36px",
     "color": "rgb(59, 57, 88)",
-    "y": 5017
+    "y": 5075
    },
    {
     "text": "What is a performance marketing platform?",
@@ -364,7 +364,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 5093
+    "y": 5151
    },
    {
     "text": "What are some examples of performance marketing?",
@@ -373,7 +373,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 5353
+    "y": 5411
    },
    {
     "text": "How does Trackier help improve campaign performance?",
@@ -382,7 +382,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 5421
+    "y": 5479
    },
    {
     "text": "How does Trackier help manage affiliate marketing programs?",
@@ -391,7 +391,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 5489
+    "y": 5547
    },
    {
     "text": "Can Trackier help with cross-device tracking?",
@@ -400,7 +400,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 5557
+    "y": 5615
    },
    {
     "text": "Platform",
@@ -409,7 +409,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5760
+    "y": 5818
    },
    {
     "text": "Solutions",
@@ -418,7 +418,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5760
+    "y": 5818
    },
    {
     "text": "Why Trackier",
@@ -427,7 +427,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 5760
+    "y": 5818
    },
    {
     "text": "Resources",
@@ -436,7 +436,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 6087
+    "y": 6145
    },
    {
     "text": "Quick Links",
@@ -445,7 +445,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 6087
+    "y": 6145
    }
   ],
   "paras": [
@@ -474,7 +474,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 1523
+    "y": 1581
    },
    {
     "text": "Secure your affiliate marketing campaigns from frauds - Iden",
@@ -483,7 +483,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 1523
+    "y": 1581
    },
    {
     "text": "With real-time reporting, customize your dashboards as per p",
@@ -492,7 +492,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 1888
+    "y": 1946
    },
    {
     "text": "Increase bookings with easy campaign creation, prevent fraud",
@@ -501,7 +501,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 1888
+    "y": 1946
    },
    {
     "text": "Create and manage campaigns, and onboard affiliates, partner",
@@ -510,7 +510,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 2253
+    "y": 2311
    },
    {
     "text": "Streamline subscription acquisition with efficient campaign ",
@@ -519,7 +519,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 2253
+    "y": 2311
    },
    {
     "text": "Campaign management allows users to effortlessly manage, ana",
@@ -528,7 +528,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 2780
+    "y": 2838
    },
    {
     "text": "Streamline campaign setup with easy-to-use wizards and pre-b",
@@ -537,7 +537,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 2910
+    "y": 2968
    },
    {
     "text": "Control traffic sources, ensuring targeted reach at minimal ",
@@ -546,7 +546,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 2964
+    "y": 3022
    },
    {
     "text": "Apply changes to multiple campaigns simultaneously, saving t",
@@ -555,7 +555,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3018
+    "y": 3076
    },
    {
     "text": "Get a hold on real-time insights with a partner marketing so",
@@ -564,7 +564,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3140
+    "y": 3198
    },
    {
     "text": "Create tailored dashboards as per key parameters such as cus",
@@ -573,7 +573,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3294
+    "y": 3352
    },
    {
     "text": "Customizable reports such as cohort analysis, global goal tr",
@@ -582,7 +582,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3372
+    "y": 3430
    },
    {
     "text": "Generate unique coupons and smart link powered QR codes for ",
@@ -591,7 +591,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3450
+    "y": 3508
    },
    {
     "text": "Streamline your payout process with Trackier’s automated inv",
@@ -600,7 +600,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3214
+    "y": 3272
    },
    {
     "text": "Identify the touchpoints that drain maximum resources and tw",
@@ -609,7 +609,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3344
+    "y": 3402
    },
    {
     "text": "Incentivize publisher campaigns with a customized payout mod",
@@ -618,7 +618,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3398
+    "y": 3456
    },
    {
     "text": "Ensure compliance with tax regulations, mitigate delays and ",
@@ -627,7 +627,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3452
+    "y": 3510
    },
    {
     "text": "Streamline your marketing operations with seamless integrati",
@@ -636,7 +636,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3288
+    "y": 3346
    },
    {
     "text": "Create complex workflows for targeted automation and schedul",
@@ -645,7 +645,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3418
+    "y": 3476
    },
    {
     "text": "Create dynamic links that personalize the user experience an",
@@ -654,7 +654,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3472
+    "y": 3530
    },
    {
     "text": "Ensure campaigns are running smoothly with tools that valida",
@@ -663,7 +663,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3526
+    "y": 3584
    },
    {
     "text": "Gain end-to-end protection across the entire marketing funne",
@@ -672,7 +672,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3362
+    "y": 3420
    },
    {
     "text": "Detect and filter out invalid clicks, bot traffic, and fraud",
@@ -681,7 +681,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3492
+    "y": 3550
    },
    {
     "text": "Set up multiple fraud rules customized for each campaign and",
@@ -690,7 +690,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3546
+    "y": 3604
    },
    {
     "text": "State-of-the-art fraud detection technology trusted by top b",
@@ -699,7 +699,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3600
+    "y": 3658
    },
    {
     "text": "Connect Claude, ChatGPT or Gemini to your panel and get camp",
@@ -708,7 +708,7 @@
     "weight": "500",
     "lh": "24px",
     "color": "rgb(0, 0, 0)",
-    "y": 3600
+    "y": 3658
    },
    {
     "text": "4.7/5",
@@ -717,7 +717,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(255, 255, 255)",
-    "y": 4023
+    "y": 4081
    },
    {
     "text": "G2",
@@ -726,7 +726,7 @@
     "weight": "500",
     "lh": "20px",
     "color": "rgb(255, 255, 255)",
-    "y": 4047
+    "y": 4105
    },
    {
     "text": "4.3/5",
@@ -735,7 +735,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(255, 255, 255)",
-    "y": 4023
+    "y": 4081
    },
    {
     "text": "Capterra",
@@ -744,7 +744,7 @@
     "weight": "500",
     "lh": "20px",
     "color": "rgb(255, 255, 255)",
-    "y": 4047
+    "y": 4105
    },
    {
     "text": "8/10",
@@ -753,7 +753,7 @@
     "weight": "700",
     "lh": "24px",
     "color": "rgb(255, 255, 255)",
-    "y": 4023
+    "y": 4081
    },
    {
     "text": "Trustradius",
@@ -762,7 +762,7 @@
     "weight": "500",
     "lh": "20px",
     "color": "rgb(255, 255, 255)",
-    "y": 4047
+    "y": 4105
    },
    {
     "text": "Compared to traditional advertising, performance marketing f",
@@ -771,7 +771,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 5145
+    "y": 5203
    },
    {
     "text": "Performance marketing is where users pay based on the perfor",
@@ -780,7 +780,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 5405
+    "y": 5463
    },
    {
     "text": "Trackier offers a sophisticated attribution model to provide",
@@ -789,7 +789,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 5473
+    "y": 5531
    },
    {
     "text": "Trackier’s affiliate tracking software helps you monitor par",
@@ -798,7 +798,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 5614
+    "y": 5672
    },
    {
     "text": "Trackier offers better and advanced affiliate management sol",
@@ -807,7 +807,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 5541
+    "y": 5599
    }
   ]
  },
@@ -818,12 +818,12 @@
    "h": 64
   },
   "footer": {
-   "y": 5659,
+   "y": 5717,
    "h": 955
   },
   "notice": {
-   "top": 6578,
-   "bottom": 6604
+   "top": 6636,
+   "bottom": 6662
   }
  },
  "hover": [],

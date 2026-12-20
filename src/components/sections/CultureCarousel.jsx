@@ -8,7 +8,7 @@ export default function CultureCarousel({ slides, label }) {
     <Carousel label={label} autoplayMs={3000} speedMs={500} perView={{ base: 1, md: 2, lg: 1 }} className="rounded-tag bg-about-tint px-5 py-[78px] md:px-[50px] md:py-[50px]">
       <Carousel.Viewport>
         {slides.map((s, i) => (
-          <Carousel.Slide key={s.title} index={i} total={slides.length}>
+          <Carousel.Slide key={s.title} index={i} total={slides.length} className="md:pr-[50px] lg:pr-0">
             <h3 className="text-[22px] leading-7 font-medium text-heading-ink md:text-[26px] md:leading-8">{s.title}</h3>
             <p className="mt-6 text-[18px] leading-[30px] font-normal text-heading-ink md:text-[28px] md:leading-[42px]">{s.body}</p>
           </Carousel.Slide>

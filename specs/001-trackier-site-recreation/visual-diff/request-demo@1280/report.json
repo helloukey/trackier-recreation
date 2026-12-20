@@ -1,10 +1,10 @@
 {
  "page": "request-demo",
  "width": 1280,
- "generatedAt": "2026-12-20T14:33:03.317Z",
- "mismatchPct": 5.54,
+ "generatedAt": "2026-12-20T15:34:15.574Z",
+ "mismatchPct": 6.7,
  "pixels": {
-  "mismatchPct": 5.54,
+  "mismatchPct": 6.7,
   "comparedHeight": 2308,
   "refHeight": 2308,
   "recHeight": 2334
@@ -109,7 +109,7 @@
     "rec": {
      "size": "36px",
      "weight": "700",
-     "lh": "36px"
+     "lh": "30px"
     }
    },
    {
@@ -548,7 +548,7 @@
  },
  "type": {
   "compared": 32,
-  "pass": true,
+  "pass": false,
   "items": [
    {
     "text": "Embrace new opportunities and scale easily with the Best Per",
@@ -563,7 +563,13 @@
    {
     "text": "What Our Clients Have to Say",
     "tag": "h2",
-    "pass": true
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "36px",
+      "rec": "30px"
+     }
+    }
    },
    {
     "text": "Sravya Rasamsetty",
@@ -730,5 +736,5 @@
  },
  "vhSections": [],
  "errors": [],
- "pass": true
+ "pass": false
 }

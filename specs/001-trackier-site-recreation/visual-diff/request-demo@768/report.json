@@ -1,18 +1,18 @@
 {
  "page": "request-demo",
  "width": 768,
- "generatedAt": "2026-12-20T14:32:59.397Z",
- "mismatchPct": 6.22,
+ "generatedAt": "2026-12-20T15:34:11.585Z",
+ "mismatchPct": 5.89,
  "pixels": {
-  "mismatchPct": 6.22,
-  "comparedHeight": 3703,
+  "mismatchPct": 5.89,
+  "comparedHeight": 3681,
   "refHeight": 3703,
-  "recHeight": 3989
+  "recHeight": 3681
  },
  "docH": {
   "ref": 3703,
-  "rec": 3989,
-  "deltaPct": 7.7
+  "rec": 3681,
+  "deltaPct": -0.6
  },
  "sections": [
   {
@@ -21,9 +21,9 @@
     0
    ],
    "refH": 2046,
-   "recH": 2224,
-   "deltaPct": 8.7,
-   "pass": false
+   "recH": 1998,
+   "deltaPct": -2.3,
+   "pass": true
   },
   {
    "id": "request-demo.logos",
@@ -31,9 +31,9 @@
     1
    ],
    "refH": 220,
-   "recH": 200,
-   "deltaPct": -9.1,
-   "pass": false
+   "recH": 220,
+   "deltaPct": 0,
+   "pass": true
   },
   {
    "id": "request-demo.testimonials",
@@ -41,9 +41,9 @@
     2
    ],
    "refH": 445,
-   "recH": 546,
-   "deltaPct": 22.7,
-   "pass": false
+   "recH": 444,
+   "deltaPct": -0.2,
+   "pass": true
   }
  ],
  "order": {
@@ -109,7 +109,7 @@
     "rec": {
      "size": "36px",
      "weight": "700",
-     "lh": "36px"
+     "lh": "30px"
     }
    },
    {
@@ -484,7 +484,7 @@
  },
  "type": {
   "compared": 28,
-  "pass": true,
+  "pass": false,
   "items": [
    {
     "text": "Embrace new opportunities and scale easily with the Best Per",
@@ -499,7 +499,13 @@
    {
     "text": "What Our Clients Have to Say",
     "tag": "h2",
-    "pass": true
+    "pass": false,
+    "diffs": {
+     "lh": {
+      "ref": "36px",
+      "rec": "30px"
+     }
+    }
    },
    {
     "text": "Mohd Shafer Khan",

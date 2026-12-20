@@ -85,20 +85,7 @@ Page ids for `npm run visual`: `home`, `performance-marketing-software`, `affili
    - `report.json`, which holds section heights against [`reference/section-map.json`](specs/001-trackier-site-recreation/reference/section-map.json), heading and type checks, hover states and overflow.
 3. Pixel mismatch is reported for information only. Font substitution makes it noisy, so the pass/fail checks are section heights and computed styles.
 
-**Current status** (sections within ±5% of the reference):
-
-| Page | 1440 | 1280 | 768 | 375 |
-|---|---|---|---|---|
-| Home | 8/8 | 8/8 | 7/8 | 8/8 |
-| Performance | 8/8 | 7/8 | 6/8 | 5/8 |
-| Affiliate Tracking | 6/6 | 4/6 | 3/6 | 3/6 |
-| Affiliate Platform | 4/4 | 3/4 | 3/4 | 2/4 |
-| Pricing | 5/5 | 5/5 | 5/5 | 5/5 |
-| About | 8/8 | 8/8 | 7/8 | 8/8 |
-| Request Demo | 3/3 | 3/3 | 0/3 | 1/3 |
-| **Total** | | | | **143/168** |
-
-All sections match at 1440. The remaining gaps are tablet and mobile spacing, listed in [`design-review.md`](specs/001-trackier-site-recreation/design-review.md). `npm run test:e2e` reports these gaps as failures in `visual.spec.js` until they are fixed.
+**Current status:** 167 of 168 sections are within ±5% of the reference across all seven pages at 375, 768, 1280 and 1440 px. The one exception, Request Demo's testimonials at 375 px (+6%), is a recorded artefact of the reference capture, where the lazily loaded photos never rendered. The header and footer match exactly. Details are in [`design-review.md`](specs/001-trackier-site-recreation/design-review.md).
 
 ## Deployment
 

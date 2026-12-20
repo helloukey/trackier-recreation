@@ -2,47 +2,47 @@
  "page": "affiliate-tracking-software",
  "route": "/affiliate-tracking-software/",
  "width": 768,
- "capturedAt": "2026-12-20T14:45:12.953Z",
+ "capturedAt": "2026-12-20T15:32:26.758Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/affiliate-tracking-software/",
   "vw": 768,
-  "docH": 8735,
+  "docH": 8480,
   "scrollWidth": 768,
   "sections": [
    {
     "id": "affiliate-tracking.hero",
     "y": 64,
-    "h": 995,
+    "h": 1087,
     "visible": true
    },
    {
     "id": "affiliate-tracking.tracking",
-    "y": 1059,
-    "h": 3607,
+    "y": 1151,
+    "h": 3532,
     "visible": true
    },
    {
     "id": "affiliate-tracking.partners",
-    "y": 4666,
-    "h": 1128,
+    "y": 4683,
+    "h": 910,
     "visible": true
    },
    {
     "id": "affiliate-tracking.customers",
-    "y": 5793,
-    "h": 591,
+    "y": 5593,
+    "h": 536,
     "visible": true
    },
    {
     "id": "affiliate-tracking.cta",
-    "y": 6384,
+    "y": 6129,
     "h": 648,
     "visible": true
    },
    {
     "id": "affiliate-tracking.faq",
-    "y": 7032,
+    "y": 6777,
     "h": 748,
     "visible": true
    }
@@ -55,16 +55,16 @@
     "weight": "700",
     "lh": "68.2px",
     "color": "rgb(59, 57, 88)",
-    "y": 160
+    "y": 206
    },
    {
     "text": "Your Affiliate Tracking Tool for Smarter, Click-Level Attrib",
     "tag": "h2",
-    "size": "34px",
+    "size": "22px",
     "weight": "600",
-    "lh": "40.8px",
+    "lh": "28px",
     "color": "rgb(5, 10, 44)",
-    "y": 1109
+    "y": 1201
    },
    {
     "text": "Flexible Affiliate Link Software & Tracking Methods to Match",
@@ -73,7 +73,7 @@
     "weight": "600",
     "lh": "33px",
     "color": "rgb(0, 0, 0)",
-    "y": 1738
+    "y": 1755
    },
    {
     "text": "Cross-Device Tracking in Your Affiliate Marketing Software",
@@ -82,7 +82,7 @@
     "weight": "600",
     "lh": "33px",
     "color": "rgb(0, 0, 0)",
-    "y": 2410
+    "y": 2428
    },
    {
     "text": "Go Beyond Cookie-Based Affiliate Tracking",
@@ -91,7 +91,7 @@
     "weight": "600",
     "lh": "33px",
     "color": "rgb(0, 0, 0)",
-    "y": 3083
+    "y": 3100
    },
    {
     "text": "Seamless Deep Linking from Web to App",
@@ -100,7 +100,7 @@
     "weight": "600",
     "lh": "33px",
     "color": "rgb(0, 0, 0)",
-    "y": 3723
+    "y": 3740
    },
    {
     "text": "Built-In Privacy Compliance and Secure Data Handling",
@@ -109,25 +109,25 @@
     "weight": "600",
     "lh": "33px",
     "color": "rgb(0, 0, 0)",
-    "y": 4337
+    "y": 4354
    },
    {
     "text": "Smarter Partner Management for Scalable Growth",
     "tag": "h2",
-    "size": "34px",
+    "size": "22px",
     "weight": "600",
-    "lh": "40.8px",
+    "lh": "28px",
     "color": "rgb(5, 10, 44)",
-    "y": 4706
+    "y": 4723
    },
    {
     "text": "Performance Marketing Software",
     "tag": "h3",
-    "size": "46px",
+    "size": "40px",
     "weight": "700",
-    "lh": "55px",
+    "lh": "44px",
     "color": "rgb(255, 255, 255)",
-    "y": 5223
+    "y": 5113
    },
    {
     "text": "Fast growing companies using Trackier",
@@ -136,7 +136,7 @@
     "weight": "700",
     "lh": "55px",
     "color": "rgb(5, 10, 44)",
-    "y": 5843
+    "y": 5643
    },
    {
     "text": "TRUSTED BY 1500+ HAPPY CUSTOMERS ACROSS 20+ COUNTRIES",
@@ -145,7 +145,7 @@
     "weight": "700",
     "lh": "26.4px",
     "color": "rgb(5, 10, 44)",
-    "y": 5973
+    "y": 5773
    },
    {
     "text": "Combine your mobile and web attribution in one Dashboard.",
@@ -154,7 +154,7 @@
     "weight": "700",
     "lh": "38.4px",
     "color": "rgb(4, 35, 61)",
-    "y": 6781
+    "y": 6527
    },
    {
     "text": "Frequently Asked Questions",
@@ -163,7 +163,7 @@
     "weight": "700",
     "lh": "36px",
     "color": "rgb(59, 57, 88)",
-    "y": 7032
+    "y": 6777
    },
    {
     "text": "Is free affiliate tracking software a good option for beginn",
@@ -172,7 +172,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7108
+    "y": 6853
    },
    {
     "text": "How does affiliate tracking software prevent fraud?",
@@ -181,7 +181,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7343
+    "y": 7088
    },
    {
     "text": "What is deep linking in affiliate marketing?",
@@ -190,7 +190,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7411
+    "y": 7156
    },
    {
     "text": "Can affiliate tracking software track users across multiple ",
@@ -199,7 +199,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7479
+    "y": 7224
    },
    {
     "text": "What features should you look for in affiliate tracking soft",
@@ -208,7 +208,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7547
+    "y": 7292
    },
    {
     "text": "How is free affiliate marketing tracking software different ",
@@ -217,7 +217,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7615
+    "y": 7360
    },
    {
     "text": "Platform",
@@ -226,7 +226,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7881
+    "y": 7626
    },
    {
     "text": "Solutions",
@@ -235,7 +235,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7881
+    "y": 7626
    },
    {
     "text": "Why Trackier",
@@ -244,7 +244,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7881
+    "y": 7626
    },
    {
     "text": "Resources",
@@ -253,7 +253,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 8208
+    "y": 7953
    },
    {
     "text": "Quick Links",
@@ -262,7 +262,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 8208
+    "y": 7953
    }
   ],
   "paras": [
@@ -273,7 +273,7 @@
     "weight": "500",
     "lh": "18px",
     "color": "rgb(0, 0, 0)",
-    "y": 104
+    "y": 150
    },
    {
     "text": "Use affiliate tracking software and conversion tracking to m",
@@ -282,16 +282,16 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(4, 8, 40)",
-    "y": 385
+    "y": 431
    },
    {
     "text": "Stay ahead with a tracking platform that continuously update",
     "tag": "p",
-    "size": "20px",
+    "size": "17px",
     "weight": "500",
-    "lh": "34px",
+    "lh": "29px",
     "color": "rgb(99, 99, 99)",
-    "y": 1210
+    "y": 1277
    },
    {
     "text": "Trackier’s affiliate tracking software supports multiple cli",
@@ -300,7 +300,7 @@
     "weight": "500",
     "lh": "25.5px",
     "color": "oklab(0 0 0 / 0.65)",
-    "y": 1824
+    "y": 1841
    },
    {
     "text": "Understand the complete user journey across desktops, tablet",
@@ -309,7 +309,7 @@
     "weight": "500",
     "lh": "25.5px",
     "color": "oklab(0 0 0 / 0.65)",
-    "y": 2496
+    "y": 2514
    },
    {
     "text": "With rising restrictions on third-party cookies and frequent",
@@ -318,7 +318,7 @@
     "weight": "500",
     "lh": "25.5px",
     "color": "oklab(0 0 0 / 0.65)",
-    "y": 3136
+    "y": 3153
    },
    {
     "text": "Boost user engagement and conversion rates with Trackier’s i",
@@ -327,7 +327,7 @@
     "weight": "500",
     "lh": "25.5px",
     "color": "oklab(0 0 0 / 0.65)",
-    "y": 3776
+    "y": 3793
    },
    {
     "text": "We prioritize user data protection while helping advertisers",
@@ -336,25 +336,25 @@
     "weight": "500",
     "lh": "25.5px",
     "color": "oklab(0 0 0 / 0.65)",
-    "y": 4423
+    "y": 4440
    },
    {
     "text": "Whether you’re managing web or mobile campaigns, Trackier’s ",
     "tag": "p",
-    "size": "20px",
+    "size": "17px",
     "weight": "500",
-    "lh": "34px",
+    "lh": "29px",
     "color": "rgb(99, 99, 99)",
-    "y": 4807
+    "y": 4771
    },
    {
     "text": "Our platform empowers performance marketers to streamline pa",
     "tag": "p",
-    "size": "20px",
+    "size": "17px",
     "weight": "500",
-    "lh": "34px",
+    "lh": "29px",
     "color": "rgb(99, 99, 99)",
-    "y": 4929
+    "y": 4878
    },
    {
     "text": "Track, measure, and optimize affiliate program performance, ",
@@ -363,7 +363,7 @@
     "weight": "500",
     "lh": "32px",
     "color": "rgb(255, 255, 255)",
-    "y": 5349
+    "y": 5173
    },
    {
     "text": "Tons of insightful data from mobile and web attribution. One",
@@ -372,7 +372,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 6874
+    "y": 6619
    },
    {
     "text": "For beginners exploring partner marketing, free affiliate tr",
@@ -381,7 +381,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7160
+    "y": 6905
    },
    {
     "text": "Affiliate tracking platforms include fraud detection tools t",
@@ -390,7 +390,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7395
+    "y": 7140
    },
    {
     "text": "Deep linking allows affiliates to direct users to a specific",
@@ -399,7 +399,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7463
+    "y": 7208
    },
    {
     "text": "Yes. Modern affiliate tracking platforms support cross-devic",
@@ -408,7 +408,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7531
+    "y": 7276
    },
    {
     "text": "Key features include click tracking, conversion attribution,",
@@ -417,7 +417,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7599
+    "y": 7344
    },
    {
     "text": "Free affiliate marketing tracking software typically offers ",
@@ -426,7 +426,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7687
+    "y": 7432
    }
   ]
  },
@@ -437,12 +437,12 @@
    "h": 64
   },
   "footer": {
-   "y": 7780,
+   "y": 7525,
    "h": 955
   },
   "notice": {
-   "top": 8699,
-   "bottom": 8725
+   "top": 8444,
+   "bottom": 8470
   }
  },
  "hover": [],

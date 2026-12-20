@@ -2,12 +2,12 @@
  "page": "about-us",
  "route": "/about-us/",
  "width": 768,
- "capturedAt": "2026-12-20T14:32:34.556Z",
+ "capturedAt": "2026-12-20T15:33:46.755Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/about-us/",
   "vw": 768,
-  "docH": 8969,
+  "docH": 9095,
   "scrollWidth": 768,
   "sections": [
    {
@@ -31,30 +31,30 @@
    {
     "id": "about.culture",
     "y": 2610,
-    "h": 1026,
+    "h": 1152,
     "visible": true
    },
    {
     "id": "about.innovation",
-    "y": 3636,
+    "y": 3762,
     "h": 573,
     "visible": true
    },
    {
     "id": "about.timeline",
-    "y": 4209,
+    "y": 4335,
     "h": 2596,
     "visible": true
    },
    {
     "id": "about.why",
-    "y": 6805,
+    "y": 6931,
     "h": 672,
     "visible": true
    },
    {
     "id": "about.join",
-    "y": 7497,
+    "y": 7623,
     "h": 497,
     "visible": true
    }
@@ -175,7 +175,7 @@
     "weight": "600",
     "lh": "34px",
     "color": "rgb(59, 57, 88)",
-    "y": 3646
+    "y": 3772
    },
    {
     "text": "Our Journey: Key Milestones",
@@ -184,7 +184,7 @@
     "weight": "600",
     "lh": "34px",
     "color": "rgb(59, 57, 88)",
-    "y": 4259
+    "y": 4385
    },
    {
     "text": "2016: The Vision – Trackier is Born",
@@ -193,7 +193,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 4449
+    "y": 4575
    },
    {
     "text": "2017: The Beginning – Our First Customer",
@@ -202,7 +202,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 4714
+    "y": 4840
    },
    {
     "text": "2018: Taking the Stage – Entering Global Markets",
@@ -211,7 +211,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 4979
+    "y": 5105
    },
    {
     "text": "2019: The $1M ARR Breakthrough",
@@ -220,7 +220,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 5244
+    "y": 5370
    },
    {
     "text": "2020-21: Strengthening Our Core – Product Innovation",
@@ -229,7 +229,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 5509
+    "y": 5635
    },
    {
     "text": "2022: Going Global – Expanding to the US & Singapore",
@@ -238,7 +238,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 5774
+    "y": 5900
    },
    {
     "text": "2023: Building for the Future – Dubai Expansion & Apptrove L",
@@ -247,7 +247,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 6039
+    "y": 6165
    },
    {
     "text": "2024: Innovation & Growth – Launching Affnook & Scaling to $",
@@ -256,7 +256,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 6328
+    "y": 6454
    },
    {
     "text": "2025: Aiming Higher – The Road to $9M ARR",
@@ -265,7 +265,7 @@
     "weight": "600",
     "lh": "24px",
     "color": "rgb(4, 8, 40)",
-    "y": 6617
+    "y": 6743
    },
    {
     "text": "Why Choose Trackier?",
@@ -274,7 +274,7 @@
     "weight": "600",
     "lh": "34px",
     "color": "rgb(59, 57, 88)",
-    "y": 6855
+    "y": 6981
    },
    {
     "text": "Join Us",
@@ -283,7 +283,7 @@
     "weight": "700",
     "lh": "42px",
     "color": "rgb(59, 57, 88)",
-    "y": 7537
+    "y": 7663
    },
    {
     "text": "Platform",
@@ -292,7 +292,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 8115
+    "y": 8241
    },
    {
     "text": "Solutions",
@@ -301,7 +301,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 8115
+    "y": 8241
    },
    {
     "text": "Why Trackier",
@@ -310,7 +310,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 8115
+    "y": 8241
    },
    {
     "text": "Resources",
@@ -319,7 +319,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 8442
+    "y": 8568
    },
    {
     "text": "Quick Links",
@@ -328,7 +328,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 8442
+    "y": 8568
    }
   ],
   "paras": [
@@ -537,7 +537,7 @@
     "weight": "400",
     "lh": "36px",
     "color": "rgb(59, 57, 88)",
-    "y": 3700
+    "y": 3826
    },
    {
     "text": "We invest in research and development to refine our technolo",
@@ -546,7 +546,7 @@
     "weight": "400",
     "lh": "36px",
     "color": "rgb(59, 57, 88)",
-    "y": 3828
+    "y": 3954
    },
    {
     "text": "From our first customer to becoming a global marketing techn",
@@ -555,7 +555,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 4309
+    "y": 4435
    },
    {
     "text": "Three college friends founded Trackier to bridge the gap bet",
@@ -564,7 +564,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 4493
+    "y": 4619
    },
    {
     "text": "2016",
@@ -573,7 +573,7 @@
     "weight": "700",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 4409
+    "y": 4535
    },
    {
     "text": "Trackier’s journey began with our first customer, validating",
@@ -582,7 +582,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 4758
+    "y": 4884
    },
    {
     "text": "2017",
@@ -591,7 +591,7 @@
     "weight": "700",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 4674
+    "y": 4800
    },
    {
     "text": "We participated in AdTech, our first international industry ",
@@ -600,7 +600,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 5023
+    "y": 5149
    },
    {
     "text": "2018",
@@ -609,7 +609,7 @@
     "weight": "700",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 4939
+    "y": 5065
    },
    {
     "text": "Reaching $1M ARR proved our platform’s value, reinforcing ou",
@@ -618,7 +618,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 5288
+    "y": 5414
    },
    {
     "text": "2019",
@@ -627,7 +627,7 @@
     "weight": "700",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 5204
+    "y": 5330
    },
    {
     "text": "We enhanced our platform with new features, automation tools",
@@ -636,7 +636,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 5553
+    "y": 5679
    },
    {
     "text": "2020-21",
@@ -645,7 +645,7 @@
     "weight": "700",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 5469
+    "y": 5595
    },
    {
     "text": "To support our growing international customer base, we made ",
@@ -654,7 +654,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 5818
+    "y": 5944
    },
    {
     "text": "2022",
@@ -663,7 +663,7 @@
     "weight": "700",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 5734
+    "y": 5860
    },
    {
     "text": "We launched an entity in Dubai and introduced Apptrove, a mo",
@@ -672,7 +672,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 6107
+    "y": 6233
    },
    {
     "text": "2023",
@@ -681,7 +681,7 @@
     "weight": "700",
     "lh": "30px",
     "color": "rgb(59, 57, 88)",
-    "y": 5999
+    "y": 6125
    },
    {
     "text": "We launched Affnook, our iGaming platform, and surpassed $5.",
@@ -690,7 +690,7 @@
     "weight": "400",
     "lh": "27px",
     "color": "rgb(0, 0, 0)",
-    "y": 6396
+    "y": 6522
    }
   ]
  },
@@ -701,12 +701,12 @@
    "h": 64
   },
   "footer": {
-   "y": 8014,
+   "y": 8140,
    "h": 955
   },
   "notice": {
-   "top": 8933,
-   "bottom": 8959
+   "top": 9059,
+   "bottom": 9085
   }
  },
  "hover": [],

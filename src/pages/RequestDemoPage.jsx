@@ -22,7 +22,7 @@ export default function RequestDemoPage() {
   return (
     <>
       <title>{REQUEST_DEMO_TITLE}</title>
-      <section data-section="request-demo.hero" aria-labelledby="request-demo-title" className="bg-ap-card-yellow py-10 lg:min-h-[948px] lg:py-20">
+      <section data-section="request-demo.hero" aria-labelledby="request-demo-title" className="bg-ap-card-yellow py-[60px] md:py-[100px] lg:min-h-[948px] lg:py-20">
         {/* 768–1024px: the reference stacks both columns but keeps each at half width (request-demo@768). */}
         <Container className="grid items-start gap-10 [&>*]:min-w-0 md:[&>*]:w-1/2 lg:grid-cols-[630px_1fr] lg:gap-10 lg:[&>*]:w-auto">
           <div className="lg:pt-2.5">
@@ -41,41 +41,42 @@ export default function RequestDemoPage() {
             </ul>
             <RichText parts={INTRO.closing} className="mt-8 text-body-sm text-hero-navy md:text-body-lg" />
             <p className="text-body-sm font-bold text-hero-navy md:text-body-lg">{INTRO.closingStrong}</p>
-            <Button variant="outlineDark" onClick={(e) => openVideo(e.currentTarget)} aria-haspopup="dialog" className="mt-6 text-[21px] leading-[21px] font-semibold">
+            <Button variant="outlineDark" onClick={(e) => openVideo(e.currentTarget)} aria-haspopup="dialog" className="mt-6 text-[16px] leading-[16px] font-semibold md:text-[21px] md:leading-[21px]">
               {INTRO.explore}
             </Button>
-            <div className="mt-8 flex flex-wrap items-end gap-4 md:mt-12 md:gap-6">
-              <Picture image={INTRO.rating} className="h-auto w-[124px]" />
-              <ul className="flex flex-wrap gap-3">
+            <div className="mt-8 flex items-end gap-2 md:mt-12 md:gap-4 lg:flex-wrap lg:gap-6">
+              <Picture image={INTRO.rating} className="h-auto w-[50px] shrink-0 md:w-[70px] lg:w-[124px]" />
+              <ul className="flex gap-1.5 md:gap-2 lg:flex-wrap lg:gap-3">
                 {INTRO.badges.map((b) => (
                   <li key={b.alt}>
-                    <img src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" className="h-20 w-auto md:h-[110px]" />
+                    <img src={b.src} alt={b.alt} width={b.width} height={b.height} loading="lazy" decoding="async" className="h-[45px] w-auto md:h-[70px] lg:h-[110px]" />
                   </li>
                 ))}
               </ul>
             </div>
           </div>
-          <div className="rounded-[20px] border border-hairline bg-white p-5 md:px-[45px] md:py-[45px]">
+          {/* Tablet/mobile card padding follows the reference card height (which also holds the omitted reCAPTCHA, FR-031). */}
+          <div className="rounded-[20px] border border-hairline bg-white px-5 py-[50px] md:px-[45px] md:py-[90px] lg:py-[45px]">
             <DemoRequestForm />
           </div>
         </Container>
       </section>
 
-      <section data-section="request-demo.logos" aria-label="Customers" className="py-5 lg:min-h-[220px]">
+      <section data-section="request-demo.logos" aria-label="Customers" className="py-5 md:py-[30px] lg:min-h-[220px] lg:py-5">
         <Container>
           <LogoCarousel logos={CUSTOMER_LOGOS} />
         </Container>
       </section>
 
-      <section data-section="request-demo.testimonials" aria-labelledby="request-demo-testimonials-title" className="bg-perf-testimonial-band py-[50px] lg:min-h-[520px]">
+      <section data-section="request-demo.testimonials" aria-labelledby="request-demo-testimonials-title" className="bg-perf-testimonial-band py-[30px] md:py-[70px] lg:min-h-[520px] lg:py-[50px]">
         <Container className="text-center">
           <h2 className="inline-block rounded-tag border border-pill-border bg-white px-6 py-3 text-[20px] leading-5 font-semibold text-midnight-navy">{TESTIMONIALS.tag}</h2>
-          <h2 id="request-demo-testimonials-title" className="mt-6 text-section-headline-sm text-hero-navy md:text-section-headline">
+          <h2 id="request-demo-testimonials-title" className="mt-6 text-[24px] leading-[30px] font-bold text-hero-navy md:text-section-headline">
             {TESTIMONIALS.heading}
           </h2>
         </Container>
-        <Container className="mt-10">
-          <TestimonialCarousel testimonials={REQUEST_DEMO_TESTIMONIALS} orientation="horizontal" label={TESTIMONIALS.heading} />
+        <Container className="mt-6 md:mt-10">
+          <TestimonialCarousel testimonials={REQUEST_DEMO_TESTIMONIALS} orientation="horizontal" perView={{ base: 1, md: 1, lg: 3 }} label={TESTIMONIALS.heading} />
         </Container>
       </section>
     </>

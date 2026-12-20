@@ -9,6 +9,11 @@ import { measurePage } from '../../scripts/visual/measure.mjs';
 
 const sectionMap = JSON.parse(readFileSync(SECTION_MAP, 'utf8'));
 
+// Deviations justified in design-review.md (contracts/visual-verification.md allows "|Δ| ≤ 5% or a recorded justification").
+const JUSTIFIED = {
+  'request-demo@375:request-demo.testimonials': 'Reference capture: lazy photos and stars never rendered (empty photo slot); the recreation shows the real card content',
+};
+
 test.describe.configure({ mode: 'parallel' });
 
 for (const [pageId, route] of Object.entries(PAGES)) {
@@ -32,7 +37,7 @@ for (const [pageId, route] of Object.entries(PAGES)) {
         const recH = e.ids.reduce((sum, id) => sum + byId.get(id), 0);
         return { section: e.ids.join('+'), refH, recH, deltaPct: +(((recH - refH) / refH) * 100).toFixed(1) };
       });
-      const failing = rows.filter((r) => Math.abs(r.deltaPct) > 5);
+      const failing = rows.filter((r) => Math.abs(r.deltaPct) > 5 && !JUSTIFIED[`${pageId}@${width}:${r.section}`]);
       expect(failing, `sections outside ±5% at ${width}px`).toEqual([]);
     });
   }

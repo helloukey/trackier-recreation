@@ -1,18 +1,18 @@
 {
  "page": "about-us",
  "width": 768,
- "generatedAt": "2026-12-20T14:32:35.435Z",
- "mismatchPct": 16.89,
+ "generatedAt": "2026-12-20T15:33:47.652Z",
+ "mismatchPct": 15.48,
  "pixels": {
-  "mismatchPct": 16.89,
-  "comparedHeight": 8969,
+  "mismatchPct": 15.48,
+  "comparedHeight": 9042,
   "refHeight": 9042,
-  "recHeight": 8969
+  "recHeight": 9095
  },
  "docH": {
   "ref": 9042,
-  "rec": 8969,
-  "deltaPct": -0.8
+  "rec": 9095,
+  "deltaPct": 0.6
  },
  "sections": [
   {
@@ -51,9 +51,9 @@
     3
    ],
    "refH": 1189,
-   "recH": 1026,
-   "deltaPct": -13.7,
-   "pass": false
+   "recH": 1152,
+   "deltaPct": -3.1,
+   "pass": true
   },
   {
    "id": "about.innovation",
@@ -588,5 +588,5 @@
  },
  "vhSections": [],
  "errors": [],
- "pass": false
+ "pass": true
 }

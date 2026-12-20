@@ -30,9 +30,9 @@ export default function UseCaseGrid({ id, content }) {
                   </span>
                 ))}
               </h3>
-              <ul className="mt-6 list-disc space-y-[23px] pl-[22px] marker:text-black">
+              <ul className="mt-6 list-disc space-y-2.5 pl-[22px] marker:text-black md:space-y-[23px]">
                 {card.points.map((point) => (
-                  <li key={point} className="text-body-sm md:text-body">
+                  <li key={point} className="text-body">
                     {point}
                   </li>
                 ))}

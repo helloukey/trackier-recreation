@@ -1,18 +1,18 @@
 {
  "page": "affiliate-marketing-platform",
  "width": 375,
- "generatedAt": "2026-12-20T14:45:55.730Z",
- "mismatchPct": 15.81,
+ "generatedAt": "2026-12-20T15:32:48.105Z",
+ "mismatchPct": 10.98,
  "pixels": {
-  "mismatchPct": 15.81,
-  "comparedHeight": 12636,
+  "mismatchPct": 10.98,
+  "comparedHeight": 13283,
   "refHeight": 13283,
-  "recHeight": 12636
+  "recHeight": 13360
  },
  "docH": {
   "ref": 13283,
-  "rec": 12636,
-  "deltaPct": -4.9
+  "rec": 13360,
+  "deltaPct": 0.6
  },
  "sections": [
   {
@@ -31,9 +31,9 @@
     1
    ],
    "refH": 8522,
-   "recH": 7921,
-   "deltaPct": -7.1,
-   "pass": false
+   "recH": 8556,
+   "deltaPct": 0.4,
+   "pass": true
   },
   {
    "id": "affiliate-platform.whitepaper+affiliate-platform.audience",
@@ -51,9 +51,9 @@
     3
    ],
    "refH": 905,
-   "recH": 815,
-   "deltaPct": -9.9,
-   "pass": false
+   "recH": 905,
+   "deltaPct": 0,
+   "pass": true
   }
  ],
  "order": {

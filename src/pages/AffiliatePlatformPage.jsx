@@ -48,7 +48,7 @@ export default function AffiliatePlatformPage() {
       <KeyFeatureBlocks id="affiliate-platform.key-features" content={KEY_FEATURES} />
       <WhitepaperPromo id="affiliate-platform.whitepaper" content={WHITEPAPER} />
       <AudienceBand id="affiliate-platform.audience" content={AUDIENCE} />
-      <FaqSection id="affiliate-platform.faq" heading={FAQ_HEADING} items={affiliatePlatformFaqs} className="pt-5 pb-[70px]" />
+      <FaqSection id="affiliate-platform.faq" heading={FAQ_HEADING} items={affiliatePlatformFaqs} className="pt-5 pb-[160px] md:pb-[70px]" />
     </>
   );
 }

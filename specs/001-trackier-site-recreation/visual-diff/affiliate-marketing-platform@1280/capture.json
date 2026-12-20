@@ -2,12 +2,12 @@
  "page": "affiliate-marketing-platform",
  "route": "/affiliate-marketing-platform/",
  "width": 1280,
- "capturedAt": "2026-12-20T14:45:36.660Z",
+ "capturedAt": "2026-12-20T15:33:00.680Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/affiliate-marketing-platform/",
   "vw": 1280,
-  "docH": 7756,
+  "docH": 7812,
   "scrollWidth": 1280,
   "sections": [
    {
@@ -37,18 +37,18 @@
    {
     "id": "affiliate-platform.whitepaper",
     "y": 5745,
-    "h": 432,
+    "h": 488,
     "visible": true
    },
    {
     "id": "affiliate-platform.audience",
-    "y": 6177,
+    "y": 6233,
     "h": 452,
     "visible": true
    },
    {
     "id": "affiliate-platform.faq",
-    "y": 6629,
+    "y": 6685,
     "h": 564,
     "visible": true
    }
@@ -205,7 +205,7 @@
     "weight": "600",
     "lh": "42px",
     "color": "rgb(59, 57, 88)",
-    "y": 5822
+    "y": 5850
    },
    {
     "text": "Built for Marketing and Partnership Teams",
@@ -214,7 +214,7 @@
     "weight": "700",
     "lh": "42px",
     "color": "rgb(0, 0, 0)",
-    "y": 6297
+    "y": 6353
    },
    {
     "text": "Frequently Asked, Clearly Answered",
@@ -223,7 +223,7 @@
     "weight": "700",
     "lh": "36px",
     "color": "rgb(59, 57, 88)",
-    "y": 6649
+    "y": 6705
    },
    {
     "text": "What is affiliate marketing platform?",
@@ -232,7 +232,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 6725
+    "y": 6781
    },
    {
     "text": "What is the best platform for affiliate marketing?",
@@ -241,7 +241,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 6935
+    "y": 6991
    },
    {
     "text": "How are affiliate marketing tracking software platforms diff",
@@ -250,7 +250,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7003
+    "y": 7059
    },
    {
     "text": "What should businesses look for in affiliate marketing tools",
@@ -259,7 +259,7 @@
     "weight": "500",
     "lh": "30px",
     "color": "rgb(0, 0, 0)",
-    "y": 7071
+    "y": 7127
    },
    {
     "text": "Platform",
@@ -268,7 +268,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7294
+    "y": 7350
    },
    {
     "text": "Solutions",
@@ -277,7 +277,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7294
+    "y": 7350
    },
    {
     "text": "Why Trackier",
@@ -286,7 +286,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7294
+    "y": 7350
    },
    {
     "text": "Resources",
@@ -295,7 +295,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7294
+    "y": 7350
    },
    {
     "text": "Quick Links",
@@ -304,7 +304,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 7294
+    "y": 7350
    }
   ],
   "paras": [
@@ -396,7 +396,7 @@
     "weight": "400",
     "lh": "33px",
     "color": "rgb(59, 57, 88)",
-    "y": 5926
+    "y": 5954
    },
    {
     "text": "This affiliate marketing platform is built for performance m",
@@ -405,7 +405,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(255, 255, 255)",
-    "y": 6401
+    "y": 6457
    },
    {
     "text": "An affiliate marketing platform is software that helps busin",
@@ -414,7 +414,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 6777
+    "y": 6833
    },
    {
     "text": "The best platform for affiliate marketing depends on your bu",
@@ -423,7 +423,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 6987
+    "y": 7043
    },
    {
     "text": "Affiliate marketing tracking software platforms go beyond si",
@@ -432,7 +432,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7055
+    "y": 7111
    },
    {
     "text": "When evaluating affiliate marketing tools and platforms, bus",
@@ -441,7 +441,7 @@
     "weight": "500",
     "lh": "25px",
     "color": "rgb(5, 10, 44)",
-    "y": 7123
+    "y": 7179
    }
   ]
  },
@@ -452,12 +452,12 @@
    "h": 83
   },
   "footer": {
-   "y": 7193,
+   "y": 7249,
    "h": 563
   },
   "notice": {
-   "top": 7720,
-   "bottom": 7746
+   "top": 7776,
+   "bottom": 7802
   }
  },
  "hover": [],

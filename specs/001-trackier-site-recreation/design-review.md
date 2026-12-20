@@ -280,3 +280,21 @@ Header/footer: 16/16 regions exact (notice excluded). No console errors and no h
 | Deviation | T051 SlideShow → static `PartnerSlide`: the reference widget has a single slide |
 
 **design-gate-review (after_implement), Affiliate Tracking**: detector 0 warnings (13 measured-size advisories, justified); web-design-guidelines on the 3 new files: pass; axe clean; React review: no inline components, explicit variants (`surface`, `orientation`, row `align`), hoisted data. **Gate PASS: no open Defects.**
+
+### Addendum: tablet and mobile gaps closed (2026-12-20)
+
+**Result: 167/168 sections within ±5% at 375/768/1280/1440** (was 143/168), no console errors, no overflow, header/footer 16/16 exact, all desktop sections unchanged. The visual regression spec (`tests/visual/visual.spec.js`) is green.
+
+| Page / width | Difference found (side-by-side with the reference) | Fix (breakpoint-scoped) |
+|---|---|---|
+| Affiliate Platform @375 | Bullets 15px with 23px gaps (ref 18/27, 10px); art-first panels stacked copy-first; icon rows inline (ref stacked icon over centred text) | Bullet size/spacing; `imageStart` art first at all widths; stacked icon rows below 768; 10px panel padding |
+| Request Demo @768/@375 | Form single-column (`sm:` breakpoint doesn't exist here — Tailwind defaults removed); G2 logo + badges wrapped; ref shows one wide testimonial card at 768 | 2-column form at all widths; one-row G2 strip (45/70/110px); `TestimonialCarousel perView` override (1 card at 768); padding matched to the reference card (which also holds the omitted reCAPTCHA) |
+| Affiliate Tracking @375/@768/@1280 | Headings/lead too large below 1025 (ref 20–22px / 15–17px); mobile rows overlap (ref separate, left-aligned copy); tablet tiles too big; 1280 rows and customers band spacing | Type steps per breakpoint; mobile rows separated, left-aligned; compact tablet tiles; `lg:max-[1439px]` spacing for the 1280 band |
+| Performance @768/@375/@1280 | Image-box icons 63–79px (ref ~40 at tablet); 1280 integrations diagram larger than the ref | `md:size-10`; diagram capped at 1134px between 1025–1439 only |
+| About @768 | Culture slides without the reference's 50px gutter | `md:pr-[50px]` per slide |
+| Heroes @768 (Home, Affiliate Platform, Affiliate Tracking) | 58–93px short | Tablet-only padding |
+| Testimonials (shared) | 25px offset above the name below desktop | Offset only from 1025 |
+
+**Justified (recorded, allowed in `visual.spec.js`)**: Request Demo testimonials @375 +6% — the reference capture never rendered the lazy photos and stars (empty photo slot); the recreation shows the real card content.
+
+**design-gate-review**: detector 0 warnings (68 measured-size advisories; 1 colour advisory is the hex quoted in a CSS comment beside its token); axe clean on all routes; e2e chromium + mobile-safari green (two load-timeouts passed 12/12 on repeat); React review: no new components, explicit `perView` prop. **Gate PASS.**

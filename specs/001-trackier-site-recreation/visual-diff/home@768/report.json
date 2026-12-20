@@ -1,18 +1,18 @@
 {
  "page": "home",
  "width": 768,
- "generatedAt": "2026-12-20T14:30:40.798Z",
- "mismatchPct": 16.58,
+ "generatedAt": "2026-12-20T15:31:26.757Z",
+ "mismatchPct": 13.35,
  "pixels": {
-  "mismatchPct": 16.58,
-  "comparedHeight": 6614,
+  "mismatchPct": 13.35,
+  "comparedHeight": 6640,
   "refHeight": 6640,
-  "recHeight": 6614
+  "recHeight": 6672
  },
  "docH": {
   "ref": 6640,
-  "rec": 6614,
-  "deltaPct": -0.4
+  "rec": 6672,
+  "deltaPct": 0.5
  },
  "sections": [
   {
@@ -21,9 +21,9 @@
     0
    ],
    "refH": 1059,
-   "recH": 1001,
-   "deltaPct": -5.5,
-   "pass": false
+   "recH": 1059,
+   "deltaPct": 0,
+   "pass": true
   },
   {
    "id": "home.logos",

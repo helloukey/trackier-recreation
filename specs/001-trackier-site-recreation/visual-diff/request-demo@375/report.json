@@ -1,18 +1,18 @@
 {
  "page": "request-demo",
  "width": 375,
- "generatedAt": "2026-12-20T14:32:55.067Z",
- "mismatchPct": 8.37,
+ "generatedAt": "2026-12-20T15:34:07.443Z",
+ "mismatchPct": 8.08,
  "pixels": {
-  "mismatchPct": 8.37,
+  "mismatchPct": 8.08,
   "comparedHeight": 4134,
   "refHeight": 4134,
-  "recHeight": 4504
+  "recHeight": 4184
  },
  "docH": {
   "ref": 4134,
-  "rec": 4504,
-  "deltaPct": 9
+  "rec": 4184,
+  "deltaPct": 1.2
  },
  "sections": [
   {
@@ -21,9 +21,9 @@
     0
    ],
    "refH": 1600,
-   "recH": 1794,
-   "deltaPct": 12.1,
-   "pass": false
+   "recH": 1585,
+   "deltaPct": -0.9,
+   "pass": true
   },
   {
    "id": "request-demo.logos",
@@ -41,8 +41,8 @@
     2
    ],
    "refH": 416,
-   "recH": 552,
-   "deltaPct": 32.7,
+   "recH": 441,
+   "deltaPct": 6,
    "pass": false
   }
  ],
@@ -107,7 +107,7 @@
      "lh": "24px"
     },
     "rec": {
-     "size": "30px",
+     "size": "24px",
      "weight": "700",
      "lh": "30px"
     }
@@ -517,10 +517,6 @@
     "tag": "h2",
     "pass": false,
     "diffs": {
-     "size": {
-      "ref": "24px",
-      "rec": "30px"
-     },
      "lh": {
       "ref": "24px",
       "rec": "30px"

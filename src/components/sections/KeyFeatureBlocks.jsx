@@ -9,7 +9,7 @@ import Picture from '../ui/Picture.jsx';
  * (1px light-blue border, 8px radius, 54px tall) with the reference's blue icons and 18px text. Stacks ≤1024px.
  */
 // DOM order is copy then art; `imageStart` moves the copy after the art from 1025px.
-const ALIGN = { imageEnd: '', imageStart: 'lg:[&>*:first-child]:order-2' };
+const ALIGN = { imageEnd: '', imageStart: '[&>*:first-child]:order-2' }; // art first at every width (reference @375)
 
 export default function KeyFeatureBlocks({ id, content }) {
   const { heading, blocks } = content;
@@ -21,7 +21,7 @@ export default function KeyFeatureBlocks({ id, content }) {
         </h2>
         <div className="mt-10 space-y-10">
           {blocks.map((block) => (
-            <article key={block.id} className={`grid items-center gap-8 rounded-[16px] bg-ap-card-blue p-5 md:p-[60px] lg:grid-cols-2 lg:gap-5 ${ALIGN[block.align]}`}>
+            <article key={block.id} className={`grid items-center gap-8 rounded-[16px] bg-ap-card-blue p-2.5 md:p-[60px] lg:grid-cols-2 lg:gap-5 ${ALIGN[block.align]}`}>
               <div>
                 <h3 className="text-[28px] leading-[30px] font-medium text-midnight-navy md:text-[34px] md:leading-[34px]">
                   {block.title[0]}
@@ -31,7 +31,7 @@ export default function KeyFeatureBlocks({ id, content }) {
                 <p className="mt-4 text-justify text-[18px] leading-[27px] font-normal whitespace-pre-line text-ap-body md:text-[20px] md:leading-[30px]">{block.body}</p>
                 <ul className="mt-4 space-y-2.5">
                   {block.points.map((point) => (
-                    <li key={point.text} className="flex min-h-[54px] items-center gap-3 rounded-pill border border-electric-blue/30 bg-white px-3.5 py-2 text-[16px] leading-6 font-medium text-black md:text-[18px]">
+                    <li key={point.text} className="flex min-h-[54px] flex-col items-center gap-2 rounded-pill border border-electric-blue/30 bg-white px-3.5 py-4 text-center text-[16px] leading-6 font-medium text-black md:flex-row md:gap-3 md:py-2 md:text-left md:text-[18px]">
                       <InlineSvg svg={point.icon} className="size-6" />
                       {point.text}
                     </li>

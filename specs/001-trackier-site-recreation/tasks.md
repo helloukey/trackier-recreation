@@ -655,7 +655,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
 | T077 asset optimisation | **Partly**: images no longer inlined as base64 (main chunk 345 → 169 KB gzip); menu panels + their icons split into a lazy chunk; responsive AVIF/WebP via imagetools not done |
 | T078 Lighthouse | Not run |
 | T079 final design-skill pass | Done in the audit except Impeccable critique/polish per page (detector: 0 warnings, 52 justified size advisories) |
-| T080 full screenshot comparison | **Run**: 127/144 sections within ±5% (all pages pass at 1440; Pricing at all widths); sign-off pending |
+| T080 full screenshot comparison | **Run**: **167/168** sections within ±5% across all 7 pages × 4 widths (2026-12-20 spacing pass); the one miss (Request Demo testimonials @375, +6%) is a justified reference-capture artefact. Sign-off pending |
 | T033 / T035 / T081–T083 | **T083 done 2026-12-20**: quickstart V2, V3 and V16 pass against https://trackier-site-recreation.netlify.app (24/24: `BASE_URL=… npx playwright test routes links production --project=chromium`). Production deploy **done on Netlify** (developer choice; https://trackier-site-recreation.netlify.app, routes/noindex/caching verified). README (T081) and ai-workflow log (T082) **done** (fresh clone → `npm run preview` verified). Shell sign-off still pending |
 
 ## Dependencies & Execution Order

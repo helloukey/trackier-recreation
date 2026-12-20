@@ -1,18 +1,18 @@
 {
  "page": "performance-marketing-software",
  "width": 375,
- "generatedAt": "2026-12-20T14:31:09.269Z",
- "mismatchPct": 14.39,
+ "generatedAt": "2026-12-20T15:31:55.363Z",
+ "mismatchPct": 14.9,
  "pixels": {
-  "mismatchPct": 14.39,
-  "comparedHeight": 8558,
+  "mismatchPct": 14.9,
+  "comparedHeight": 8450,
   "refHeight": 8558,
-  "recHeight": 8567
+  "recHeight": 8450
  },
  "docH": {
   "ref": 8558,
-  "rec": 8567,
-  "deltaPct": 0.1
+  "rec": 8450,
+  "deltaPct": -1.3
  },
  "sections": [
   {
@@ -51,9 +51,9 @@
     3
    ],
    "refH": 440,
-   "recH": 482,
-   "deltaPct": 9.5,
-   "pass": false
+   "recH": 457,
+   "deltaPct": 3.9,
+   "pass": true
   },
   {
    "id": "performance.features",
@@ -81,9 +81,9 @@
     6
    ],
    "refH": 557,
-   "recH": 596,
-   "deltaPct": 7,
-   "pass": false
+   "recH": 556,
+   "deltaPct": -0.2,
+   "pass": true
   },
   {
    "id": "performance.cta",
@@ -91,9 +91,9 @@
     7
    ],
    "refH": 390,
-   "recH": 457,
-   "deltaPct": 17.2,
-   "pass": false
+   "recH": 405,
+   "deltaPct": 3.8,
+   "pass": true
   }
  ],
  "order": {

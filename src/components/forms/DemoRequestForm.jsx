@@ -68,7 +68,7 @@ export default function DemoRequestForm() {
   return (
     <form noValidate onSubmit={handleSubmit} aria-label="Request a demo" className="space-y-5">
       {showSummary ? <ErrorSummary ref={summaryRef} errors={Object.fromEntries(Object.keys(SCHEMA).filter((k) => errors[k]).map((k) => [k, errors[k]]))} labels={LABELS} /> : null}
-      <div className="grid gap-5 sm:grid-cols-2">
+      <div className="grid grid-cols-2 gap-5">
         {text('fName', 'First Name*', { autoComplete: 'given-name' })}
         {text('lName', 'Last Name*', { autoComplete: 'family-name' })}
         {text('website', 'Company Website*', { autoComplete: 'url', inputMode: 'url', spellCheck: false })}

@@ -20,7 +20,7 @@ export default function HomeHero({ content }) {
   return (
     <section data-section="home.hero" aria-labelledby="home-hero-title" className="relative overflow-hidden bg-hero-navy">
       <img src={decor.src} alt="" aria-hidden="true" width={decor.width} height={decor.height} className="pointer-events-none absolute right-0 bottom-0 h-auto w-[89%] max-w-none" />
-      <Container className="relative grid items-center gap-10 pt-[50px] pb-[170px] md:pb-16 lg:grid-cols-[699px_1fr] lg:gap-12 lg:pb-[100px]">
+      <Container className="relative grid items-center gap-10 pt-[50px] pb-[170px] md:pb-[122px] lg:pb-16 lg:grid-cols-[699px_1fr] lg:gap-12 lg:pb-[100px]">
         <div>
           <Eyebrow tone="onDark">{eyebrow}</Eyebrow>
           <h1 id="home-hero-title" className="mt-5 text-hero-display-sm text-frost-blue md:text-hero-display">

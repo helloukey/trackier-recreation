@@ -1,18 +1,18 @@
 {
  "page": "affiliate-tracking-software",
  "width": 768,
- "generatedAt": "2026-12-20T14:45:13.854Z",
- "mismatchPct": 13.78,
+ "generatedAt": "2026-12-20T15:32:27.631Z",
+ "mismatchPct": 15.96,
  "pixels": {
-  "mismatchPct": 13.78,
-  "comparedHeight": 8735,
+  "mismatchPct": 15.96,
+  "comparedHeight": 8480,
   "refHeight": 8843,
-  "recHeight": 8735
+  "recHeight": 8480
  },
  "docH": {
   "ref": 8843,
-  "rec": 8735,
-  "deltaPct": -1.2
+  "rec": 8480,
+  "deltaPct": -4.1
  },
  "sections": [
   {
@@ -21,9 +21,9 @@
     0
    ],
    "refH": 1087,
-   "recH": 995,
-   "deltaPct": -8.5,
-   "pass": false
+   "recH": 1087,
+   "deltaPct": 0,
+   "pass": true
   },
   {
    "id": "affiliate-tracking.tracking",
@@ -32,8 +32,8 @@
     2
    ],
    "refH": 3621,
-   "recH": 3607,
-   "deltaPct": -0.4,
+   "recH": 3532,
+   "deltaPct": -2.5,
    "pass": true
   },
   {
@@ -42,9 +42,9 @@
     3
    ],
    "refH": 956,
-   "recH": 1128,
-   "deltaPct": 18,
-   "pass": false
+   "recH": 910,
+   "deltaPct": -4.8,
+   "pass": true
   },
   {
    "id": "affiliate-tracking.customers",
@@ -52,9 +52,9 @@
     4
    ],
    "refH": 525,
-   "recH": 591,
-   "deltaPct": 12.6,
-   "pass": false
+   "recH": 536,
+   "deltaPct": 2.1,
+   "pass": true
   },
   {
    "id": "affiliate-tracking.cta",
@@ -128,9 +128,9 @@
      "lh": "31.2px"
     },
     "rec": {
-     "size": "34px",
+     "size": "22px",
      "weight": "600",
-     "lh": "40.8px"
+     "lh": "28px"
     }
    },
    {
@@ -224,9 +224,9 @@
      "lh": "31.2px"
     },
     "rec": {
-     "size": "34px",
+     "size": "22px",
      "weight": "600",
-     "lh": "40.8px"
+     "lh": "28px"
     }
    },
    {
@@ -507,11 +507,11 @@
     "diffs": {
      "size": {
       "ref": "26px",
-      "rec": "34px"
+      "rec": "22px"
      },
      "lh": {
       "ref": "31.2px",
-      "rec": "40.8px"
+      "rec": "28px"
      }
     }
    },
@@ -547,11 +547,11 @@
     "diffs": {
      "size": {
       "ref": "26px",
-      "rec": "34px"
+      "rec": "22px"
      },
      "lh": {
       "ref": "31.2px",
-      "rec": "40.8px"
+      "rec": "28px"
      }
     }
    },
@@ -742,7 +742,17 @@
    {
     "text": "Stay ahead with a tracking platform that continuously update",
     "tag": "p",
-    "pass": true
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "17px"
+     },
+     "lh": {
+      "ref": "34px",
+      "rec": "29px"
+     }
+    }
    },
    {
     "text": "Trackier’s affiliate tracking software supports multiple cli",
@@ -772,12 +782,32 @@
    {
     "text": "Whether you’re managing web or mobile campaigns, Trackier’s ",
     "tag": "p",
-    "pass": true
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "17px"
+     },
+     "lh": {
+      "ref": "34px",
+      "rec": "29px"
+     }
+    }
    },
    {
     "text": "Our platform empowers performance marketers to streamline pa",
     "tag": "p",
-    "pass": true
+    "pass": false,
+    "diffs": {
+     "size": {
+      "ref": "20px",
+      "rec": "17px"
+     },
+     "lh": {
+      "ref": "34px",
+      "rec": "29px"
+     }
+    }
    },
    {
     "text": "Tons of insightful data from mobile and web attribution. One",

@@ -11,9 +11,9 @@ const SURFACES = {
   // Performance: linear-gradient(90deg, #fff 14%, rgba(175,255,235,.49) 100%), 780px
   mintGradient: 'bg-[linear-gradient(90deg,var(--color-white)_14%,var(--color-perf-hero-mint)_100%)] lg:min-h-[780px]',
   // Affiliate Tracking: the same gradient, 557px
-  mintGradientShort: 'bg-[linear-gradient(90deg,var(--color-white)_14%,var(--color-perf-hero-mint)_100%)] lg:min-h-[557px]',
+  mintGradientShort: 'bg-[linear-gradient(90deg,var(--color-white)_14%,var(--color-perf-hero-mint)_100%)] md:py-[46px] lg:min-h-[557px] lg:py-0',
   // Affiliate Platform: #FFEBF0, 540px
-  pink: 'bg-ap-hero-pink lg:min-h-[540px]',
+  pink: 'bg-ap-hero-pink md:py-[46px] lg:min-h-[540px] lg:py-0',
 };
 
 // Measured copy-column widths at 1440.

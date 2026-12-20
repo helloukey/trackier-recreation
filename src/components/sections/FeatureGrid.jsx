@@ -30,7 +30,7 @@ function IconBox({ item }) {
 function ImageBox({ item }) {
   return (
     <article className="h-full rounded-button p-2.5 text-center transition-shadow duration-(--duration-button) hover:shadow-[0_0_23px_7px_rgba(0,0,0,0.1)]">
-      <Picture image={item.image} className="mx-auto size-[63px] object-contain md:size-[79px]" />
+      <Picture image={item.image} className="mx-auto size-[63px] object-contain md:size-10 lg:size-[79px]" />
       <h3 className="mt-4 text-title text-[26px] leading-[31.2px] font-semibold text-royal-ink">{item.title}</h3>
       <p className="mt-3 text-body font-semibold text-desc-gray">{item.body}</p>
     </article>

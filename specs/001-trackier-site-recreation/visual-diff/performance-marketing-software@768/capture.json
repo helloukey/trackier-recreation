@@ -2,12 +2,12 @@
  "page": "performance-marketing-software",
  "route": "/performance-marketing-software/",
  "width": 768,
- "capturedAt": "2026-12-20T14:31:14.199Z",
+ "capturedAt": "2026-12-20T15:32:00.271Z",
  "baseUrl": "http://localhost:4173",
  "measured": {
   "url": "/performance-marketing-software/",
   "vw": 768,
-  "docH": 6857,
+  "docH": 6754,
   "scrollWidth": 768,
   "sections": [
    {
@@ -37,30 +37,30 @@
    {
     "id": "performance.testimonials",
     "y": 2682,
-    "h": 476,
+    "h": 451,
     "visible": true
    },
    {
     "id": "performance.features",
-    "y": 3158,
-    "h": 887,
+    "y": 3133,
+    "h": 809,
     "visible": true
    },
    {
     "id": "performance.solutions",
-    "y": 4045,
+    "y": 3942,
     "h": 665,
     "visible": true
    },
    {
     "id": "performance.integrations",
-    "y": 4710,
+    "y": 4607,
     "h": 742,
     "visible": true
    },
    {
     "id": "performance.cta",
-    "y": 5472,
+    "y": 5369,
     "h": 410,
     "visible": true
    }
@@ -100,7 +100,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 2890
+    "y": 2865
    },
    {
     "text": "Vijay Tiwari",
@@ -109,7 +109,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 2890
+    "y": 2865
    },
    {
     "text": "Rohit Arora",
@@ -118,7 +118,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 2890
+    "y": 2865
    },
    {
     "text": "Sahil Singhani",
@@ -127,7 +127,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 2890
+    "y": 2865
    },
    {
     "text": "Pradeep Sadu",
@@ -136,7 +136,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 2890
+    "y": 2865
    },
    {
     "text": "Surendra Tiwari",
@@ -145,7 +145,7 @@
     "weight": "700",
     "lh": "16.8px",
     "color": "rgb(0, 0, 0)",
-    "y": 2890
+    "y": 2865
    },
    {
     "text": "All-in-One Performance Marketing Platform",
@@ -154,7 +154,7 @@
     "weight": "700",
     "lh": "38.4px",
     "color": "rgb(7, 30, 87)",
-    "y": 3218
+    "y": 3193
    },
    {
     "text": "Robust API & Integrations",
@@ -163,7 +163,7 @@
     "weight": "600",
     "lh": "31.2px",
     "color": "rgb(7, 30, 87)",
-    "y": 3401
+    "y": 3337
    },
    {
     "text": "Multi Touch Attribution",
@@ -172,7 +172,7 @@
     "weight": "600",
     "lh": "31.2px",
     "color": "rgb(7, 30, 87)",
-    "y": 3401
+    "y": 3337
    },
    {
     "text": "Coupon Code Engine",
@@ -181,7 +181,7 @@
     "weight": "600",
     "lh": "31.2px",
     "color": "rgb(7, 30, 87)",
-    "y": 3401
+    "y": 3337
    },
    {
     "text": "Smart Link Routing",
@@ -190,7 +190,7 @@
     "weight": "600",
     "lh": "31.2px",
     "color": "rgb(7, 30, 87)",
-    "y": 3696
+    "y": 3593
    },
    {
     "text": "Multi-Currency Payouts",
@@ -199,7 +199,7 @@
     "weight": "600",
     "lh": "31.2px",
     "color": "rgb(7, 30, 87)",
-    "y": 3696
+    "y": 3593
    },
    {
     "text": "Pixel & Postback Management",
@@ -208,7 +208,7 @@
     "weight": "600",
     "lh": "31.2px",
     "color": "rgb(7, 30, 87)",
-    "y": 3696
+    "y": 3593
    },
    {
     "text": "Pay for marketing that works",
@@ -217,7 +217,7 @@
     "weight": "500",
     "lh": "27.6px",
     "color": "rgb(255, 255, 255)",
-    "y": 4338
+    "y": 4235
    },
    {
     "text": "Automate solutions and have a transparent process",
@@ -226,7 +226,7 @@
     "weight": "500",
     "lh": "27.6px",
     "color": "rgb(255, 255, 255)",
-    "y": 4338
+    "y": 4235
    },
    {
     "text": "Reach your audience",
@@ -235,7 +235,7 @@
     "weight": "500",
     "lh": "27.6px",
     "color": "rgb(255, 255, 255)",
-    "y": 4338
+    "y": 4235
    },
    {
     "text": "Protect yourself against fraud and fraudsters",
@@ -244,7 +244,7 @@
     "weight": "500",
     "lh": "27.6px",
     "color": "rgb(255, 255, 255)",
-    "y": 4338
+    "y": 4235
    },
    {
     "text": "Work With Tools You Know and Trust for Smarter Performance M",
@@ -253,7 +253,7 @@
     "weight": "700",
     "lh": "38.4px",
     "color": "rgb(7, 30, 87)",
-    "y": 4730
+    "y": 4627
    },
    {
     "text": "Tap Every User Attribution in Real Time with Trackier",
@@ -262,7 +262,7 @@
     "weight": "400",
     "lh": "42px",
     "color": "rgb(5, 10, 44)",
-    "y": 5510
+    "y": 5407
    },
    {
     "text": "Platform",
@@ -271,7 +271,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 6003
+    "y": 5900
    },
    {
     "text": "Solutions",
@@ -280,7 +280,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 6003
+    "y": 5900
    },
    {
     "text": "Why Trackier",
@@ -289,7 +289,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 6003
+    "y": 5900
    },
    {
     "text": "Resources",
@@ -298,7 +298,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 6330
+    "y": 6227
    },
    {
     "text": "Quick Links",
@@ -307,7 +307,7 @@
     "weight": "700",
     "lh": "20px",
     "color": "rgb(35, 35, 69)",
-    "y": 6330
+    "y": 6227
    }
   ],
   "paras": [
@@ -363,7 +363,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 2911
+    "y": 2886
    },
    {
     "text": "Business Head -JioCoupons",
@@ -372,7 +372,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 2911
+    "y": 2886
    },
    {
     "text": "VP - Mobile, Xapads Media",
@@ -381,7 +381,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 2911
+    "y": 2886
    },
    {
     "text": "VP-Affiliate Marketing, GrabOn",
@@ -390,7 +390,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 2911
+    "y": 2886
    },
    {
     "text": "Head of Growth, Wakefit",
@@ -399,7 +399,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 2911
+    "y": 2886
    },
    {
     "text": "Founder & CEO, Refpay Media",
@@ -408,7 +408,7 @@
     "weight": "400",
     "lh": "21px",
     "color": "rgb(0, 0, 0)",
-    "y": 2911
+    "y": 2886
    },
    {
     "text": "Connect seamlessly with CRMs, ad networks, and analytics too",
@@ -417,7 +417,7 @@
     "weight": "600",
     "lh": "27px",
     "color": "rgb(71, 71, 71)",
-    "y": 3476
+    "y": 3412
    },
    {
     "text": "Track the full customer journey and assign credit where it’s",
@@ -426,7 +426,7 @@
     "weight": "600",
     "lh": "27px",
     "color": "rgb(71, 71, 71)",
-    "y": 3476
+    "y": 3412
    },
    {
     "text": "Launch, manage, and track promo codes with ease.",
@@ -435,7 +435,7 @@
     "weight": "600",
     "lh": "27px",
     "color": "rgb(71, 71, 71)",
-    "y": 3476
+    "y": 3412
    },
    {
     "text": "Auto-redirect users to top-performing offers based on device",
@@ -444,7 +444,7 @@
     "weight": "600",
     "lh": "27px",
     "color": "rgb(71, 71, 71)",
-    "y": 3770
+    "y": 3667
    },
    {
     "text": "Automate affiliate payments globally, manage compliance and ",
@@ -453,7 +453,7 @@
     "weight": "600",
     "lh": "27px",
     "color": "rgb(71, 71, 71)",
-    "y": 3770
+    "y": 3667
    },
    {
     "text": "Ensure precise event tracking across all digital channels an",
@@ -462,7 +462,7 @@
     "weight": "600",
     "lh": "27px",
     "color": "rgb(71, 71, 71)",
-    "y": 3770
+    "y": 3667
    },
    {
     "text": "We follow the CPA model to get you the best ROI so you only ",
@@ -471,7 +471,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(255, 255, 255)",
-    "y": 4381
+    "y": 4278
    },
    {
     "text": "Get complete and transparent statistics and develop a thrivi",
@@ -480,7 +480,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(255, 255, 255)",
-    "y": 4381
+    "y": 4278
    },
    {
     "text": "Harness every digital channel. Clients are everywhere, and t",
@@ -489,7 +489,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(255, 255, 255)",
-    "y": 4381
+    "y": 4278
    },
    {
     "text": "Trackier’s progressive anti-fraud system automatically detec",
@@ -498,7 +498,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(255, 255, 255)",
-    "y": 4381
+    "y": 4278
    },
    {
     "text": "What if you could measure all of your marketing spends & rev",
@@ -507,7 +507,7 @@
     "weight": "500",
     "lh": "27px",
     "color": "rgb(99, 99, 99)",
-    "y": 4823
+    "y": 4720
    }
   ]
  },
@@ -518,12 +518,12 @@
    "h": 64
   },
   "footer": {
-   "y": 5902,
+   "y": 5799,
    "h": 955
   },
   "notice": {
-   "top": 6821,
-   "bottom": 6847
+   "top": 6718,
+   "bottom": 6744
   }
  },
  "hover": [],

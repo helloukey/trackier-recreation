@@ -1,18 +1,18 @@
 {
  "page": "affiliate-tracking-software",
  "width": 1280,
- "generatedAt": "2026-12-20T14:45:06.045Z",
- "mismatchPct": 17.07,
+ "generatedAt": "2026-12-20T15:32:33.387Z",
+ "mismatchPct": 15.03,
  "pixels": {
-  "mismatchPct": 17.07,
-  "comparedHeight": 6117,
+  "mismatchPct": 15.03,
+  "comparedHeight": 6228,
   "refHeight": 6398,
-  "recHeight": 6117
+  "recHeight": 6228
  },
  "docH": {
   "ref": 6398,
-  "rec": 6117,
-  "deltaPct": -4.4
+  "rec": 6228,
+  "deltaPct": -2.7
  },
  "sections": [
   {
@@ -32,9 +32,9 @@
     2
    ],
    "refH": 2563,
-   "recH": 2386,
-   "deltaPct": -6.9,
-   "pass": false
+   "recH": 2526,
+   "deltaPct": -1.4,
+   "pass": true
   },
   {
    "id": "affiliate-tracking.partners",
@@ -52,9 +52,9 @@
     4
    ],
    "refH": 402,
-   "recH": 431,
-   "deltaPct": 7.2,
-   "pass": false
+   "recH": 402,
+   "deltaPct": 0,
+   "pass": true
   },
   {
    "id": "affiliate-tracking.cta",

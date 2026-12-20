@@ -127,12 +127,13 @@ None. Every file was generated or edited through the AI workflow, and the develo
 | 2026-12-20 | Repository + production deploy (developer request) | Private GitHub repo `helloukey/trackier-recreation` (default branch `main`; feature branch `001-trackier-site-recreation`). Netlify production: https://trackier-site-recreation.netlify.app (`netlify.toml`: build, SPA fallback, site-wide `X-Robots-Tag: noindex, nofollow`, immutable `/assets/*`). Verified live: 7 routes 200 on direct load, noindex header + meta, asset caching |
 | 2026-12-20 | T081, T082 documentation | README completed (setup → preview, scripts, testing, deployment, structure, notice, provenance, typeface); this log completed |
 | 2026-12-20 | T083 production checks | Quickstart V2 (7 routes: titles, refresh, 404, slash-less redirects), V3 (link contract, 0 broken images, no console errors, no overflow) and V16 (`X-Robots-Tag` + meta `noindex`, footer recreation notice) all pass on the live Netlify site: 24/24. Playwright now accepts `BASE_URL` for deployed-site runs; `links.spec` gained the broken-image check and waits for the code-split page content |
+| 2026-12-20 | Tablet/mobile spacing pass (developer request) | 143/168 → 167/168 sections within ±5% (1 justified capture artefact); desktop unchanged; e2e + axe green; design-gate-review PASS. Not redeployed (developer to decide) |
 
 ## Open items
 
 | Item | Where tracked |
 |---|---|
-| Tablet/mobile spacing gaps (25 of 168 sections outside ±5%) | design-review.md "Final audit"; `visual.spec.js` reports them |
+| Redeploy to Netlify to publish the 2026-12-20 tablet/mobile spacing pass | README "Deployment" |
 | Browser matrix: firefox, webkit desktop, mobile-chrome, real devices (T075) | tasks.md audit table |
 | Lighthouse on the production build (T078); responsive AVIF/WebP via imagetools (T077) | tasks.md |
 | Developer sign-off rows (shell G2, pages G3) | design-review.md |
