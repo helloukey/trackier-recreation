@@ -2,10 +2,10 @@
 // (trackier.com, captured 2026-12-19/20). Do not paraphrase (FR-015/FR-016). Section ids: reference/section-map.json.
 import heroArt from '../../assets/performance/performance-marketing-from-ideas-to-effective-marketing-strategies-weve-got-you-covered.svg';
 import dash06 from '../../assets/performance/dashboard-06-min.png';
-import dash07 from '../../assets/performance/dashboard-07-min-820x1024.png';
+import dash07 from '../../assets/performance/dashboard-07-min-820x1024.png?format=avif';
 import dash08 from '../../assets/performance/dashboard-08-min-820x1024-1.avif';
 import dash09 from '../../assets/performance/dashboard-09-min-820x1024-1.avif';
-import dash10 from '../../assets/performance/dashboard-10-min-820x1024.png';
+import dash10 from '../../assets/performance/dashboard-10-min-820x1024.png?format=avif';
 import featApi from '../../assets/performance/feature-rich-api-min-1.avif';
 import featMta from '../../assets/performance/multi-touch-attribution-min-1.gif';
 import featCoupon from '../../assets/performance/coupon-code-support-min.avif';
@@ -16,7 +16,7 @@ import sol1 from '../../assets/performance/solution-1-e-commerce-pay-for-marketi
 import sol2 from '../../assets/performance/solution-2-e-commerce-tracking-and-attributing-the-right-conversion-channels.svg';
 import sol3 from '../../assets/performance/solution-3-e-commerce-protect-yourself-against-fraud-and-fraudsters.svg';
 import sol4 from '../../assets/performance/solution-4-e-commerce-automate-solutions-and-have-a-transparent-process.svg';
-import integrations from '../../assets/performance/performance-marketing-scaled-1.avif';
+import integrations from '../../assets/performance/performance-marketing-scaled-1.avif?w=720;1080;1440;2560&format=avif;webp&as=picture';
 import ctaVisual from '../../assets/home/cta-dashboard-person.webp';
 import ctaBadge1 from '../../assets/shared/group-1000004504.webp';
 import ctaBadge2 from '../../assets/shared/group-1000004505.webp';

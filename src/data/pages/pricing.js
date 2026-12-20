@@ -21,7 +21,7 @@ export const HERO = {
   lead: 'Your Goals. Your Growth.',
   accent: 'Your Prices.',
   subheading: 'Get Your Personalized Price Estimate',
-  art: { src: heroArt, alt: '', width: 842, height: 563 },
+  art: { src: heroArt, alt: '', width: 842, height: 563, priority: 'high' }, // the LCP element on every width (T078)
 };
 
 export const TRIAL = { heading: 'Track the First 10,000 Conversions for Free', cta: { label: '30 Days Free Trial', href: '/free-trial/' } };

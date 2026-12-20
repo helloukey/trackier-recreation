@@ -298,3 +298,129 @@ Header/footer: 16/16 regions exact (notice excluded). No console errors and no h
 **Justified (recorded, allowed in `visual.spec.js`)**: Request Demo testimonials @375 +6% — the reference capture never rendered the lazy photos and stars (empty photo slot); the recreation shows the real card content.
 
 **design-gate-review**: detector 0 warnings (68 measured-size advisories; 1 colour advisory is the hex quoted in a CSS comment beside its token); axe clean on all routes; e2e chromium + mobile-safari green (two load-timeouts passed 12/12 on repeat); React review: no new components, explicit `perView` prop. **Gate PASS.**
+
+---
+
+## T078: Lighthouse (2026-12-20)
+
+Lighthouse 12, run against production (https://trackier-site-recreation.netlify.app, the deploy from commit a5a7411), installed Google Chrome, headless. **Desktop** = `--preset=desktop`; **Mobile** = Lighthouse's default (Moto G Power, simulated slow 4G, 4× CPU), as defined in SC-007.
+
+| Route | Profile | Perf | A11y | BP | SEO | LCP (s) | CLS | TBT (ms) |
+|---|---|---|---|---|---|---|---|---|
+| `/` | desktop | 97 | 97 | 100 | 58 | 0.71 | 0.093 | 0 |
+| `/` | mobile | 98 | 96 | 100 | 58 | 1.97 | 0.001 | 71 |
+| `/performance-marketing-software/` | desktop | 100 | 100 | 100 | 58 | 0.41 | 0.000 | 0 |
+| `/performance-marketing-software/` | mobile | 99 | 100 | 100 | 58 | 1.81 | 0.000 | 14 |
+| `/affiliate-marketing-platform/` | desktop | 100 | 96 | 100 | 58 | 0.41 | 0.001 | 0 |
+| `/affiliate-marketing-platform/` | mobile | 97 | 96 | 100 | 58 | 2.18 | 0.003 | 0 |
+| `/affiliate-tracking-software/` | desktop | 100 | 93 | 100 | 58 | 0.45 | 0.001 | 0 |
+| `/affiliate-tracking-software/` | mobile | 97 | 93 | 100 | 58 | 2.17 | 0.000 | 0 |
+| `/pricing/` | desktop | 100 | 97 | 100 | 58 | 0.45 | 0.001 | 0 |
+| `/pricing/` | mobile | 98 | 97 | 100 | 58 | 1.95 | 0.003 | 0 |
+| `/about-us/` | desktop | 99 | 93 | 100 | 58 | 0.77 | 0.001 | 0 |
+| `/about-us/` | mobile | 98 | 93 | 100 | 58 | 1.98 | 0.000 | 13 |
+| `/request-demo/` | desktop | 99 | 100 | 100 | 58 | 0.63 | 0.001 | 0 |
+| `/request-demo/` | mobile | 99 | 100 | 100 | 58 | 1.80 | 0.000 | 11 |
+
+**Gate G8 (SC-007): PASS.** On every route and both profiles, LCP ≤ 2.18 s (target 2.5), CLS ≤ 0.093 (target 0.1) and TBT ≤ 71 ms (target 200). Desktop Performance, Accessibility and Best Practices are all ≥ 93 (target 90).
+
+**Explained shortfalls (not defects):**
+
+| Item | Reason |
+|---|---|
+| SEO 58 on every route | `is-crawlable` fails because of the deliberate `noindex` (FR-043), and `meta-description` is missing on purpose (the recreation is not meant to be indexed) |
+| A11y 93–97 | `color-contrast` is the recorded set of reference colour conflicts (design-research §6). `link-in-text-block` on Affiliate Tracking is the recorded pink inline link (mitigated with a hover/focus underline). `target-size` on About is the culture carousel's dots: the reference's 10 px dots inside a 24 px-tall hit area. Each one keeps the source's look, per the CLAUDE.md fidelity rule |
+| Performance's 6 feature icons (≈600 KB; Lighthouse "properly size images") | Five are **animated AVIF sequences** and one is an animated GIF (400 px, shown at 63–79 px). Sharp/libheif cannot decode AVIF sequences, and re-encoding the GIF made it larger (resized GIF 374 KB; animated WebP 604 KB). Resizing would drop the animation the source has, so they are kept as they are (fidelity rule) |
+| Unused JS ≈ 56–63 KB | React Router and the shared shell. Routes are already split and the menu panels load lazily. No clear win left |
+
+**Clear wins fixed (in the source; they reach production with the next deploy):**
+
+| Fix | Effect (local `vite preview` Lighthouse, same profiles) |
+|---|---|
+| Home hero decoration: `width`/`height` 1277×149 → 496×182, the SVG's intrinsic size. The reserved box had the wrong aspect ratio, so the hero grew when the SVG loaded. It still renders at 1282×470 @1440, as before | Home desktop CLS 0.093 → **0.000** |
+| About leader photos (3 PNGs, 68–87 KB) → AVIF via imagetools `?format=avif` | About page weight 480 → **271 KB**; "modern image formats" 201 KB → 0 |
+| Performance dashboards 07 and 10 (PNG 67/100 KB) → AVIF (9.5/16 KB) | Performance mobile weight 923 → **787 KB**; "modern image formats" 117 KB → 0 |
+| Performance integrations diagram (2560 px AVIF shown at 355–1300 px) → `<picture>` AVIF + WebP at 720/1080/1440/2560 with the existing `sizes` | Mobile loads the 1440 w AVIF (20 KB) instead of 2560 w (34 KB) |
+| Home accolade badges (359–380 px, shown at 60–109 px) → 240 w (140 w for the round badge) | Home desktop "properly size images" ≈ 92 KB → small |
+| Pricing hero art was `loading="lazy"` although it is the LCP element (load delay 60% of LCP) → `priority: 'high'` (eager, `fetchpriority="high"`), like the other heroes | Removes the lazy-load delay on the Pricing LCP |
+
+Checked by eye at 2×/3× DPR (leader photo, dashboard 10, integrations diagram): no visible compression artefacts. The other hero images already had `fetchpriority="high"` and eager loading; the Figtree font is preloaded in `index.html`; images below the fold are lazy. The hero images are not `<link rel=preload>`ed: this is a client-rendered SPA and the hashed URL is only known to the route chunk. With LCP ≤ 2.2 s on mobile, a build-time preload plugin is not a clear win.
+
+Local Lighthouse mobile LCP reads 2.6 s because `vite preview` serves uncompressed JS. Netlify serves it compressed, so production is the figure of record. **Re-run on production after the next deploy** to confirm home desktop CLS ≈ 0.
+
+---
+
+## T075: browser matrix (2026-12-20)
+
+`npm run test:e2e:matrix` on the local production build (`vite build` + `vite preview`), with the T078 image changes included. Playwright 1.66.1: **chromium** = installed Google Chrome; **firefox** = Firefox 162.0.1; **webkit** = WebKit (Desktop Safari); **mobile-safari** = iPhone 15 (WebKit); **mobile-chrome** = Pixel 7 (Chromium). 112 tests per project.
+
+| Run | Result |
+|---|---|
+| First run | 349 passed, **1 failed**, 210 skipped: `visual.spec` about-us@768 on **mobile-chrome**, culture −7.1% (1104 vs 1189 px) |
+| Diagnosis | Not engine-specific: the same test passes 3/3 on both mobile-chrome and chromium when repeated alone. It was a load-time measurement flake. It ran on mobile-chrome only because its skip checked `browserName === 'chromium'`, which Pixel 7 also matches |
+| Fix | The visual geometry and overflow checks now skip by **project name** (`chromium` only), as their comment intended: the reference geometry was measured in desktop Chrome |
+| Final run | **318 passed, 0 failed**, 242 skipped. Every project is green |
+
+Skips are by design: visual geometry, overflow and axe run once in Chrome; hover checks need a pointer device; Tab-to-link is a Safari user setting; production checks need `BASE_URL`. **No engine-specific failures** in Firefox, WebKit, mobile Safari or mobile Chrome.
+
+Real devices: see the checklist below (D1–D14). **T075 stays open until the developer fills it in.**
+
+**design-gate-review (after_implement, T075/T078 pass)**. Scope: data-only image changes (5 data modules) and `tests/visual/visual.spec.js`. No component or style changes.
+
+| Check | Result |
+|---|---|
+| `impeccable detect` | 0 warnings; 69 advisories, the same set as before (measured one-off sizes plus the hex quoted in a CSS comment); none in the changed files |
+| web-design-guidelines (changed image entries) | Explicit `width`/`height` kept on every image (the home decor now has its true aspect ratio); the LCP image is eager with `fetchpriority="high"`; decorative images keep `alt=""` and `aria-hidden`; the `<picture>` has AVIF, then WebP, then `<img>` fallback with `sizes` |
+| React review | No component changes; image transforms happen at build time (imagetools), so there is no runtime cost |
+| Visual fidelity | `visual.spec` in chromium on this build: all 7 pages × 375/768/1280/1440 within ±5% (the 1 recorded justification); by-eye 2×/3× checks of the re-encoded images; home banner still renders at 1282×470 @1440 |
+| Matrix | 5 projects green (318 passed) |
+
+**Gate PASS: no open Defects.**
+
+---
+
+## T075: real-device checklist (for the developer, by hand)
+
+Devices: **iPhone with Safari** (iOS 17 or later) and **an Android phone with Chrome**. Use the production URL. Allow about 20 minutes per device. Mark each cell ✓, or ✗ with a short note. Portrait unless stated.
+
+| # | Check | Routes | iPhone Safari | Android Chrome |
+|---|---|---|---|---|
+| D1 | Open every route from the menu, then pull-to-refresh on each: the page reloads (no 404) and nothing scrolls sideways | all 7 | | |
+| D2 | Menu: ☰ opens and ✕ closes it; Platform / Resources / Why Trackier expand and collapse; a link navigates and closes the menu | `/` and one inner page | | |
+| D3 | **F11**: with the menu open, tap outside it (the page area below). Note whether it closes. Compare with trackier.com on the same phone and write down what the real site does | `/` | | |
+| D4 | **F13**: the corner radius of the expanded Resources / Why Trackier cards looks like trackier.com's (screenshot both if unsure) | `/` | | |
+| D5 | Carousels swipe left/right with a finger and snap to a card; the dots/arrows work; autoplay resumes after a swipe | `/` (testimonials, logos), `/about-us/` (culture) | | |
+| D6 | Performance tabs/accordion: each item opens its dashboard image and nothing jumps | `/performance-marketing-software/` | | |
+| D7 | FAQ accordions open and close; the page doesn't jump | `/pricing/`, `/affiliate-tracking-software/` | | |
+| D8 | Request Demo form: the keyboard type matches each field (email → @ keyboard, phone → number pad); the country-code picker opens the native picker; submitting it empty shows inline errors and focuses the first one; a valid submit shows the success state; iOS does **not** zoom in when a field is focused | `/request-demo/` | | |
+| D9 | Pricing quote form: steps 1 → 2 work; errors and success as in D8 | `/pricing/` | | |
+| D10 | Chat button (💬): opens the chat dialog; the form fits on screen with the keyboard open; ✕ closes it and the button gets focus back | `/` | | |
+| D11 | Video CTA: opens the dialog and plays inline; closing it stops the sound | `/` hero, `/request-demo/` | | |
+| D12 | Rotate to landscape on `/` and `/pricing/`: the layout reflows and nothing is cut off or overflows | 2 routes | | |
+| D13 | Text size: set the phone's text size one or two steps larger and reload `/`. Nothing overlaps or is cut off (headings may wrap) | `/` | | |
+| D14 | Footer: links open (trackier.com in the same tab; socials in a new tab); the recreation notice is visible at the bottom | `/` | | |
+
+Tested on (model / OS version / browser version): iPhone ____________ · Android ____________ · Date ________
+
+Anything ✗ goes into the Findings table above as a Defect (correctness) or a fidelity item.
+
+---
+
+## Sign-off (for the developer to approve)
+
+Evidence as of 2026-12-20: build at the commit that adds this section. **Sections** = sections within ±5% of the reference height across 375/768/1280/1440 (`tests/visual/visual.spec.js`, last full comparison in the spacing addendum). **Matrix** = T075 above. **Lighthouse** = T078 above (production, before the T078 fixes were deployed).
+
+To approve a row, put your name and the date in it and set Decision to **Approved**. Otherwise set it to **Changes** and list them in Notes.
+
+| Scope | Sections ±5% | Gate reviews | Matrix (5 projects) | Lighthouse desktop Perf / A11y / BP · mobile LCP | Open items | Decision | Reviewer | Date |
+|---|---|---|---|---|---|---|---|---|
+| Shell (header, footer, menus, chat, video dialog) | 16/16 header and footer regions exact | G2 PASS (Phase 2) | Green | n/a (part of every route) | F11, F13: device checks D3/D4 | | | |
+| `/` Home | 32/32 | Final audit: PASS | Green | 97 / 97 / 100 · 1.97 s | Desktop CLS 0.093 fixed in source (→ 0 locally); re-check after deploy | | | |
+| `/performance-marketing-software/` | 32/32 | Final audit: PASS | Green | 100 / 100 / 100 · 1.81 s | Animated feature icons kept at 400 px (fidelity) | | | |
+| `/affiliate-marketing-platform/` | 16/16 | Final audit: PASS | Green | 100 / 96 / 100 · 2.18 s | none | | | |
+| `/affiliate-tracking-software/` | 24/24 | Addendum gate: PASS | Green | 100 / 93 / 100 · 2.17 s | Pink inline-link contrast (recorded conflict) | | | |
+| `/pricing/` | 20/20 | Final audit: PASS | Green | 100 / 97 / 100 · 1.95 s | Hero art made eager in source (T078) | | | |
+| `/about-us/` | 32/32 | Final audit: PASS | Green | 99 / 93 / 100 · 1.98 s | Carousel dot target size (reference look, recorded) | | | |
+| `/request-demo/` | 11/12 | Final audit: PASS | Green | 99 / 100 / 100 · 1.80 s | Testimonials @375 +6% (justified: reference capture artefact) | | | |
+
+Decisions only you can make before signing: (1) keep the reference's low-contrast colours (design-research §6), or change them for WCAG AA; (2) redeploy to Netlify so production picks up the T078 fixes, then re-run Lighthouse; (3) the real-device results (D1–D14).

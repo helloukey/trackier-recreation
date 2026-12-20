@@ -20,8 +20,9 @@ for (const [pageId, route] of Object.entries(PAGES)) {
   const pageMap = sectionMap.pages[pageId];
 
   for (const width of WIDTHS) {
-    test(`${pageId}@${width}: sections in inventory order, heights within 5% of the reference`, async ({ browser, browserName }) => {
-      test.skip(browserName !== 'chromium', 'Reference geometry was measured in Chrome');
+    test(`${pageId}@${width}: sections in inventory order, heights within 5% of the reference`, async ({ browser }, testInfo) => {
+      // By project name: mobile-chrome is Chromium too, and a duplicate run under full-matrix load was flaky (T075).
+      test.skip(testInfo.project.name !== 'chromium', 'Reference geometry was measured in desktop Chrome');
       const context = await browser.newContext(contextOptions(width));
       const page = await context.newPage();
       await page.goto(route);
@@ -42,8 +43,8 @@ for (const [pageId, route] of Object.entries(PAGES)) {
     });
   }
 
-  test(`${pageId}: no horizontal overflow at ${OVERFLOW_WIDTHS.join(' and ')} px`, async ({ browser, browserName }) => {
-    test.skip(browserName !== 'chromium', 'Checked once, in Chrome');
+  test(`${pageId}: no horizontal overflow at ${OVERFLOW_WIDTHS.join(' and ')} px`, async ({ browser }, testInfo) => {
+    test.skip(testInfo.project.name !== 'chromium', 'Checked once, in desktop Chrome');
     for (const width of OVERFLOW_WIDTHS) {
       const context = await browser.newContext(contextOptions(width));
       const page = await context.newPage();

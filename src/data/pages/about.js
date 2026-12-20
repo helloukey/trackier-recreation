@@ -1,8 +1,8 @@
 // About Us page content (T071), verbatim from research/page-dumps/about-us.txt (trackier.com, 2026-12-19/20).
 // Counter final values from the inventory (§3.5) — the static HTML renders 0 until the counter animates.
-import faizan from '../../assets/about/about-faizan01.png';
-import udit from '../../assets/about/about-udit.png';
-import mukul from '../../assets/about/about-mukul.png';
+import faizan from '../../assets/about/about-faizan01.png?format=avif';
+import udit from '../../assets/about/about-udit.png?format=avif';
+import mukul from '../../assets/about/about-mukul.png?format=avif';
 import abhay from '../../assets/about/about-abhay.avif';
 import joinArt from '../../assets/about/about-cta1.png';
 import y2016 from '../../assets/about/2016-icon.svg';

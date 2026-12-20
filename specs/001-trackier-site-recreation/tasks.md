@@ -590,7 +590,7 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
   - Vimeo is only requested when the dialog opens;
   - there are no unused dependencies.
   - Outcome: optimised assets (FR-042, FR-045) · Depends: T074 · Accept: assets:check passes; no image larger than 2× its displayed size is shipped · Est: 45m · Priority: P1
-- [ ] T078 Run **Lighthouse** (results recorded in `specs/001-trackier-site-recreation/design-review.md`) for all 7 routes on the production build: the desktop preset, plus the default mobile throttling (simulated slow 4G, 4× CPU), as defined in spec SC-007. Fix:
+- [X] T078 Run **Lighthouse** (results recorded in `specs/001-trackier-site-recreation/design-review.md`) for all 7 routes on the production build: the desktop preset, plus the default mobile throttling (simulated slow 4G, 4× CPU), as defined in spec SC-007. Fix:
   - hero `fetchpriority` and preloads;
   - font preload;
   - lazy images below the fold;
@@ -650,10 +650,10 @@ description: "Dependency-ordered task list for the Trackier Website Recreation (
 | T046 / T051 / T052 Affiliate Tracking | **Done 2026-12-20**: page built (data, `TrackingFeatureRows`, `PartnerSlide`, page); route scaffold + `PageScaffold.jsx` removed. T051 deviation: the reference slides widget holds ONE slide (extra swiper nodes are loop clones), so it is a static panel, not a carousel. Heights ±5%: 1440 6/6, 1280 4/6, 768 3/6, 375 3/6 |
 | T055 product-pages e2e | **Done**: `tests/e2e/product-pages.spec.js` (section order on all 3 product pages, CTA destinations, vertical nested tabs with Up/Down keys, FAQ) |
 | T074 links + overflow | **Done**: `tests/e2e/links.spec.js` (7 routes: link contract, no console errors, no overflow at 320/1920) |
-| T075 browser matrix | **Partly**: chromium + mobile-safari green (93 tests); firefox, webkit desktop, mobile-chrome and real devices not run |
+| T075 browser matrix | **Matrix done 2026-12-20**: all 5 projects green (318 passed, 0 failed); one mobile-chrome flake fixed by scoping the visual spec to the `chromium` project. **Real devices pending**: the developer runs checklist D1–D14 in design-review.md |
 | T076 axe | **Done**: `tests/e2e/a11y.spec.js`, 6 routes × 375/1440, 0 serious/critical (colour-contrast excluded: recorded fidelity conflicts) |
-| T077 asset optimisation | **Partly**: images no longer inlined as base64 (main chunk 345 → 169 KB gzip); menu panels + their icons split into a lazy chunk; responsive AVIF/WebP via imagetools not done |
-| T078 Lighthouse | Not run |
+| T077 asset optimisation | **Mostly**: base64 inlining removed (main chunk 345 → 169 KB gzip); menu panels split into a lazy chunk; T078 clear wins via imagetools (About PNGs and 2 dashboards → AVIF, integrations diagram → AVIF/WebP `<picture>` srcset, accolade badges at 2×). Kept above 2×: the 6 **animated** Performance feature icons (AVIF sequences + 1 GIF; sharp can't resize them without losing the animation; justified in design-review T078) |
+| T078 Lighthouse | **Done 2026-12-20**: 7 routes × desktop/mobile on production. Gate G8 passes (LCP ≤ 2.18 s, CLS ≤ 0.093, TBT ≤ 71 ms; desktop Perf/A11y/BP ≥ 93). Fixes in source (home CLS → 0, Pricing hero eager, image formats); **re-run after the next deploy** |
 | T079 final design-skill pass | Done in the audit except Impeccable critique/polish per page (detector: 0 warnings, 52 justified size advisories) |
 | T080 full screenshot comparison | **Run**: **167/168** sections within ±5% across all 7 pages × 4 widths (2026-12-20 spacing pass); the one miss (Request Demo testimonials @375, +6%) is a justified reference-capture artefact. Sign-off pending |
 | T033 / T035 / T081–T083 | **T083 done 2026-12-20**: quickstart V2, V3 and V16 pass against https://trackier-site-recreation.netlify.app (24/24: `BASE_URL=… npx playwright test routes links production --project=chromium`). Production deploy **done on Netlify** (developer choice; https://trackier-site-recreation.netlify.app, routes/noindex/caching verified). README (T081) and ai-workflow log (T082) **done** (fresh clone → `npm run preview` verified). Shell sign-off still pending |

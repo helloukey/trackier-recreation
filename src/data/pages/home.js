@@ -57,7 +57,8 @@ export const HERO = {
   primaryCta: { label: 'Book a Demo', href: '/request-demo/' },
   secondaryCta: { label: 'Explore the Platform' },
   visual: { src: heroVisual, alt: 'Trackier dashboard with the Trackier fox mascot', width: 768, height: 526, priority: 'high' },
-  decor: { src: heroDecor, alt: '', width: 1277, height: 149 },
+  // The SVG's intrinsic size: 1277×149 reserved the wrong aspect ratio and shifted on load (T078, CLS 0.092).
+  decor: { src: heroDecor, alt: '', width: 496, height: 182 },
 };
 
 export const INDUSTRIES = {
