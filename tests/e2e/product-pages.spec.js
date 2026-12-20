@@ -12,6 +12,8 @@ const PAGES = [
 for (const [route, key] of PAGES) {
   test(`${route}: sections in inventory order; Request Demo → /request-demo/; Free Trial → trackier.com`, async ({ page }) => {
     await page.goto(route);
+    // Code-split pages: wait for the route's content before reading it (slower over a real network).
+    await expect(page.locator('main [data-section]').first()).toBeVisible();
     expect(await page.locator('main [data-section]').evaluateAll((els) => els.map((e) => e.dataset.section))).toEqual(map[key].inventory);
     const hero = page.locator('main [data-section$=".hero"]');
     await expect(hero.getByRole('link', { name: 'Request Demo' })).toHaveAttribute('href', '/request-demo/');

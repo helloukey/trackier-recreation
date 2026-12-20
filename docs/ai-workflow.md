@@ -128,12 +128,12 @@ None. Every file was generated or edited through the AI workflow, and the develo
 | 2026-12-20 | T081, T082 documentation | README completed (setup → preview, scripts, testing, deployment, structure, notice, provenance, typeface); this log completed |
 | 2026-12-20 | T083 production checks | Quickstart V2 (7 routes: titles, refresh, 404, slash-less redirects), V3 (link contract, 0 broken images, no console errors, no overflow) and V16 (`X-Robots-Tag` + meta `noindex`, footer recreation notice) all pass on the live Netlify site: 24/24. Playwright now accepts `BASE_URL` for deployed-site runs; `links.spec` gained the broken-image check and waits for the code-split page content |
 | 2026-12-20 | Tablet/mobile spacing pass (developer request) | 143/168 → 167/168 sections within ±5% (1 justified capture artefact); desktop unchanged; e2e + axe green; design-gate-review PASS. Not redeployed (developer to decide) |
+| 2026-12-20 | Redeploy to Netlify (developer request) | Production now serves the spacing-pass build (same `index-*.js` hash as the local build). Production checks 29/29: routes (V2), links + no broken images (V3), robots/notice (V16), product-page order and CTAs. Two specs hardened for real-network runs (wait for code-split content; 120s limit for the image-loading check) |
 
 ## Open items
 
 | Item | Where tracked |
 |---|---|
-| Redeploy to Netlify to publish the 2026-12-20 tablet/mobile spacing pass | README "Deployment" |
 | Browser matrix: firefox, webkit desktop, mobile-chrome, real devices (T075) | tasks.md audit table |
 | Lighthouse on the production build (T078); responsive AVIF/WebP via imagetools (T077) | tasks.md |
 | Developer sign-off rows (shell G2, pages G3) | design-review.md |

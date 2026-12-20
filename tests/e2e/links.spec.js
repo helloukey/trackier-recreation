@@ -7,6 +7,8 @@ const IN_SCOPE = new Set(ROUTES);
 for (const route of ROUTES) {
   test(`${route}: links follow the contract; no console errors; no overflow at 320/1920`, async ({ page, browserName }) => {
     test.skip(browserName !== 'chromium', 'Checked once, in Chrome');
+    // Loading every lazy image over a real network (BASE_URL runs) can exceed the default 30s on image-heavy pages.
+    test.setTimeout(120_000);
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('console', (m) => {
